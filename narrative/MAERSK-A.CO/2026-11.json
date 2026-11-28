@@ -1,7 +1,7 @@
 {
-  "contentHash": "32252d5929b78cb9",
+  "contentHash": "576d4ed6c415dca7",
   "payload": {
-    "count": 16,
+    "count": 21,
     "items": [
       {
         "claim": "A.P. Møller - Maersk oplyste om transaktioner i uge 43 2026 under aktietilbagekøbsprogrammet på op til 6,3 mia. kr. (ca. 1 mia. USD), der blev annonceret 5. februar 2026 og gennemføres over 12 måneder, med en anden fase fra 13. august 2026 til 29. januar 2027 begrænset til en samlet markedsværdi på 3,15 mia. kr.",
@@ -146,12 +146,57 @@
         "source": "A.P. Moeller - Maersk A/S (meddelelse nr. 339; kontakter Martin Dunwoodie, Head of Investor Relations, og Jesper Lov, Head of Media Relations)",
         "url": "https://investor.maersk.com/news-releases/news-release-details/transactions-connection-share-buy-back-program-339",
         "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Moller - Maersk meddelte, at selskabet og Marokkos nationale jernbaneoperatoer ONCF har underskrevet en hensigtserklaering om sammen at undersoege udvikling af jernbanetransport og integrerede logistikloesninger i Marokko.",
+        "key": "a7d8529dc5255efa",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "A.P. Moller - Maersk, pressemeddelelse paa maersk.com",
+        "url": "https://www.maersk.com/news/articles/2026/11/24/moroccan-national-rail-maersk-mou-rail-integrated-logistics-morocco",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Guillaume Sauzedde, Managing Director for Region Europe i A.P. Moller - Maersk, sagde om aftalen, at \"we will explore how rail can complement our ocean and logistics network\".",
+        "key": "26f59c5ebb6e2f18",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "Guillaume Sauzedde, Managing Director Region Europe, A.P. Moller - Maersk, citeret i selskabets pressemeddelelse",
+        "url": "https://www.maersk.com/news/articles/2026/11/24/moroccan-national-rail-maersk-mou-rail-integrated-logistics-morocco",
+        "verifiedAs": null
+      },
+      {
+        "claim": "En unavngiven talsperson for Maersk udtalte om de nye 24.000-TEU-skibe, at \"given their capacity, these new vessels are well-suited for deployment on high-volume, primary trade routes\", og at \"they will support the ongoing renewal of Maersk's fleet and help the company maintain its competitive edge\".",
+        "key": "703ef9fe9158b4b1",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "Unavngiven talsperson for Maersk, citeret af iMarine News",
+        "url": "https://www.imarinenews.com/41239.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "El Estrecho Digital skrev, at Maersk ifoelge selskabets egen bekraeftelse til Reuters tirsdag den 24. november har formaliseret en ordre paa tolv containerskibe paa 24.000 TEU med levering i 2030-2031 og dual-fuel-motorer, der kan sejle paa konventionelt braendstof eller LNG, og at Maersk ikke officielt har oplyst vaerft, kontraktvaerdi eller skibsspecifikationer.",
+        "key": "fa4942ba492aa594",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "El Estrecho Digital, der refererer en Maersk-talspersons bekraeftelse til Reuters",
+        "url": "https://www.elestrechodigital.com/en/2026/11/25/maersk-confirms-order-for-twelve-24000-teu-container-ships",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Moller - Maersk oplyste i ugerapporten for tilbagekoebsprogrammet for 16.-20. november 2026, at anden fase loeber fra 13. august 2026 til 29. januar 2027, og at selskabet besidder 55.948 A-aktier og 280.183 B-aktier som egne aktier, svarende til omkring 2,29 pct. af aktiekapitalen.",
+        "key": "3abe8b251b4c6b75",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "A.P. Moller - Maersk A/S, ugentlig meddelelse om tilbagekoeb (kontakter oplyst: Martin Dunwoodie, Head of Investor Relations, og Jesper Lov, Head of Media Relations; ingen talsperson citeret)",
+        "url": "https://globenewswire.com/news-release/2026/11/23/3408090/0/en/transactions-in-connection-with-share-buy-back-program.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-21T07:08:46Z",
+  "recordedAt": "2026-11-26T07:08:57Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "MAERSK-A.CO"

@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-11-28T17:51:45.777Z		200	28360	6194e77374b0274ecc2a869bf7d635e4d7f5f1f344497214deed78b1ed6376dd	ja	https://query1.finance.yahoo.com/v8/finance/chart/PIRC.MI?interval=1d&range=1y&events=div%7Csplit
+2026-11-28T17:51:47.134Z		200	13617	60b6e1973faa6235a92afeafff96be3978c440874e99633d59244897de1cd822	ja	https://query2.finance.yahoo.com/v8/finance/chart/PIRC.MI?useYfid=true&interval=1wk&includePrePost=true&events=div%7Csplit%7Cearn&lang=en-US&period1=1727568000&period2=1795824000
+2026-11-28T17:51:47.255Z		200	13233	9a81f8fe093874eaf7580f46fb3c140e1419ba525f5c20d8d089d135a2c90e74	ja	https://query2.finance.yahoo.com/v8/finance/chart/PIRC.MI?useYfid=true&interval=1mo&includePrePost=true&events=split&lang=en-US&period1=1448668800&period2=1795888307

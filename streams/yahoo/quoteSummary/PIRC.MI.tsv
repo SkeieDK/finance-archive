@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-11-28T17:51:45.502Z		200	5080	da8996f072ba3d5da04a536d610b4d4111beffdf129f57f4be6969c762f72169	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/PIRC.MI?formatted=false&modules=summaryDetail%2CfinancialData%2CdefaultKeyStatistics%2CsummaryProfile%2CinsiderTransactions%2CinsiderHolders%2CupgradeDowngradeHistory
+2026-11-28T17:51:45.598Z		200	5182	ea7ba237bd6b9b981636a6ff18fe8ee29d08e3c022d993c502949e489fed71d6	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/PIRC.MI?formatted=false&modules=assetProfile%2CmajorHoldersBreakdown
+2026-11-28T17:51:47.358Z		200	6150	8ad5dce0e7b55f4833a0e5fbc3fb0b0aa658a3e6e6e3b0f8ea09bd904037ba20	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/PIRC.MI?formatted=false&modules=earningsTrend%2CrecommendationTrend%2CearningsHistory

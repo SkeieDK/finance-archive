@@ -1,0 +1,98 @@
+{
+  "contentHash": "1d0527749e6cb461",
+  "payload": {
+    "claim": "Any of the following would change the view:\n- Upgrade: two consecutive quarters of sequential gross-margin improvement on the company basis (back above ~18%) without delivery volume falling, together with FCF conversion recovering above 0.6 of net income.\n- Downgrade: the Triggs class action or any SEC inquiry producing a restatement or an admission on option-fee capitalisation, which would escalate the integrity gate.\n- Downgrade: FY2027 guidance implying a further gross-margin decline below Q4 2026's 15.5% or a further delivery cut.",
+    "conviction": "Low",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.68,
+      "fiscalYear": 2027,
+      "metric": "net_margin_pct",
+      "op": "<",
+      "reasoning": "Consensus EPS near $5 for the next two years on roughly $31–33B of revenue implies a net margin around 4%. Q4 2026 gross-margin guidance of 15.5–16%, negative revisions and persistent option-fee drag argue against a quick rebound. This departs from the base rate's mean-reversion view (archive median 6.7%, three-year-median view 11%), betting that the trough lasts through FY2027.",
+      "statedYearsAhead": 2,
+      "value": 6
+    },
+    "producedBy": {
+      "mode": "api",
+      "model": "claude-opus-5-5"
+    },
+    "references": {
+      "baseRate": {
+        "approximated": null,
+        "fromMedian3": {
+          "own": {
+            "n": 16,
+            "p": 0.13
+          },
+          "peers": {
+            "n": 100,
+            "p": 0.17
+          },
+          "start": 11.1
+        },
+        "horizonYears": 2,
+        "own": {
+          "n": 16,
+          "p": 0.38
+        },
+        "peers": {
+          "n": 100,
+          "p": 0.37
+        }
+      },
+      "holdsToday": false,
+      "market": {
+        "capped": null,
+        "discountRatePct": 8.6,
+        "horizonYears": 10,
+        "impliedGrowthBandPct": [
+          -7.4,
+          -6.8
+        ],
+        "impliedGrowthPct": -6.8,
+        "metric": "owner_earnings_growth_pct",
+        "terminalGrowthPct": 2.5
+      },
+      "seen": {
+        "annual": [
+          {
+            "value": 6.08,
+            "year": 2025
+          },
+          {
+            "value": 11.1,
+            "year": 2024
+          },
+          {
+            "value": 11.5,
+            "year": 2023
+          }
+        ],
+        "ttm": [
+          {
+            "periodEnd": "2026-08-31",
+            "value": 4.09
+          },
+          {
+            "periodEnd": "2026-05-31",
+            "value": 4.93
+          }
+        ]
+      },
+      "statusQuo": {
+        "period": "FY2025",
+        "value": 6.08
+      }
+    },
+    "resolveBy": "2028-06-30",
+    "ticker": "LEN",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-06-30",
+  "recordedAt": "2026-11-26T06:55:27.469Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "LEN"
+}

@@ -1,7 +1,7 @@
 {
-  "contentHash": "1f18d51ff14b3027",
+  "contentHash": "a1ab721b43732f6b",
   "payload": {
-    "count": 13,
+    "count": 14,
     "items": [
       {
         "claim": "Jyske Banks ordførende direktør Lars Mørch udtalte om de første ni måneder: 'Med et resultat pr. aktie på 61 kr. er vi kommet stærkt gennem årets første ni måneder'.",
@@ -119,12 +119,21 @@
         "source": "Jyske Bank (ugentlig tilbagekoebsmeddelelse; kontakt Birger Kroegh Nielsen, CFO)",
         "url": "https://www.globenewswire.com/news-release/2026/11/16/3403150/0/da/aktietilbagek%C3%B8b-transaktioner-i-uge-46-2026.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste i sin ugerapport for uge 47 (16.-20. november 2026), at der akkumuleret under tilbagekoebsprogrammet er koebt 2.507.468 aktier til en gennemsnitskurs paa 977,47 kr., i alt 2.450.976.427 kr., og at banken efter afvikling vil besidde 4,31 pct. af aktiekapitalen; programmet er paa op til 3 mia. kr. og loeber til 29. januar 2027.",
+        "key": "19ada70d970c949e",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "Jyske Bank, ugentlig meddelelse om tilbagekoebsprogrammet (kontakt oplyst: Birger Kroegh Nielsen, CFO; ingen talsperson citeret)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408021/0/en/share-repurchase-programme-transactions-of-week-47-2026.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-21T07:08:46Z",
+  "recordedAt": "2026-11-26T07:08:57Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "JYSK.CO"

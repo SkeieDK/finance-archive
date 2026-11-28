@@ -1,7 +1,7 @@
 {
-  "contentHash": "12acfb58f1874f61",
+  "contentHash": "cfffe87b7bf9bcf6",
   "payload": {
-    "count": 12,
+    "count": 13,
     "items": [
       {
         "claim": "Danske Bank meddelte, at koncernen offentliggjorde regnskabet for de første ni måneder af 2026 med et oplyst nettoresultat på 18,3 mia. kr. og en egenkapitalforrentning på 14,3 pct.",
@@ -110,12 +110,21 @@
         "source": "Danske Bank A/S (selskabsmeddelelse nr. 55/2026; kontakt Claus Ingar Jensen, Head of Group Investor Relations)",
         "url": "https://www.globenewswire.com/news-release/2026/11/16/3403220/0/en/danske-bank-share-buy-back-programme-transactions-in-week-46.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Danske Bank oplyste i selskabsmeddelelse nr. 56/2026, at banken i uge 47 (16.-20. november 2026) koebte 208.040 egne aktier til en gennemsnitskurs paa 356,5518 kr., og at der dermed er koebt 11.299.650 aktier under programmet, svarende til 1,385 pct. af aktiekapitalen.",
+        "key": "c49dc28f75afc99b",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "Danske Bank A/S, selskabsmeddelelse nr. 56/2026 (kontakt oplyst: Claus Ingar Jensen, Head of Group Investor Relations; ingen talsperson citeret)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408081/0/en/danske-bank-share-buy-back-programme-transactions-in-week-47.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-21T07:08:46Z",
+  "recordedAt": "2026-11-26T07:08:57Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DANSKE.CO"

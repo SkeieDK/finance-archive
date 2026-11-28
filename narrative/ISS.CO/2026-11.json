@@ -1,7 +1,7 @@
 {
-  "contentHash": "e3c068bdfdfabd86",
+  "contentHash": "d0b0a863396bc428",
   "payload": {
-    "count": 9,
+    "count": 11,
     "items": [
       {
         "claim": "ISS oplyste i selskabsmeddelelse nr. 65/2026 om transaktioner under aktietilbagekøbsprogrammet med en maksimal samlet modydelse på 3,1 mia. kr., hvis anden tranche på op til 1,85 mia. kr. blev indledt 11. august 2026 og senest afsluttes 22. februar 2027.",
@@ -83,12 +83,30 @@
         "source": "ISS A/S (selskabsmeddelelse nr. 69/2026; investorkontakter Michael Vitfell-Rasmussen og Anne Sophie Riis)",
         "url": "https://www.globenewswire.com/news-release/2026/11/16/3403211/0/en/transactions-in-connection-with-share-buyback-programme.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "ISS meddelte, at selskabet har indgaaet en femaarig aftale med et amerikansk finansselskab om integrerede facility services paa flere amerikanske lokationer med en aarlig vaerdi paa omkring 200 mio. kr., med forventet opstart i 1. kvartal 2027 og fuldt omfang ved udgangen af 2. kvartal 2027.",
+        "key": "dcf8efa352464e82",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "ISS, meddelelse \"ISS enters into new partnership with US financial services company\", gengivet paa ISSA's industry-news (ingen navngiven ISS-leder citeret; kontakter oplyst: Charlotte Holm, Michael Vitfell-Rasmussen, Anne Sophie Riis)",
+        "url": "https://www.issa.com/industry-news/iss-enters-into-new-partnership-with-us-financial-services-company/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste i selskabsmeddelelse nr. 70/2026, at selskabet i perioden 16.-20. november 2026 har tilbagekoebt aktier, saa der akkumuleret er koebt 8.095.543 aktier for i alt 2.180.485.333 kr., og at ISS besidder 7.843.918 egne aktier svarende til 4,90 pct. af aktiekapitalen.",
+        "key": "480a23d6fa49b82c",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-26T07:08:57Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 70/2026 (ingen talsperson citeret)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408084/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-21T07:08:46Z",
+  "recordedAt": "2026-11-26T07:08:57Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ISS.CO"
