@@ -1,0 +1,41 @@
+{
+  "contentHash": "6072ca47afa1c3c4",
+  "payload": {
+    "count": 3,
+    "items": [
+      {
+        "claim": "InstallatorGruppen reported that it bought 313,400 of its own shares across five trading days between 27 November and 3 December 2026 under its share buyback programme.",
+        "key": "ce500427ba97ea1a",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-05T07:09:32Z",
+        "source": "InstallatorGruppen A/S, regulatory announcement no. 30, 'Share buyback'",
+        "url": "https://www.globenewswire.com/news-release/2026/12/04/3415376/0/en/regulatory-announcement-no-30-share-buyback.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "InstallatorGruppen stated that the buyback programme was launched on 28 October 2026, runs from 2 November 2026 through 31 March 2027 for a maximum consideration of up to DKK 25m, and that 1,389,450 shares had been repurchased in total for DKK 18,623,777.",
+        "key": "21e1bfb7f0f88db4",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-05T07:09:32Z",
+        "source": "InstallatorGruppen A/S, regulatory announcement no. 30",
+        "url": "https://www.globenewswire.com/news-release/2026/12/04/3415376/0/en/regulatory-announcement-no-30-share-buyback.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "InstallatorGruppen stated that it holds 3,520,343 treasury shares, equal to 1.17% of its 300,503,757 issued shares, and that ABG Sundal Collier acts as financial adviser to the programme.",
+        "key": "c5863aece2767cc4",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-05T07:09:32Z",
+        "source": "InstallatorGruppen A/S, regulatory announcement no. 30",
+        "url": "https://www.globenewswire.com/news-release/2026/12/04/3415376/0/en/regulatory-announcement-no-30-share-buyback.html",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-05T07:09:32Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "IG.CO"
+}

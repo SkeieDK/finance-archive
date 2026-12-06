@@ -1,7 +1,7 @@
 {
-  "contentHash": "a2cad0a1d7679e30",
+  "contentHash": "cdf19db1d6d37bff",
   "payload": {
-    "count": 8,
+    "count": 10,
     "items": [
       {
         "claim": "Novonesis meddelte, at BlackRock, Inc. efter kapitalmarkedslovens § 30 har underrettet selskabet om, at BlackRocks samlede besiddelse pr. 21. oktober 2026 udgør 5,00 pct. af aktiekapitalen mod tidligere 4,99 pct., fordelt på aktier og finansielle instrumenter.",
@@ -74,12 +74,30 @@
         "source": "Novonesis (Novozymes A/S), selskabsmeddelelse via GlobeNewswire (ingen navne eller citater paa siden; detaljerne ligger i bilaget 2026_30_Trading_By_Management, som ikke blev aabnet)",
         "url": "https://www.globenewswire.com/news-release/2026/11/19/3406478/0/en/trading-by-management-and-close-relations-of-management.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Novonesis announced transactions carried out under its share buyback programme, in company announcement no. 31 of 2026.",
+        "key": "d17b2f3de261114c",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Novonesis (Novozymes A/S) as issuer, no individual named on the release",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408259/0/en/transactions-under-novonesis-share-buyback-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novonesis executives said biosolutions can help South Africa's food and beverage sector meet national food-system priorities, with VP Food & Beverage Business for Middle East, India and Africa Jes Thyge Jensen saying biosolutions can help the sector respond to priorities that matter across the food system, and South Africa country manager Nanda Kishore Chanda saying the country needs to look at how it can get more value from its agricultural resources, reduce waste and improve productivity.",
+        "key": "fbb7b24cd0b3f3a4",
+        "publishedAt": "2026-11-26",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Jes Thyge Jensen, VP Food & Beverage Business MEIA, and Nanda Kishore Chanda, Country Manager South Africa, Novonesis",
+        "url": "https://businessexplainer.co.za/economy/2026/11/26/the-biology-trick-that-could-help-lower-food-prices-in-south-africa/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-22T07:10:46Z",
+  "recordedAt": "2026-11-28T07:15:36Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NSIS-B.CO"

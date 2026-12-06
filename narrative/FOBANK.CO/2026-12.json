@@ -1,0 +1,32 @@
+{
+  "contentHash": "e0621d567b587f8d",
+  "payload": {
+    "count": 2,
+    "items": [
+      {
+        "claim": "Føroya Banki offentliggjorde sin finanskalender for 2027 og oplyste at årsregnskabet for 2026 kommer 25. februar 2027 og at generalforsamlingen holdes 18. marts 2027.",
+        "key": "cb5139a9edd11cde",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "Føroya Banki, selskabsmeddelelse nr. 11/2026",
+        "url": "https://www.inderes.fi/en/releases/financial-calendar-2027-4",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Føroya Banki oplyste at aktionærforslag til generalforsamlingen skal være banken i hænde senest 4. februar 2027, og at et eventuelt udbytte vedtaget på generalforsamlingen forventes at være på aktionærernes kontantkonti 23. marts 2027.",
+        "key": "4418d2fb0ad56de6",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "Føroya Banki, selskabsmeddelelse nr. 11/2026",
+        "url": "https://www.inderes.fi/en/releases/financial-calendar-2027-4",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-02T07:09:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "FOBANK.CO"
+}

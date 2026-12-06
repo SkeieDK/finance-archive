@@ -1,0 +1,32 @@
+{
+  "contentHash": "3c8b03510486c8f3",
+  "payload": {
+    "count": 2,
+    "items": [
+      {
+        "claim": "Harboes Bryggeri announced that an extraordinary general meeting was held on 1 December 2026 and that a date has been set for a new extraordinary general meeting, publishing the minutes as an attachment.",
+        "key": "f922dc9cb6fa9d8c",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-05T07:09:32Z",
+        "source": "Harboes Bryggeri A/S, selskabsmeddelelse nr. 10 2026/2027, 'Ekstraordinaer generalforsamling afholdt i Harboes Bryggeri A/S - dato for ny ekstraordinaer generalforsamling'",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412682/0/da/ekstraordin%C3%A6r-generalforsamling-afholdt-i-harboes-bryggeri-a-s-dato-for-ny-ekstraordin%C3%A6r-generalforsamling.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Harboes Bryggeri stated in its financial calendar that the half-year report is due on 17 December 2026, the Q3 report on 31 March 2027 and the annual report on 24 June 2027.",
+        "key": "207b3030847c666b",
+        "publishedAt": "2026-12-05",
+        "recordedAt": "2026-12-05T07:09:32Z",
+        "source": "Harboes Bryggeri A/S investor site, events/financial calendar",
+        "url": "https://investor.harboes.com/investor",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-05T07:09:32Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "HARB-B.CO"
+}

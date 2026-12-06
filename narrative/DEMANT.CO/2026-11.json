@@ -1,7 +1,7 @@
 {
-  "contentHash": "d6cbfd4d0036ce77",
+  "contentHash": "76da3142705150d2",
   "payload": {
-    "count": 3,
+    "count": 10,
     "items": [
       {
         "claim": "Praesident og adm. direktoer Soeren Nielsen sagde, at Demant leverede et meget staerkt tredje kvartal med 21% omsaetningsvaekst for koncernen.",
@@ -29,12 +29,75 @@
         "source": "Demant A/S, Interim Management Statement for Q3 2026",
         "url": "https://www.inderes.fi/en/releases/demant-as-interim-management-statement-for-q3-2026",
         "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde på sin kapitalmarkedsdag, at selskabet sænker sin ambition for organisk vækst på mellemlangt til langt sigt til 5-7 pct. årligt, mod tidligere 6-8 pct.",
+        "key": "70b6528c3e462661",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde, at selskabet venter en vækst i omsætningen i lokale valutaer på 6-9 pct. årligt inklusive opkøb.",
+        "key": "37436cbab1a13d14",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde, at resultatet for 2026 nu mere sandsynligt lander i den øvre ende af forventningerne, altså organisk vækst på 7-8 pct. og EBIT før særlige poster på 4.700-5.000 mio. kr.",
+        "key": "c33713746db9e6b8",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde, at der fra fjerde kvartal 2026 til udgangen af 2027 vil blive returneret mindst 3 mia. kr. til aktionærerne gennem aktietilbagekøb, og at yderligere uddelinger ventes i de følgende år.",
+        "key": "6b3b9eaecd35e05a",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde, at markedet for høresundhed ventes at vokse omkring 5 pct. årligt målt på værdi, og 4-6 pct. årligt korrigeret for gennemsnitlige salgspriser.",
+        "key": "55f1b77bedf888b0",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant sagde, at høreapparatmarkedet i 2027 ventes at vokse i den lave ende af intervallet 4-6 pct. målt på værdi, og at den fulde forventning til 2027 kommer med årsrapporten for 2026 den 9. februar 2027.",
+        "key": "95efb6f5038fe6c1",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026'",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant holdt kapitalmarkedsdag på hovedkvarteret i Smørum under temaet 'Leading Hearing Healthcare', med adm. direktør Søren Nielsen på temaoplægget og finansdirektør René Schneider på de finansielle løfter.",
+        "key": "8c6b6be8bfeccda5",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Demant A/S, investornyhed 'Capital Markets Day 2026', dagsordenen",
+        "url": "https://mfn.se/nir/a/demant/demant-a-s-investor-news-capital-markets-day-2026-75d53340",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-08T07:08:14Z",
+  "recordedAt": "2026-11-29T07:10:48Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DEMANT.CO"

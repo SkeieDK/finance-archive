@@ -1,7 +1,7 @@
 {
-  "contentHash": "b5d156044c76226d",
+  "contentHash": "624dd0d321155d77",
   "payload": {
-    "count": 5,
+    "count": 9,
     "items": [
       {
         "claim": "ROCKWOOL har i sin finanskalender for 2026 oplyst, at rapporten for de foerste ni maaneder af 2026 offentliggoeres 25. november 2026, og at den stille periode forud loeber fra 11. oktober til 25. november 2026.",
@@ -47,12 +47,48 @@
         "source": "Nick Wilson, Managing Director, ROCKWOOL UK & Ireland, gengivet i Builders Merchants Journal",
         "url": "https://buildersmerchantsjournal.net/rockwool-reveals-communications-and-marketing-director",
         "verifiedAs": null
+      },
+      {
+        "claim": "ROCKWOOL meddelte, at selskabet justerer sine forventninger til 2026 til en EBIT-margin paa omkring 12 pct. mod tidligere 13-14 pct. og en omsaetningsvaekst paa omkring 5 pct. i lokale valutaer mod tidligere 5-7 pct., med et investeringsniveau paa omkring 750 mio. euro ekskl. opkoeb.",
+        "key": "12bace69b9e252bf",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "ROCKWOOL A/S, selskabsmeddelelse nr. 24-2026 til Nasdaq Copenhagen",
+        "url": "https://www.globenewswire.com/news-release/2026/11/25/3410204/0/en/higher-than-expected-energy-related-costs-lead-to-adjusted-ebit-margin-outlook.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Jes Munk Hansen sagde, at vaesentligt hoejere energipriser end forventet har presset marginerne, at selskabet gennemfoerer yderligere salgsprisstigninger med virkning tidligt i det nye aar, og at energipriserne er grunden til, at helaarsforventningen til EBIT-marginen justeres.",
+        "key": "e71350e675d174d2",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "Jes Munk Hansen, adm. direktoer (CEO) i ROCKWOOL A/S, citeret i selskabsmeddelelse nr. 24-2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/25/3410204/0/en/higher-than-expected-energy-related-costs-lead-to-adjusted-ebit-margin-outlook.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ROCKWOOL oplyste, at omsaetningen i tredje kvartal 2026 var 915 mio. euro svarende til en vaekst paa 2,4 pct. i lokale valutaer, at volumen faldt som foelge af svaghed i visse europaeiske noeglemarkeder, og at forsyningsbegraensninger i Nordamerika daempede baade vaekst og indtjening - hvilket selskabet vil imoedegaa ved at fremskynde import fra Europa fra fjerde kvartal.",
+        "key": "e99921c8ce068187",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "ROCKWOOL A/S, selskabsmeddelelse nr. 24-2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/25/3410204/0/en/higher-than-expected-energy-related-costs-lead-to-adjusted-ebit-margin-outlook.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ROCKWOOL oplyste, at EBIT for de foerste ni maaneder af 2026 var 351 mio. euro svarende til en margin paa 12,5 pct., og at tallet indeholder en nedskrivning paa 12 mio. euro knyttet til omprioriterede kapacitetsinvesteringer, heraf 3 mio. euro i tredje kvartal.",
+        "key": "43d357f1e0ce563a",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "ROCKWOOL A/S, selskabsmeddelelse nr. 24-2026 (Kim Junge Andersen, Chief Financial Officer, angivet som kontaktperson)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/25/3410204/0/en/higher-than-expected-energy-related-costs-lead-to-adjusted-ebit-margin-outlook.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-19T07:11:00Z",
+  "recordedAt": "2026-11-30T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ROCK-B.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "b9be8ab3795bdda2",
+  "contentHash": "32ef514c6344ff73",
   "payload": {
-    "count": 6,
+    "count": 11,
     "items": [
       {
         "claim": "DSV meddelte i selskabsmeddelelse nr. 1178, at BlackRock, Inc. har underrettet selskabet om, at BlackRocks besiddelse pr. 22. oktober 2026 oversteg 5 pct.-grænsen, opgjort i aktier/stemmerettigheder og finansielle instrumenter, og at underretningen er sket efter kapitalmarkedslovens § 30.",
@@ -56,12 +56,57 @@
         "source": "DSV A/S, selskabsmeddelelse nr. 1182 (ingen ledelsescitater; Stig Frederiksen og Alexander Plenborg anfoert som IR-kontakter)",
         "url": "https://www.globenewswire.com/news-release/2026/11/17/3404323/0/en/dsv-1182-share-buyback-in-dsv-a-s.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "DSV A/S announced, in Company Announcement No. 1183, the status of the share buyback programme it began on 21 October 2026, stating that the programme runs until 1 February 2027 and is conducted under the EU Market Abuse Regulation safe-harbour rules.",
+        "key": "b3e7946234da7c45",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "DSV A/S company announcement, no individual named",
+        "url": "https://investor.dsv.com/news-releases/news-release-details/dsv-1183-share-buyback-dsv",
+        "verifiedAs": null
+      },
+      {
+        "claim": "DSV announced a three-year sustainable aviation fuel agreement with Cathay Cargo, described as DSV's first airline partner in Asia for scaling SAF, with Senior Vice President Global Air Product Stefan Krikken saying the partnership creates long-term demand for SAF produced in Asia and Cathay's Director Cargo Dominic Perret saying scaling SAF requires collaboration across the aviation and logistics value chain.",
+        "key": "6722bb4841c20584",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Stefan Krikken, SVP Global Air Product, DSV; Dominic Perret, Director Cargo, Cathay, on DSV's own press page",
+        "url": "https://www.dsv.com/en/about-dsv/press/news/dsv-enters-into-long-term-agreement-with-cathay-cargo-as-their-first-partner-in-asia-to-scale-sustainable-aviation-fuel--2960336",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Air Cargo News reported the DSV-Cathay Cargo SAF agreement, quoting Stefan Krikken saying the deal supports the regional production and supply needed to scale SAF use, and reporting DSV's statement that it will source all the SAF for the deal from Asia to give suppliers more predictable demand.",
+        "key": "30c47f120a9db7ff",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Stefan Krikken, DSV, via Air Cargo News",
+        "url": "https://www.aircargonews.net/sustainability/2026/11/dsv-and-cathay-cargo-partner-on-saf-in-asia/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Seeking Alpha contributor Dhierin Bechai wrote that Schenker cost savings had improved DSV's profitability despite weak volumes, that problems integrating the Road division had hurt service reliability and volumes, and that a portion of the annual synergies is delayed into 2027.",
+        "key": "8ade63b6afbe94c6",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Dhierin Bechai, Seeking Alpha / The Aerospace Forum",
+        "url": "https://seekingalpha.com/article/4971803-dsv-the-schenker-integration-broke-the-investment-thesis-did-not",
+        "verifiedAs": null
+      },
+      {
+        "claim": "MarketScreener's DSV news feed recorded that Bernstein said DSV's Road unit recovery is moving in the right direction.",
+        "key": "e170b8b931b9205f",
+        "publishedAt": "2026-11-20",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Bernstein, no individual analyst named, as listed by MarketScreener",
+        "url": "https://www.marketscreener.com/quote/stock/DSV-A-S-65289675/news/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-22T07:10:46Z",
+  "recordedAt": "2026-11-28T07:15:36Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DSV.CO"

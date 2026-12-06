@@ -1,0 +1,41 @@
+{
+  "contentHash": "d73784ad88dbbdbe",
+  "payload": {
+    "count": 3,
+    "items": [
+      {
+        "claim": "ISS meddelte at selskabets beholdning af egne aktier er kommet over 5 pct. af aktiekapitalen, og at det pr. 30. november 2026 ejede 5,06 pct. af aktiekapitalen og stemmerettighederne som følge af det igangværende tilbagekøbsprogram.",
+        "key": "884896e56cdc68b7",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 72/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411693/0/en/treasury-shares-exceeding-5-of-share-capital.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ISS gentog at formålet med tilbagekøbet er at udlodde overskudslikviditet til aktionærerne, nærmere bestemt at nedsætte aktiekapitalen og at opfylde forpligtelser fra selskabets aktiebaserede incitamentsprogrammer.",
+        "key": "992caf7a53f9947f",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 72/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411693/0/en/treasury-shares-exceeding-5-of-share-capital.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste at programmet blev annonceret 19. februar 2026 med en ramme på højst 3,1 mia. kr. over 12 måneder til senest 22. februar 2027, og at anden tranche på op til 1,85 mia. kr. begyndte 11. august 2026.",
+        "key": "8efbf401976d81ea",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 71/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411681/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-02T07:09:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "ISS.CO"
+}

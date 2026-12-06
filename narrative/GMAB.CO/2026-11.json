@@ -1,7 +1,7 @@
 {
-  "contentHash": "a205a64ec6762516",
+  "contentHash": "7a52fd94723158e1",
   "payload": {
-    "count": 16,
+    "count": 17,
     "items": [
       {
         "claim": "Genmabs Chief Medical Officer Tahamtan Ahmadi sagde om opdaterede fase 2-data for petosemtamab plus pembrolizumab: \"These findings strengthen our confidence in petosemtamab's potential\" til at goere en forskel i foerstelinjebehandling af hoved-halskraeft, og pegede paa responser i baade HPV-positiv og HPV-negativ sygdom.",
@@ -146,12 +146,21 @@
         "source": "Genmab A/S, selskabsmeddelelse (ingen citeret talsperson; kontakter angivet som Marisol Peron, Senior Vice President, Global Communications & Corporate Affairs, og Andrew Carlsen, Vice President, Head of Investor Relations)",
         "url": "https://ir.genmab.com/news-releases/news-release-details/grant-restricted-stock-units-and-warrants-employees-genmab-25",
         "verifiedAs": null
+      },
+      {
+        "claim": "Genmab meddelte, at selskabet har offentliggjort sine vedtægter dateret den 18. november 2026, og at de er tilgængelige på Genmabs hjemmeside.",
+        "key": "2c04650f470684d8",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-29T07:10:48Z",
+        "source": "Genmab A/S, selskabsmeddelelse 'Genmab A/S has published its Articles of Association'; kontaktpersoner i udsendelsen er Marisol Peron, Senior Vice President, Global Communications & Corporate Affairs, og Andrew Carlsen, Vice President, Head of Investor Relations",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-has-published-its-articles-association-105",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-23T07:11:27Z",
+  "recordedAt": "2026-11-29T07:10:48Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "GMAB.CO"

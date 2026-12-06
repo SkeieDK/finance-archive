@@ -1,7 +1,7 @@
 {
-  "contentHash": "f650402bc35a5cc3",
+  "contentHash": "2bdf875b7739c9a2",
   "payload": {
-    "count": 13,
+    "count": 15,
     "items": [
       {
         "claim": "InstallatoerGruppen offentliggjorde sin trading statement for 3. kvartal 2026 og sagde, at den organiske vaekst var 15,2 pct. i kvartalet, at omsaetningen steg 42,8 pct. aar-til-aar, at den justerede EBITA-margin faldt til 8,4 pct. fra 10,0 pct. aaret foer - haenfoert til en stoerre andel af projektarbejde med lavere margin og hoejere centrale omkostninger - og at forventningerne til 2026 fastholdes.",
@@ -119,12 +119,30 @@
         "source": "InstallatørGruppen A/S, regulatorisk meddelelse nr. 28; kontaktpersoner angivet som Morten Reedtz Kjellev (Head of ESG & Communications) og Maximillian Hjorth Beste (Head of M&A and Investor Relations)",
         "url": "https://investors.installergroup.com/news-releases/news-release-details/regulatory-announcement-no-28-share-buyback",
         "verifiedAs": null
+      },
+      {
+        "claim": "InstallatoerGruppen meddelte, at Poul Sejr Nielsen Service A/S og Poul Sejr Nielsen EL A/S nu er en del af koncernen efter godkendelse fra Konkurrence- og Forbrugerstyrelsen, at de to selskaber leverer service og totalloesninger inden for el og VVS til private, offentlige og erhvervskunder, og at de oevrige dele af Poul Sejr Nielsen Holding ApS ikke er omfattet af aftalen.",
+        "key": "fa640e240648bebc",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "InstallatoerGruppen A/S, pressemeddelelse (ingen navngivne citater; kontaktpersoner angivet: Maximillian Hjorth Beste, Head of M&A and Investor Relations, og Morten Reedtz Kjellev, Head of Communications and ESG)",
+        "url": "https://investors.installergroup.com/news-releases/news-release-details/poul-sejr-nielsen-service-and-poul-sejr-nielsen-el-are-now-part",
+        "verifiedAs": null
+      },
+      {
+        "claim": "InstallatoerGruppen oplyste i selskabsmeddelelse nr. 29, at der under tilbagekoebsprogrammet paa op til 25 mio. kr. - lanceret 28. oktober 2026 og loebende fra 2. november 2026 til 31. marts 2027 - i perioden 20.-26. november 2026 akkumuleret er koebt 1.076.050 aktier til gennemsnitskurs 13,31 for i alt 14.327.334 kr., og at selskabet herefter ejer 3.206.943 egne aktier svarende til 1,07 pct. af de 300.503.757 udstedte aktier.",
+        "key": "2c2a7f8e43704fbb",
+        "publishedAt": "2026-11-27",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "InstallatoerGruppen A/S, selskabsmeddelelse nr. 29 (programmet udfoeres af ABG Sundal Collier)",
+        "url": "https://investors.installergroup.com/news-releases/news-release-details/regulatory-announcement-no-29-share-buyback",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-24T07:09:55Z",
+  "recordedAt": "2026-11-30T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "IG.CO"

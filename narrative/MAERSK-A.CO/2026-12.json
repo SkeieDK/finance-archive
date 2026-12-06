@@ -1,0 +1,41 @@
+{
+  "contentHash": "113da6397e75337a",
+  "payload": {
+    "count": 3,
+    "items": [
+      {
+        "claim": "A.P. Møller - Mærsk oplyste at selskabet i uge 48 købte 1.250 A-aktier og 4.385 B-aktier i markedet samt 615 B-aktier fra Fonden, og at beholdningen af egne aktier derefter udgør ca. 2,33 pct. af aktiekapitalen.",
+        "key": "f3c138e71c229220",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "A.P. Møller - Mærsk A/S",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3412180/0/en/transactions-in-connection-with-share-buy-back-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller - Mærsk gentog at anden fase af tilbagekøbsprogrammet løber fra 13. august 2026 til 29. januar 2027 og er begrænset til en samlet markedsværdi på 3,15 mia. kr., og at Fonden deltager pro rata i forhold til de aktier, der købes under programmet.",
+        "key": "8c51a439ba7fb6de",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "A.P. Møller - Mærsk A/S",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3412180/0/en/transactions-in-connection-with-share-buy-back-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Mærsk meddelte kunderne at selskabet har gennemgået sin emissionstillægsafgift (EMS/ESS) for første kvartal 2027 med virkning fra 1. januar 2027, beregnet ud fra en gennemsnitlig EUA-pris på 85,48 euro i perioden 16. august til 15. november 2026, og at selskabet har truffet en kommerciel beslutning om ikke at viderefakturere omkostninger fra det britiske ETS, fordi effekten aktuelt er minimal.",
+        "key": "9c1ffcafb4d189ce",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "Maersk, rate announcement",
+        "url": "https://www.maersk.com/news/articles/2026/12/01/emissions-surcharge-ems-ess",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-02T07:09:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "MAERSK-A.CO"
+}

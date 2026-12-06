@@ -1,0 +1,50 @@
+{
+  "contentHash": "2e4fb20383b30666",
+  "payload": {
+    "count": 4,
+    "items": [
+      {
+        "claim": "Novonesis announced the transactions carried out during 23-27 November 2026 under the first tranche of its share buyback programme, stating that the tranche began on 14 September 2026 and runs to 17 December 2026 and that the company will acquire B shares of an aggregate value of up to EUR 75 million.",
+        "key": "e8a7e6d651b98504",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-03T07:17:35Z",
+        "source": "Novonesis (Novozymes A/S), company announcement no. 32 of 2026; investor contacts named in the release are Tobias Bjorklund, Anders Enevoldsen and Louise Pugholm Aabo; distributed via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411740/0/en/transactions-under-novonesis-share-buyback-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "In the same announcement Novonesis stated that the buyback is conducted under the Market Abuse Regulation and the Safe Harbour rules, that it separately sold B shares during the week in connection with incentive programmes which it said were not part of the buyback, and that following the reported transactions it held treasury shares corresponding to 0.5% of the share capital.",
+        "key": "e079388844864634",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-03T07:17:35Z",
+        "source": "Novonesis (Novozymes A/S), company announcement no. 32 of 2026, PDF attachment '2026_32_Share_buyback'",
+        "url": "https://ml-eu.globenewswire.com/Resource/Download/f4c428c0-9a17-416c-a6b2-10b709cfdee0",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novonesis announced a notification of trading by management and close relations of management, reporting transactions in its B shares under ISIN DK0060336014.",
+        "key": "ddff05c8194abb79",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-03T07:17:35Z",
+        "source": "Novonesis (Novozymes A/S), company announcement no. 33 of 2026, distributed via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/02/3414009/0/en/trading-by-management-and-close-relations-of-management.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "The announcement disclosed that Henrik Joerck Nielsen, described as EVP of Human Health Biosolutions and Strategy, notified an initial-notification sale of 1,000 Novonesis B shares executed on 2 December 2026 on XCSE, filed under Article 19 of the Market Abuse Regulation.",
+        "key": "17003e6b06150f5b",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-03T07:17:35Z",
+        "source": "Henrik Joerck Nielsen, EVP of Human Health Biosolutions and Strategy, as notified in Novonesis company announcement no. 33 of 2026, PDF attachment '2026_33_Trading_By_Management'",
+        "url": "https://ml-eu.globenewswire.com/Resource/Download/b108ae74-23f2-41d5-90a2-bbf83cd110ac",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-03T07:17:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "NSIS-B.CO"
+}

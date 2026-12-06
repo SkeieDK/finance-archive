@@ -1,7 +1,7 @@
 {
-  "contentHash": "f34ad6a58404e1b2",
+  "contentHash": "a3e2bf7861192293",
   "payload": {
-    "count": 8,
+    "count": 9,
     "items": [
       {
         "claim": "Ambu sagde, at selskabet lancerer et fleksibelt, navigerbart sugeadgangssheath (FANS) til brug med aScope 5 Uretero ved nyrestensindgreb, tilgængeligt fra november 2026 i USA (FDA-clearet) og Europa (CE-mærket).",
@@ -74,12 +74,21 @@
         "source": "Ambu A/S, bestyrelsens forslag i indkaldelsen til generalforsamlingen 2026",
         "url": "https://www.inderes.fi/en/releases/notice-of-annual-general-meeting-of-ambu-as-1",
         "verifiedAs": null
+      },
+      {
+        "claim": "Ambu oplyste, at selskabet i perioden 16.-20. november 2026 købte 423.000 egne aktier for i alt 37.553.392 kr. under sit aktietilbagekoebsprogram paa 400 mio. kr., og at beholdningen af egne aktier herefter udgoer 9.064.687 aktier svarende til 3,4 pct. af aktiekapitalen.",
+        "key": "a6d30dd5d567deaa",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-30T07:10:09Z",
+        "source": "Ambu A/S, selskabsmeddelelse \"Transactions under Ambu's share buyback program\" (kontaktpersoner angivet: Lisa Bedell Clive, Head of Investor Relations, og Tine Bjorn Schmidt, Director of Global Brand & Communications)",
+        "url": "https://www.inderes.fi/en/releases/transactions-under-ambus-share-buyback-program-29",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-14T07:09:24Z",
+  "recordedAt": "2026-11-30T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "AMBU-B.CO"

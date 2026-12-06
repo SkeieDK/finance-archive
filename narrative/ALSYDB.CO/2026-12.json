@@ -1,0 +1,32 @@
+{
+  "contentHash": "742b85857095fd6a",
+  "payload": {
+    "count": 2,
+    "items": [
+      {
+        "claim": "AL Sydbank oplyste at banken i uge 48 købte 38.000 egne aktier under det aktietilbagekøbsprogram på 1.100 mio. kr., som banken offentliggjorde 25. februar 2026, og at programmet gennemføres med henblik på nedsættelse af aktiekapitalen og vil være afsluttet senest 31. januar 2027.",
+        "key": "54f69d4efdd2cc6a",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "AL Sydbank A/S, selskabsmeddelelse nr. 67/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411741/0/da/aktietilbagek%C3%B8b-i-al-sydbank-a-s-transaktioner-i-uge-48.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Danmarks Nationalbank meddelte at AL Sydbank A/S bliver primary dealer i danske statsobligationer og skatkammerbeviser fra 1. januar 2027.",
+        "key": "ad20383eb46cf97a",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "Danmarks Nationalbank",
+        "url": "https://globenewswire.com/news-release/2026/12/01/3412650/0/da/ny-primary-dealer-p%C3%A5-det-danske-statspapirmarked.html",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-02T07:09:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "ALSYDB.CO"
+}

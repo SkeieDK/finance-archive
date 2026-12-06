@@ -1,7 +1,7 @@
 {
-  "contentHash": "696880e39104d872",
+  "contentHash": "855243bb027471fd",
   "payload": {
-    "count": 8,
+    "count": 11,
     "items": [
       {
         "claim": "Royal Unibrew rapporterede i selskabsmeddelelse nr. 55/2026 ugens handler under aktietilbagekøbsprogrammet, der blev annonceret 17. august 2026 og løber fra 18. august til 18. december 2026, og gentog, at den samlede transaktionsværdi ikke vil overstige DKK 300 mio.",
@@ -74,12 +74,39 @@
         "source": "Royal Unibrew A/S, selskabsmeddelelse nr. 59/2026",
         "url": "https://www.globenewswire.com/news-release/2026/11/16/3403506/0/en/share-buy-back-program.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Deutsche Bank said it had downgraded Royal Unibrew to sell from hold, citing downside risk to consensus earnings from the loss of the PepsiCo distribution rights in Denmark, Finland and the Baltics effective 2029, and arguing that the market is pricing the profitability impact inadequately.",
+        "key": "d7124065af0eb91e",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Deutsche Bank, no individual analyst named, reported by Maria Ponnezhath for Investing.com",
+        "url": "https://www.investing.com/news/analyst-ratings/here-is-why-deutsche-bank-downgraded-royal-unibrew-shares-5050293",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Royal Unibrew announced, as Company Announcement No. 60 of 2026, the weekly progress of the share buy-back programme it launched on 17 August 2026, stating that the programme runs from 18 August to 18 December 2026 under the safe-harbour rules of the EU Market Abuse Regulation.",
+        "key": "7947da26a8d5555c",
+        "publishedAt": "2026-11-23",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Royal Unibrew A/S; contact listed as Flemming Ole Nielsen, Head of Investor Relations; no executive quotes in the release",
+        "url": "https://www.globenewswire.com/news-release/2026/11/23/3408229/0/en/share-buy-back-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A second outlet carried the same Deutsche Bank message, reporting that the bank had cut Royal Unibrew to sell over risks from the lost Pepsi contract and that consensus forecasts assuming large 2030 cost savings or full recovery of lost volumes were optimistic.",
+        "key": "6ea5d382877fb8d0",
+        "publishedAt": "2026-11-25",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Deutsche Bank, as reported by the Rallies.ai news desk",
+        "url": "https://rallies.ai/news/db-cuts-royal-unibrew-to-sell-over-risks-from-pepsi-contract-loss-76db1365506674da",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-17T07:09:50Z",
+  "recordedAt": "2026-11-28T07:15:36Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "RBREW.CO"

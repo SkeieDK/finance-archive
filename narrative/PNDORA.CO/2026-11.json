@@ -1,7 +1,7 @@
 {
-  "contentHash": "8adb400c7db09dd7",
+  "contentHash": "3a25eb7831dae6ac",
   "payload": {
-    "count": 4,
+    "count": 8,
     "items": [
       {
         "claim": "Berta de Pablos-Barbier sagde: \"Pandora's growth engine is re-energising.\"",
@@ -38,12 +38,48 @@
         "source": "Pandora A/S, selskabsmeddelelse om ledelsens og nærtståendes handler (Company Announcement No. 1020)",
         "url": "https://www.globenewswire.com/news-release/2026/11/11/3400509/0/en/trading-in-pandora-a-s-shares-by-board-members-executives-and-associated-persons.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Pandora announced, in Company Announcement No. 1021, that board member Lars Sandahl Soerensen had reported a purchase of Pandora shares, increasing his holding.",
+        "key": "1461521b700ff3ad",
+        "publishedAt": "2026-11-24",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Pandora A/S as issuer; the person named in the notification is Lars Sandahl Soerensen, member of the Board of Directors",
+        "url": "https://www.pandoragroup.com/news/27981",
+        "verifiedAs": null
+      },
+      {
+        "claim": "J.P. Morgan said it had upgraded Pandora to overweight from neutral, citing improving brand momentum and lower silver prices allowing the company to adjust its metal mix, and said it expects fourth-quarter like-for-like growth to come in above consensus.",
+        "key": "948ba6369589f0b9",
+        "publishedAt": "2026-11-27",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "J.P. Morgan, no individual analyst named, as part of a 2027 European luxury and sporting-goods outlook note, reported by Investing.com",
+        "url": "https://ca.investing.com/news/economy-news/jp-morgan-sees-luxury-sales-stagnating-in-2027-but-which-category-stands-out-4982962",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Boersvarlden reported the same J.P. Morgan rating change on Pandora as part of a round of Nordic and European consumer-goods recommendation moves.",
+        "key": "80ebb7de370921d1",
+        "publishedAt": "2026-11-27",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "J.P. Morgan, reported by Boersvarlden",
+        "url": "https://borsvarlden.com/artiklar/jp-morgan-hojer-pandora-och-swatch-sanker-adidas-och-puma",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Oekonomisk Ugebrev wrote that, after a stronger-than-expected third quarter, Pandora's management had guided to negative-to-flat like-for-like growth in the fourth quarter and to a materially lower reported EBIT margin in 2027 mainly because of higher silver prices, while still targeting a margin above its current medium-term ambition; the piece reports CFO Anders Boyer as saying Japanese revenue is now a multiple of its 2023 level but rejecting third-quarter growth rates as a basis for the forecast and defining medium term as four to five years, and reports DNB Carnegie analyst Lars Topholm as arguing Japan's rising revenue share should matter more to the market.",
+        "key": "aea182544467face",
+        "publishedAt": "2026-11-26",
+        "recordedAt": "2026-11-28T07:15:36Z",
+        "source": "Morten W. Langer, Oekonomisk Ugebrev, reporting CFO Anders Boyer and analyst Lars Topholm (DNB Carnegie)",
+        "url": "https://ugebrev.dk/ledelse/pandora-efter-staerkt-q3-kommer-en-haard-afmatning/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-11"
   },
   "periodEnd": "2026-11",
-  "recordedAt": "2026-11-12T07:10:28Z",
+  "recordedAt": "2026-11-28T07:15:36Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "PNDORA.CO"

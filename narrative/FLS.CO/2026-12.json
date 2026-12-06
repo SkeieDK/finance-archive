@@ -1,0 +1,32 @@
+{
+  "contentHash": "41ead85c3a74d0bf",
+  "payload": {
+    "count": 2,
+    "items": [
+      {
+        "claim": "FLSmidth oplyste at selskabet i perioden 23.-27. november købte egne aktier under det tilbagekøbsprogram, der blev igangsat 18. maj 2026 med en ramme på højst 1,0 mia. kr. og højst 2.300.000 aktier, svarende til ca. 4,0 pct. af aktiekapitalen.",
+        "key": "bde0cdf44b9a288e",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "FLSmidth & Co. A/S, selskabsmeddelelse nr. 60-2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411662/0/en/flsmidth-transactions-under-share-buy-back-programme.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FLSmidth oplyste at selskabet efter ugens transaktioner havde en beholdning af egne aktier på 5.151.644 stk., svarende til 8,94 pct. af den samlede aktiekapital.",
+        "key": "006e1c79ee163daf",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-02T07:09:35Z",
+        "source": "FLSmidth & Co. A/S, selskabsmeddelelse nr. 60-2026",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411662/0/en/flsmidth-transactions-under-share-buy-back-programme.html",
+        "verifiedAs": null
+      }
+    ],
+    "month": "2026-12"
+  },
+  "periodEnd": "2026-12",
+  "recordedAt": "2026-12-02T07:09:35Z",
+  "source": "narrative",
+  "sourceVersion": null,
+  "ticker": "FLS.CO"
+}
