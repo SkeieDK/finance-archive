@@ -1,7 +1,7 @@
 {
-  "contentHash": "d2a579b4f9625d13",
+  "contentHash": "714d325163b9303f",
   "payload": {
-    "count": 4,
+    "count": 6,
     "items": [
       {
         "claim": "Coloplast meddelte, at generalforsamlingen den 1. december 2026 godkendte årsrapporten for 2025/26 og et slutudbytte på 18,00 kr. pr. aktie, så det samlede udbytte for 2025/26 udgør 23,00 kr. pr. aktie inklusive det tidligere udbetalte interim-udbytte på 5,00 kr.",
@@ -38,12 +38,30 @@
         "source": "ad-hoc-news.de, referat af Coloplasts selskabsmeddelelse nr. 14/2026",
         "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/coloplast-stock-agm-approves-dkk-18-00-year-end-dividend/70574168",
         "verifiedAs": null
+      },
+      {
+        "claim": "Coloplast oplyste at generalforsamlingen den 1. december godkendte aarsrapporten for 2025/26 og vedtog et slutudbytte paa 18,00 kr. pr. aktie, saa det samlede udbytte for 2025/26 bliver 23,00 kr. pr. aktie inklusive det tidligere udbetalte interimudbytte paa 5,00 kr.",
+        "key": "5f6bb42757099f49",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "Coloplast A/S, selskabsmeddelelse nr. 14/2026 om beslutninger paa den ordinaere generalforsamling",
+        "url": "https://www.marketscreener.com/news/coloplast-a-s-announcement-no-14-2026-a-decisions-at-the-annual-general-meeting-ce7851dfde80f62c",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Coloplast oplyste at Charl van Zyl blev valgt ind som nyt bestyrelsesmedlem, at de oevrige medlemmer blev genvalgt, og at bestyrelsen efterfoelgende konstituerede sig med Niels B. Christiansen som formand og Niels Peter Louis-Hansen som naestformand.",
+        "key": "0b3c6026f4d250ab",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "Coloplast A/S, selskabsmeddelelse nr. 14/2026 om beslutninger paa den ordinaere generalforsamling",
+        "url": "https://www.marketscreener.com/news/coloplast-a-s-announcement-no-14-2026-a-decisions-at-the-annual-general-meeting-ce7851dfde80f62c",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-04T07:08:47Z",
+  "recordedAt": "2026-12-09T07:09:15Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "COLO-B.CO"

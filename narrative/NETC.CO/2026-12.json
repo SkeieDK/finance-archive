@@ -1,7 +1,7 @@
 {
-  "contentHash": "7c7ecad3b48b9e76",
+  "contentHash": "5b48beab62262b18",
   "payload": {
-    "count": 2,
+    "count": 4,
     "items": [
       {
         "claim": "Netcompany Group A/S offentliggjorde selskabsmeddelelse nr. 78/2026 med den ugentlige rapportering af tilbagekoebstransaktioner for handelsdagene 23.-27. november samt akkumulerede koeb og den deraf foelgende egenbeholdning, og gentog at programmets formaal er at tilpasse kapitalstrukturen og opfylde forpligtelser knyttet til aktiebaserede incitamentsprogrammer.",
@@ -20,12 +20,30 @@
         "source": "Netcompany Group A/S, der videreformidler en meddelelse fra Chr. Augustinus Fabrikker Aktieselskab (selskabsmeddelelse nr. 79/2026)",
         "url": "https://www.globenewswire.com/news-release/2026/11/30/3411847/0/en/major-shareholder-announcement.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Netcompany oplyste i selskabsmeddelelse nr. 81/2026, at selskabets beholdning af egne aktier som led i aktietilbagekoebsprogrammet nu overstiger 5 pct. af aktiekapitalen, jf. kapitalmarkedslovens paragraf 31, og at beholdningen pr. 8. december 2026 udgjorde 2.306.554 egne aktier svarende til 5,0 pct. af aktiekapital og stemmerettigheder.",
+        "key": "586826f8c5953088",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Netcompany Group A/S, selskabsmeddelelse nr. 81/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3418200/0/en/treasury-shares.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Netcompany oplyste i selskabsmeddelelse nr. 80/2026 om ugens transaktioner under aktietilbagekoebsprogrammet, at der i perioden 30. november til 4. december 2026 blev koebt 33.550 aktier, at programmet hidtil har koebt 1.952.953 aktier, og at selskabet efter koebene og vesting af restricted share units holdt 2.295.554 egne aktier svarende til 4,99 pct. af aktiekapitalen.",
+        "key": "9741ed1628375ff0",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Netcompany Group A/S, selskabsmeddelelse nr. 80/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-01T07:21:18Z",
+  "recordedAt": "2026-12-11T07:08:37Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NETC.CO"

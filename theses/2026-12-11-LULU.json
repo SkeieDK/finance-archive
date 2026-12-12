@@ -1,0 +1,92 @@
+{
+  "contentHash": "c5c01552f6738a68",
+  "payload": {
+    "claim": "Upgrade toward BUY would need all of the following:\n- North American comparable sales turning flat-to-positive for at least two consecutive quarters, without heavier markdowns.\n- Gross margin stabilising at or above 56% excluding tariff refunds.\n- FY2028 consensus EPS revisions turning upward.\n\nDowngrade toward REDUCE/AVOID would follow any of these:\n- Q4 FY2026 results or FY2027 guidance implying revenue declines persisting into a second year with EBIT margin below 15%.\n- Evidence of continued share loss to Alo or Vuori.\n- The securities class actions producing findings that question the accuracy of the company's disclosures or accounts, which would escalate the integrity gate.",
+    "conviction": "Low",
+    "prediction": {
+      "anchorFiscalYear": 2026,
+      "basis": "annual",
+      "confidence": 0.7,
+      "fiscalYear": 2028,
+      "metric": "ebit_margin_pct",
+      "op": "<",
+      "reasoning": "Several facts point to a lower margin. Revenue is guided about -7% this year and comps are -13%. Profits are falling roughly four times as fast as revenue, and consensus FY2028 EPS of 7.33 (still being cut) implies an EBIT margin in the low-to-mid teens. On that basis I expect margins two years out to stay well below the 19.9% FY2026 level and the own-history 2-year p25 of 17%. The price's mild -1.7% decline assumption looks too kind about how far earnings fall before they trough.",
+      "statedYearsAhead": 2,
+      "value": 17
+    },
+    "producedBy": {
+      "mode": "api",
+      "model": "claude-opus-5-5"
+    },
+    "references": {
+      "baseRate": {
+        "approximated": null,
+        "fromMedian3": {
+          "own": {
+            "n": 16,
+            "p": 0.13
+          },
+          "peers": {
+            "n": 100,
+            "p": 0.22
+          },
+          "start": 22.17
+        },
+        "horizonYears": 2,
+        "own": {
+          "n": 16,
+          "p": 0.25
+        },
+        "peers": {
+          "n": 100,
+          "p": 0.28
+        }
+      },
+      "holdsToday": false,
+      "market": {
+        "capped": null,
+        "discountRatePct": 9.8,
+        "horizonYears": 10,
+        "impliedGrowthBandPct": [
+          -2.1,
+          -1.7
+        ],
+        "impliedGrowthPct": -1.7,
+        "metric": "owner_earnings_growth_pct",
+        "terminalGrowthPct": 2.5
+      },
+      "seen": {
+        "annual": [
+          {
+            "source": "report",
+            "value": 19.91,
+            "year": 2026
+          },
+          {
+            "source": "report",
+            "value": 23.67,
+            "year": 2025
+          },
+          {
+            "source": "report",
+            "value": 22.17,
+            "year": 2024
+          }
+        ],
+        "ttm": []
+      },
+      "statusQuo": {
+        "period": "FY2026",
+        "value": 19.91
+      }
+    },
+    "resolveBy": "2029-06-30",
+    "ticker": "LULU",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2029-06-30",
+  "recordedAt": "2026-12-11T14:49:55.815Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "LULU"
+}

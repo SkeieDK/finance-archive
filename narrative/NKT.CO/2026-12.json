@@ -1,7 +1,7 @@
 {
-  "contentHash": "c92cbfc1d5550c9a",
+  "contentHash": "ec068ad1579a8624",
   "payload": {
-    "count": 9,
+    "count": 10,
     "items": [
       {
         "claim": "NKT A/S meddelte i selskabsmeddelelse nr. 21, at selskabet havde modtaget en storaktionaermeddelelse fra BlackRock, Inc. om at dets kontrollerede selskab BlackRock Investment Management (UK) Limited var faldet under 5 pct.-graensen for stemmerettigheder.",
@@ -83,12 +83,21 @@
         "source": "NKT A/S, investorside med oversigt over selskabsmeddelelser",
         "url": "https://investors.nkt.com/",
         "verifiedAs": null
+      },
+      {
+        "claim": "NKT offentliggjorde sin finanskalender for 2027 med aarsrapport 2026 den 12. februar, generalforsamling den 17. marts, Q1-rapport den 5. maj, H1-rapport den 12. august og Q1-Q3-rapport den 4. november, og med frist for forslag til generalforsamlingen den 3. februar.",
+        "key": "0af9f9a3f7ecdfee",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "NKT A/S, investor news, med IR-chef Jacob Johansen og kommunikationschef Louise Westh Naldal som kontaktpersoner",
+        "url": "https://investors.nkt.com/company-announcements/2026/release-of-financial-calendar-2027/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-06T07:09:33Z",
+  "recordedAt": "2026-12-11T07:08:37Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NKT.CO"

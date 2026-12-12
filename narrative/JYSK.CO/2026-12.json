@@ -1,7 +1,7 @@
 {
-  "contentHash": "41f2452dd43a1bea",
+  "contentHash": "d0743d3d11449650",
   "payload": {
-    "count": 2,
+    "count": 5,
     "items": [
       {
         "claim": "Jyske Bank oplyste at banken i uge 48 fortsatte sit tilbagekøbsprogram, som løber fra 5. februar 2026 til og med senest 29. januar 2027 med en ramme på op til 3 mia. kr., og at beholdningen af egne aktier derefter svarer til 4,40 pct. af aktiekapitalen.",
@@ -20,12 +20,39 @@
         "source": "Danske Andelskassers Bank A/S, selskabsmeddelelse nr. 11/2026, underskrevet af adm. direktør Jan Pedersen",
         "url": "https://www.globenewswire.com/news-release/2026/11/23/3408101/0/da/unders%C3%B8gelse-af-muligheden-for-udstedelse-af-supplerende-kapital-tier-2.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste i meddelelsen «Share repurchase programme: Transactions of week 49 2026», at banken har handlet egne aktier i dagene 30. november til 4. december under det program på op til 3 mia. kr., der blev iværksat med selskabsmeddelelse nr. 11/2026 og løber til senest 29. januar 2027, og at der i alt er købt 2.614.772 aktier til en gennemsnitskurs på 981,64 kr. for 2.566.773.549 kr., hvorefter banken ejer 2.614.772 egne aktier svarende til ca. 4,49 % af aktiekapitalen.",
+        "key": "ce005897091b1add",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-07T07:08:35Z",
+        "source": "Jyske Bank, meddelelse om aktietilbagekøb for uge 49 2026; kontaktperson angivet som finansdirektør Birger Krøgh Nielsen",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416033/0/en/share-repurchase-programme-transactions-of-week-49-2026.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste om tilbagekøb af egne aktier i uge 49 under det program, der blev igangsat med selskabsmeddelelse nr. 11/2026 af 5. februar 2026 med en ramme på 3 mia. kr. og løbetid til senest 29. januar 2027, og anførte, at 'efter ovennævnte transaktioners valør vil Jyske Bank eje 2.614.772 stk. egne aktier', svarende til 4,49 pct. af aktiekapitalen.",
+        "key": "c818f78c39c5578a",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-12T08:30:00Z",
+        "source": "Jyske Bank; kontaktperson Birger Krøgh Nielsen, økonomidirektør",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416033/0/da/aktietilbagek%C3%B8b-transaktioner-i-uge-49-2026.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste i indberetning 14/2026 om transaktioner foretaget af personer med ledelsesansvar; bilaget er betegnet 'Erik Gadeberg - 2026.12.08'.",
+        "key": "4e55e2c2930ff45f",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-12T08:30:00Z",
+        "source": "Jyske Bank, indberetning 14/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417995/0/en/transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-02T07:09:35Z",
+  "recordedAt": "2026-12-12T08:30:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "JYSK.CO"

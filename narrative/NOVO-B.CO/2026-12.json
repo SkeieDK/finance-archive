@@ -1,7 +1,7 @@
 {
-  "contentHash": "6daeb4b16d182f80",
+  "contentHash": "9d538c03accab857",
   "payload": {
-    "count": 13,
+    "count": 15,
     "items": [
       {
         "claim": "Novo Nordisk offentliggjorde i selskabsmeddelelse nr. 70/2026 sin ugentlige opdatering om aktietilbagekoebsprogrammet med koeb af B-aktier foretaget mellem 23. og 27. november samt akkumuleret status mod den erklaerede plan om at tilbagekoebe for op til 15 mia. kr. i de 12 maaneder fra 4. februar 2026, med programmet loebende til 1. februar 2027.",
@@ -119,12 +119,30 @@
         "source": "Jacob Sten Petersen, group vice president R&D External Innovation, Novo Nordisk",
         "url": "https://www.unite.ai/novo-nordisk-opens-autonomous-ai-lab-and-global-biotech-incubator/",
         "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk meddelte, at selskabet lancerer Wegovy i tabletform i Danmark den 21. december som alternativ til de forfyldte injektionspenne til voksne med overvaegt eller fedme, og at hoejere doser ventes efter nytaar.",
+        "key": "294b0662c1f76472",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Mads W. OE. Larsen, general manager for Novo Nordisk i Danmark, citeret i Euronews: pillen er baseret paa dansk forskning og produktion, og vi er stolte af nu at lancere den i Danmark",
+        "url": "https://www.euronews.com/2026/12/07/novos-weight-loss-pill-to-become-available-in-denmark-on-21-december",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk offentliggjorde eksplorative post-hoc-analyser af Wegovy hos kvinder med overvaegt eller fedme uden diabetes, publiceret i The Lancet Obstetrics, Gynaecology & Women's Health, med vaegttab og relaterede helbredsmaal opgjort paa tvaers af praemenopause, perimenopause og postmenopause; selskabet anfoerte, at de to doser ikke blev sammenlignet direkte.",
+        "key": "d6f530794a77ffff",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Tina Vilsboell, senior medical officer for Diabetes & Obesity i Novo Nordisk: vaegten fortaeller kun en del af den forbedring, der ses med Wegovy; samt Dr. Emilia Huvinen, speciallaege i obstetrik og gynaekologi, som siger at fundene giver klinikere mere evidens til samtalen om behandlingsmuligheder gennem overgangsalderen",
+        "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=921922",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-06T07:09:33Z",
+  "recordedAt": "2026-12-11T07:08:37Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NOVO-B.CO"

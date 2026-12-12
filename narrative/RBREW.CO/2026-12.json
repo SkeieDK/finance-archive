@@ -1,7 +1,7 @@
 {
-  "contentHash": "6cc4ab34664b1780",
+  "contentHash": "d63bdd12aa434039",
   "payload": {
-    "count": 4,
+    "count": 5,
     "items": [
       {
         "claim": "Royal Unibrew announced, in company announcement no. 61/2026, that it had carried out further transactions under the DKK 300m share buy-back programme launched on 17 August 2026 and running from 18 August to 18 December 2026, reporting the daily purchases made in the week of 23-27 November and the resulting treasury holding as a share of its share capital.",
@@ -38,12 +38,21 @@
         "source": "ProInvestor.com short-position overview citing Finanstilsynet; no individual named",
         "url": "https://proinvestor.com/nyheder/overblik-disse-selskaber-er-shortet-paa-det-danske-aktiemarked-1796193509440",
         "verifiedAs": null
+      },
+      {
+        "claim": "Royal Unibrew oplyste i selskabsmeddelelse nr. 62/2026, at handlerne 30. november til 4. december bragte det samlede tilbagekøb op på 618.614 aktier til en gennemsnitskurs på DKK 434,88 og en transaktionsværdi på DKK 269.021.599, og at selskabet herefter ejer 2.401.202 egne aktier svarende til ca. 4,9 pct. af aktiekapitalen; programmet blev annonceret 17. august 2026, løber 18. august til 18. december 2026 og har en ramme på højst DKK 300 mio.",
+        "key": "9a34f645d3426e76",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-08T07:08:34Z",
+        "source": "Royal Unibrew A/S, selskabsmeddelelse nr. 62/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416227/0/en/share-buy-back-program.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-08T07:08:34Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "RBREW.CO"

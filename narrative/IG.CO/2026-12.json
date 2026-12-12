@@ -1,7 +1,7 @@
 {
-  "contentHash": "6072ca47afa1c3c4",
+  "contentHash": "9c6c674e4d9d38e0",
   "payload": {
-    "count": 3,
+    "count": 6,
     "items": [
       {
         "claim": "InstallatorGruppen reported that it bought 313,400 of its own shares across five trading days between 27 November and 3 December 2026 under its share buyback programme.",
@@ -29,12 +29,39 @@
         "source": "InstallatorGruppen A/S, regulatory announcement no. 30",
         "url": "https://www.globenewswire.com/news-release/2026/12/04/3415376/0/en/regulatory-announcement-no-30-share-buyback.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "InstallatørGruppen meddelte, at selskabet etablerer sig i Østrig som sit tredje marked efter Danmark og Schweiz, og at Beatrix Ostermann udnævnes til Country CEO for Østrig med virkning fra 1. januar 2027.",
+        "key": "b871c1b73fc9cac8",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-10T07:09:09Z",
+        "source": "InstallatørGruppen A/S, selskabsmeddelelse (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417964/0/en/installat%C3%B8rgruppen-expands-into-austria-and-appoints-beatrix-ostermann-as-country-ceo.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Koncernchef Niels Eldrup Meidahl sagde i meddelelsen, at \"Austria is a natural next step for InstallatørGruppen\", og at selskabet med Beatrix Ostermann får \"a leader who knows the Austrian industry from the inside\".",
+        "key": "c96848a3e2cdf490",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-10T07:09:09Z",
+        "source": "Niels Eldrup Meidahl, Group CEO, InstallatørGruppen, citeret i selskabsmeddelelsen",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417964/0/en/installat%C3%B8rgruppen-expands-into-austria-and-appoints-beatrix-ostermann-as-country-ceo.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Beatrix Ostermann sagde i meddelelsen, at hun ser frem til at bygge InstallerGroup op i Østrig sammen med de mange dygtige installationsvirksomheder i landet, og selskabet oplyste, at hun har over 30 års ledelseserfaring i den østrigske bygningsinstallations- og teknikgrossistbranche, bl.a. som direktør for BWT i Østrig og Ungarn.",
+        "key": "d61976668c63e1d5",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-10T07:09:09Z",
+        "source": "Beatrix Ostermann, Country CEO Østrig, InstallatørGruppen, citeret i selskabsmeddelelsen",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417964/0/en/installat%C3%B8rgruppen-expands-into-austria-and-appoints-beatrix-ostermann-as-country-ceo.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-05T07:09:32Z",
+  "recordedAt": "2026-12-10T07:09:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "IG.CO"

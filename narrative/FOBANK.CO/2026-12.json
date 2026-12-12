@@ -1,7 +1,7 @@
 {
-  "contentHash": "e0621d567b587f8d",
+  "contentHash": "ef15172152f8fe0e",
   "payload": {
-    "count": 2,
+    "count": 5,
     "items": [
       {
         "claim": "Føroya Banki offentliggjorde sin finanskalender for 2027 og oplyste at årsregnskabet for 2026 kommer 25. februar 2027 og at generalforsamlingen holdes 18. marts 2027.",
@@ -20,12 +20,39 @@
         "source": "Føroya Banki, selskabsmeddelelse nr. 11/2026",
         "url": "https://www.inderes.fi/en/releases/financial-calendar-2027-4",
         "verifiedAs": null
+      },
+      {
+        "claim": "Føroya Banki meddelte, at «Moody's Rating has affirmed Føroya Banki's ratings», herunder A3 long-term issuer rating og A2 long-term deposit rating, og at «Moody's has changed the outlook on the long-term issuer rating from negative to stable».",
+        "key": "9cdf30cf29e3af18",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-07T07:08:35Z",
+        "source": "Føroya Banki, selskabsmeddelelse «Moody's affirms ratings and changes issuer rating outlook to stable»",
+        "url": "https://www.inderes.fi/en/releases/moodys-affirms-ratings-and-changes-issuer-rating-outlook-to-stable",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FinScans beskrev Moody's-afgørelsen som en ændring af Føroya Bankis issuer-rating-outlook til stabil, med baseline credit assessment uændret på baa2, og tilskrev selve nyheden Nasdaq Nordic; banken citeres ikke i artiklen.",
+        "key": "657d2d35bf5e9a6b",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-07T07:08:35Z",
+        "source": "FinScans, med Nasdaq Nordic som angivet kilde",
+        "url": "https://finscans.com/news/2026/12/02/moodys-shifts-foroya-banki-issuer-rating-outlook-to-stable",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Daily Northern skrev med henvisning til KVF, at de opgjorte indlånsoverskud for de færøske banker pr. september også omfatter indlån og udlån i Føroya Bankis filial i Grønland.",
+        "key": "157bc0a44fa5dada",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-12T08:26:00Z",
+        "source": "Daily Northern, med KVF som oprindelig kilde",
+        "url": "https://www.dailynorthern.com/41891/faroese-banks-report-3-6-billion-kroner-deposit-surplus/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-02T07:09:35Z",
+  "recordedAt": "2026-12-12T08:26:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "FOBANK.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "58d5c7404f410ef9",
+  "contentHash": "df30d4b3098fde97",
   "payload": {
-    "count": 1,
+    "count": 6,
     "items": [
       {
         "claim": "Danske Bank oplyste at banken i uge 48 købte 69.306 egne aktier, og at de akkumulerede køb under programmet svarer til 1,394 pct. af aktiekapitalen.",
@@ -11,12 +11,57 @@
         "source": "Danske Bank A/S, selskabsmeddelelse nr. 57/2026",
         "url": "https://www.globenewswire.com/news-release/2026/11/30/3411689/0/en/danske-bank-share-buy-back-programme-transactions-in-week-48.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Danske Bank oplyste i selskabsmeddelelse nr. 57/2026, at banken i uge 48 (23.-27. november) tilbagekøbte 69.306 aktier til en gennemsnitskurs på 357,0193 kr. for i alt 24.743.583 kr., og at der under programmet er købt 11.368.956 aktier svarende til 1,394 % af aktiekapitalen.",
+        "key": "52fb5b0a08fa34b9",
+        "publishedAt": "2026-11-30",
+        "recordedAt": "2026-12-07T07:08:35Z",
+        "source": "Danske Bank A/S, selskabsmeddelelse nr. 57/2026",
+        "url": "https://www.inderes.fi/releases/danske-bank-share-buy-back-programme-transactions-in-week-48-2",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Danske Bank oplyste i meddelelse nr. 96/2026, at APMH Invest A/S i forbindelse med bankens aktietilbagekøbsprogram løbende sælger aktier pro rata.",
+        "key": "82e2c9c68df3365a",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-07T07:08:35Z",
+        "source": "Danske Bank A/S, meddelelse nr. 96/2026 om ledende medarbejderes transaktioner",
+        "url": "https://www.globenewswire.com/news-release/2026/12/04/3415391/0/en/danske-bank-a-s-transactions-by-persons-discharging-managerial-responsibilities.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Danske Bank oplyste i selskabsmeddelelse nr. 58/2026 om tilbagekøb af egne aktier i uge 49 under det program på 4,5 mia. kr., som banken annoncerede 5. februar 2026, og som efter meddelelsen løber til senest 29. januar 2027.",
+        "key": "dafa4b5715fe0b26",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-12T08:22:00Z",
+        "source": "Danske Bank A/S, selskabsmeddelelse nr. 58/2026; kontaktperson Claus Ingar Jensen, Head of Group Investor Relations",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416068/0/da/aktietilbagek%C3%B8b-i-danske-bank-transaktioner-i-uge-49.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "S&P Global Ratings fastholdt Danske Banks langsigtede rating i fremmed valuta på A+ med positive outlook.",
+        "key": "28f70d671ce2f024",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-12T08:22:00Z",
+        "source": "S&P Global Ratings, gengivet af Cbonds",
+        "url": "https://cbonds.com/news/4225931/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Danske Bank oplyste i meddelelse nr. 98/2026 om ændring i aktiebesiddelser hos bankens indberetningspligtige efter EU-forordningen om markedsmisbrug; bilaget er betegnet som overførsel af aktieløn til Carsten Egeriis.",
+        "key": "0918506ea89a177e",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-12T08:22:00Z",
+        "source": "Danske Bank A/S, meddelelse nr. 98/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/11/3419803/0/da/danske-bank-a-s-ledende-medarbejderes-transaktioner.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-02T07:09:35Z",
+  "recordedAt": "2026-12-12T08:22:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DANSKE.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "b150f0d3966b5ed6",
+  "contentHash": "9e6d439c1e1cbb82",
   "payload": {
-    "count": 4,
+    "count": 5,
     "items": [
       {
         "claim": "GN Store Nord meddelte den 1. december, at selskabet igangsætter et nyt aktietilbagekøbsprogram på op til 1.000 mio. kr. efter lukningen af salget af høreapparatforretningen, og at 'the purpose of the share buyback program initiated today is to reduce GN's share capital'.",
@@ -38,12 +38,21 @@
         "source": "Finwire (via finwire.io), artikel om GN Store Nord",
         "url": "https://finwire.io/news/stock-markets-news/why-is-gn-store-nord-stock-rallying-today",
         "verifiedAs": null
+      },
+      {
+        "claim": "GN Store Nord rapporterede at der i perioden 1. til 7. december blev tilbagekoebt 552.683 aktier under programmet, og at selskabet herefter ejer 5.852.862 egne aktier svarende til ca. 3,9 pct. af aktiekapitalen og stemmerettighederne.",
+        "key": "cbdfa6f9597de95e",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "GN Store Nord A/S, selskabsmeddelelse om transaktioner under aktietilbagekoebsprogrammet",
+        "url": "https://www.globenewswire.com/news-release/2026/12/08/3416982/0/en/transactions-in-relation-to-share-buyback-program.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-04T07:08:47Z",
+  "recordedAt": "2026-12-09T07:09:15Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "GN.CO"

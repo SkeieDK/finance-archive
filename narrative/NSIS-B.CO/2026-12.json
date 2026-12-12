@@ -1,7 +1,7 @@
 {
-  "contentHash": "2e4fb20383b30666",
+  "contentHash": "f9f0ee76500bb5a6",
   "payload": {
-    "count": 4,
+    "count": 5,
     "items": [
       {
         "claim": "Novonesis announced the transactions carried out during 23-27 November 2026 under the first tranche of its share buyback programme, stating that the tranche began on 14 September 2026 and runs to 17 December 2026 and that the company will acquire B shares of an aggregate value of up to EUR 75 million.",
@@ -38,12 +38,21 @@
         "source": "Henrik Joerck Nielsen, EVP of Human Health Biosolutions and Strategy, as notified in Novonesis company announcement no. 33 of 2026, PDF attachment '2026_33_Trading_By_Management'",
         "url": "https://ml-eu.globenewswire.com/Resource/Download/b108ae74-23f2-41d5-90a2-bbf83cd110ac",
         "verifiedAs": null
+      },
+      {
+        "claim": "Novonesis (Novozymes A/S) udsendte igen meddelelsen 'Transactions under Novonesis' share buyback program' for NSIS B; opgørelsen henvises til bilaget 2026_34_Share_buyback og fremgår ikke af selve udsendelsen.",
+        "key": "2d575745a3fb76b2",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-08T07:08:34Z",
+        "source": "Novonesis (Novozymes A/S), selskabsmeddelelse via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416158/0/en/transactions-under-novonesis-share-buyback-program.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-08T07:08:34Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NSIS-B.CO"

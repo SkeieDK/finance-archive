@@ -1,7 +1,7 @@
 {
-  "contentHash": "fe66feefe81da208",
+  "contentHash": "3a4bd20501703c09",
   "payload": {
-    "count": 6,
+    "count": 7,
     "items": [
       {
         "claim": "DSV A/S announced in company announcement no. 1184 the transactions carried out under the share buyback programme it initiated on 21 October 2026 (announcement no. 1174) and which runs until 1 February 2027, stating that the programme is executed under the EU Market Abuse Regulation safe-harbour rules, reporting purchases up to and including trading day 28 on 27 November 2026, and stating that DSV after these transactions holds under 1% of its issued share capital.",
@@ -56,12 +56,21 @@
         "source": "Doan Thi Diem Hang, Director of Key Account Management, DSV Air & Sea Vietnam, speaking 2 December at the Vietnam M&A Forum in Ho Chi Minh City; reported by Vietnam Investment Review",
         "url": "https://vir.com.vn/people-at-the-heart-of-post-merger-integration-of-dsv-and-db-schenker-166464.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "DSV oplyste i selskabsmeddelelse nr. 1184, at selskabet frem til og med handelsdag 28 (27. november) havde tilbagekøbt 481.760 egne aktier under det program, der blev igangsat 21. oktober 2026 og løber til 1. februar 2027 med en ramme på DKK 1.500 mio. og 2.600.000 aktier, og at selskabet herefter ejer 2.147.710 egne aktier svarende til 0,89 pct. af aktiekapitalen.",
+        "key": "99864a390c2935e7",
+        "publishedAt": "2026-12-01",
+        "recordedAt": "2026-12-08T07:08:34Z",
+        "source": "DSV A/S, selskabsmeddelelse nr. 1184 (formel meddelelse uden ledelsescitater; IR-kontakter Stig Frederiksen og Alexander Plenborg)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412648/0/en/dsv-1184-share-buyback-in-dsv-a-s.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-08T07:08:34Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DSV.CO"

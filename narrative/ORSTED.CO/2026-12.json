@@ -1,7 +1,7 @@
 {
-  "contentHash": "3a8e7e01fd970824",
+  "contentHash": "1ae389b58db929ba",
   "payload": {
-    "count": 3,
+    "count": 6,
     "items": [
       {
         "claim": "Oersted offentliggjorde i selskabsmeddelelse nr. 11/2026 sin finanskalender for 2027 og oplyste, at selskabet planlaegger at udsende aarsrapporten for 2026 den 5. februar 2027, afholde ordinaer generalforsamling 7. april 2027 og udsende delaarsrapporter 5. maj, 12. august og 4. november 2027, med frist 23. februar 2027 for aktionaerers forslag til dagsordenen.",
@@ -29,12 +29,39 @@
         "source": "Mitch Lawler, Simply Wall St (udgivet via Yahoo Finance)",
         "url": "https://finance.yahoo.com/markets/stocks/articles/rsted-cph-orsted-stock-looks-151745355.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Klima-, energi- og forsyningsministeriet meddelte, at regeringen og en raekke partier har indgaaet aftale om at justere udbuddet af 1 GW havvind ved Nordsoeen Syd, fremrykke projektet og haeve stoetteloftet til 26,2 mia. kr. netto over en 20-aarig stoetteperiode, hvor den faktiske stoette afhaenger af det vindende bud og elpriserne.",
+        "key": "5fe634ffd0411c86",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Samira Nawa, klima-, energi- og forsyningsminister, som siger at groen stroem i Europa er fremtiden; aftalepartierne Jesper Petersen (S), Nils Broegger (SF), Mathilde Hjort Bressum (V), Ellen Emilie (M), Anders Storgaard (K), Lisbeth Torfing (EL), Betina Kastbjerg (DD), Anna Bjerre (ALT) og Anastasia Milthers (RV) udtaler sig ligeledes i meddelelsen",
+        "url": "https://www.kefm.dk/aktuelt/nyheder/ny-aftale-om-havvindsudbud-i-nordsoeen",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Oersted kaldte den nye politiske havvindaftale positiv og sagde, at den baner vejen for det naeste havvindprojekt i Danmark, og at det er positivt at regeringen og aftalepartierne bygger videre paa de seneste havvindudbud.",
+        "key": "87cdbc2fc2ca6b13",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Ulrik Stridbaek, chef for Regulatory & Public Affairs i Oersted, i skriftlig kommentar til EnergiWatch, gengivet af Proinvestor",
+        "url": "https://proinvestor.com/nyheder/oersted-hilser-milliardstoette-til-dansk-havvind-velkommen-1796815452047",
+        "verifiedAs": null
+      },
+      {
+        "claim": "JPMorgan haevede torsdag morgen sin anbefaling af Oersted fra neutral til overweight; begrundelsen fremgik ikke af gengivelsen.",
+        "key": "7c8a41eff50ccf52",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "JPMorgan, gengivet af MarketWire via Proinvestor med Bloomberg News som kilde, refereret i Smartinvesterings markedsopdatering",
+        "url": "https://smartinvestering.dk/analyser/nyt-om-markedet/markedet-i-dag-10-december-2026/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-06T07:09:33Z",
+  "recordedAt": "2026-12-11T07:08:37Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ORSTED.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "d73784ad88dbbdbe",
+  "contentHash": "3300544f5f39dd93",
   "payload": {
-    "count": 3,
+    "count": 4,
     "items": [
       {
         "claim": "ISS meddelte at selskabets beholdning af egne aktier er kommet over 5 pct. af aktiekapitalen, og at det pr. 30. november 2026 ejede 5,06 pct. af aktiekapitalen og stemmerettighederne som følge af det igangværende tilbagekøbsprogram.",
@@ -29,12 +29,21 @@
         "source": "ISS A/S, selskabsmeddelelse nr. 71/2026",
         "url": "https://www.globenewswire.com/news-release/2026/11/30/3411681/0/en/transactions-in-connection-with-share-buyback-programme.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste i selskabsmeddelelse nr. 73/2026 om transaktioner under aktietilbagekøbsprogrammet, angav formålet som at 'redistribute excess cash to shareholders' gennem kapitalnedsættelse og dækning af aktiebaserede incitamentsprogrammer, og anførte, at 'the second tranche of up to DKK 1.85 billion commenced on 11 August 2026 and will complete no later than 22 February 2027' inden for en samlet ramme på 3,1 mia. kr.",
+        "key": "c6f26b902cd8aa96",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-12T08:28:00Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 73/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-02T07:09:35Z",
+  "recordedAt": "2026-12-12T08:28:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ISS.CO"

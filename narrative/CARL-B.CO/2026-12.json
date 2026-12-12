@@ -1,7 +1,7 @@
 {
-  "contentHash": "f1b6e59fb3c404fa",
+  "contentHash": "619966ec19d412e4",
   "payload": {
-    "count": 6,
+    "count": 8,
     "items": [
       {
         "claim": "Carlsberg Group announced that Carlsberg Vietnam had inaugurated a rooftop solar installation at its Phu Bai Brewery in Hue City, presenting it as a step towards the group's stated 'Brewing Tomorrow' net-zero-by-2040 ambition and following the brewery's 2025 capacity expansion; the release carried no executive quotes and named Danish Ambassador to Vietnam Lina Gandloese Hansen and Hue City People's Committee Vice Chairman Tran Huu Thuy Giang as attendees at the 19 November inauguration.",
@@ -56,12 +56,30 @@
         "source": "UBS analysts, as reported by Finwire and republished by MarketScreener; no individual analyst named",
         "url": "https://www.marketscreener.com/news/ubs-raises-target-price-for-carlsberg-to-dkk-1-190-1-100-reiterates-buy-ce7851dcd88eff26",
         "verifiedAs": null
+      },
+      {
+        "claim": "Economic Times rapporterede, at Carlsberg India efter alt at dømme lancerer en børsnotering på ca. USD 700 mio. i den kommende uge med foreløbige datoer 14.-16. december, at udbuddet alene er et offer for sale af 8,64 crore aktier fra hovedaktionæren South Asian Breweries, at selskabet venter en værdisætning omkring USD 4 mia., og at Kotak Mahindra Capital, Citigroup Global Markets India og JP Morgan India står for udbuddet.",
+        "key": "e904d0887f660af4",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-08T07:08:34Z",
+        "source": "Economic Times, refereret af News Minimalist (AI-genereret sammendrag, ingen navngivne personer citeret)",
+        "url": "https://newsminimalist.com/articles/carlsberg-india-to-launch-dollar700-million-ipo-next-week-c6a851c6",
+        "verifiedAs": null
+      },
+      {
+        "claim": "I et andet referat af Economic Times-rapporteringen gentages de foreløbige noteringsdatoer 14.-16. december og offer for sale-strukturen på 8,64 crore aktier fra South Asian Breweries, med tilføjelsen at tilsynsindleveringerne ifølge rapporteringen viser faldende FY26-omsætning som følge af ændret afgiftspolitik i Uttar Pradesh.",
+        "key": "f6c9139e899812b3",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-08T07:08:34Z",
+        "source": "Economic Times, refereret af TheReader.AI (AI-genereret sammendrag med redaktionelt tilsyn, ingen navngivne personer citeret)",
+        "url": "https://thereader.ai/news/market/carlsberg-india-likely-to-launch-700-million-ipo-next-week-6b17583ee70d8fd83f41ade1",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-08T07:08:34Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "CARL-B.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "f049ee13379a0402",
+  "contentHash": "f5b3b54696085c5e",
   "payload": {
-    "count": 4,
+    "count": 8,
     "items": [
       {
         "claim": "Genmab meddelte den 1. december en kapitalforhøjelse på 123.974 nye aktier à nominelt 1 kr. som følge af medarbejderes udnyttelse af warrants, og oplyste at forhøjelsen sker 'without any preemption rights for the existing shareholders'.",
@@ -38,12 +38,48 @@
         "source": "Genmab A/S, Form 6-K indsendt til U.S. Securities and Exchange Commission",
         "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000175/gmab_20261202x6kx2.htm",
         "verifiedAs": null
+      },
+      {
+        "claim": "AbbVie og Genmab oplyste at den amerikanske indsendelse for epcoritamab i kombination med R-CHOP til nydiagnosticeret diffust storcellet B-cellelymfom bliver forsinket, og at selskaberne efter FDA-feedback paa et pre-submission-moede om fase 3-studiet EPCORE DLBCL-2 vil gennemfoere en yderligere uafhaengig vurdering af de eksisterende data for at bekraefte de tidligere udmeldte topline-resultater foer indsendelse.",
+        "key": "51093b2de9d138fa",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "AbbVie og Genmab, faelles meddelelse om epcoritamabs regulatoriske tidslinje",
+        "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+        "verifiedAs": null
+      },
+      {
+        "claim": "AbbVie og Genmab oplyste at de arbejder sammen med FDA om de naeste skridt og er forpligtede paa at indsende 'as soon as possible'.",
+        "key": "aee9c5024ccd25ce",
+        "publishedAt": "2026-12-04",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "AbbVie og Genmab, faelles meddelelse om epcoritamabs regulatoriske tidslinje",
+        "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Genmabs investor relations-chef Andrew Carlsen kaldte 2026 'truly a spectacular year' med tre sene datalaesninger paa EPKINLY, Rina-S og petosemtamab, og sagde at selskabet 'stand to lose our DARZALEX royalties starting in 2029' og derfor har maattet hente aktiver eksternt.",
+        "key": "803a3372cdb88eff",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "Andrew Carlsen, Head of Investor Relations, Genmab, paa Citis Annual Global Healthcare Conference",
+        "url": "https://www.investing.com/news/transcripts/genmab-at-citi-healthcare-conference-three-drug-wins-reshape-outlook-93CH-5062112",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Andrew Carlsen sagde at Genmab vil 'delever to below three times gross by end of 2027' og samtidig forblive betydeligt profitabelt, og at selskabets peak-salgsforventninger er mindst 3 mia. USD for EPKINLY, mindst 2 mia. USD for Rina-S og 'multi-billion' for petosemtamab.",
+        "key": "14556884d7a15f61",
+        "publishedAt": "2026-12-02",
+        "recordedAt": "2026-12-09T07:09:15Z",
+        "source": "Andrew Carlsen, Head of Investor Relations, Genmab, paa Citis Annual Global Healthcare Conference",
+        "url": "https://www.investing.com/news/transcripts/genmab-at-citi-healthcare-conference-three-drug-wins-reshape-outlook-93CH-5062112",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-04T07:08:47Z",
+  "recordedAt": "2026-12-09T07:09:15Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "GMAB.CO"

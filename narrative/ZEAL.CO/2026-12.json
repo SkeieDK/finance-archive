@@ -1,7 +1,7 @@
 {
-  "contentHash": "0c58c36b57386936",
+  "contentHash": "0aa74cc66df2d2d3",
   "payload": {
-    "count": 6,
+    "count": 8,
     "items": [
       {
         "claim": "BioSpace bragte samme pressemeddelelse om Zealand Pharmas deltagelse i Citi 2026 Global Healthcare Conference med Adam Steensberg som taler.",
@@ -56,12 +56,30 @@
         "source": "Zealand Pharmas CEO (ikke navngivet i transskriptionen), paa Citi 2026 Global Healthcare Conference",
         "url": "https://www.investing.com/news/transcripts/zealand-pharma-at-citi-annual-global-healthcare-conference-2026-obesity-push-93CH-5059239",
         "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma meddelte, at Steven Smith, MD, udnaevnes til Chief Medical Officer og afloeser David Kendall, MD, der fratraeder den 20. december 2026 for at tiltraede en medtech-rolle i USA, og at CMO-kontoret skal vaere selskabets ledende eksterne medicinske stemme frem mod launch readiness og Metabolic Frontier 2030-strategien.",
+        "key": "1d4859768b766a93",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Adam Steensberg, praesident og CEO i Zealand Pharma, som siger at Smith allerede har bidraget betydeligt og vil vaere en vital stemme og figur, naar selskabet gaar ind i naeste fase; Steven Smith siger selv, at han er inspireret af teamene og stolt og begejstret for at tage CMO-rollen paa dette vigtige tidspunkt",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416673/0/en/zealand-pharma-appoints-steven-smith-md-as-chief-medical-officer.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma meddelte i selskabsmeddelelse nr. 57/2026, at bestyrelsen har forhoejet aktiekapitalen med 1.944 kr. ved udnyttelse af medarbejderwarrants, og at aktiekapitalen efter registrering hos Erhvervsstyrelsen vil udgoere 71.611.949 kr. fordelt paa samme antal aktier og stemmer, hvorefter de nye aktier optages til handel paa Nasdaq Copenhagen.",
+        "key": "893c148900104c4a",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-11T07:08:37Z",
+        "source": "Zealand Pharma A/S, selskabsmeddelelse nr. 57/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/10/3419612/0/en/zealand-pharma-increases-its-share-capital-as-a-result-of-the-exercise-of-employee-warrants.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-06T07:09:33Z",
+  "recordedAt": "2026-12-11T07:08:37Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ZEAL.CO"
