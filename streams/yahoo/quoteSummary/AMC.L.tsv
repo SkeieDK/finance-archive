@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-12-19T10:24:02.516Z		200	8710	f9cd8442588bd234c489955546d29cf232354596b4073812d5de266a2c26b3ca	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMC.L?formatted=false&modules=summaryDetail%2CfinancialData%2CdefaultKeyStatistics%2CsummaryProfile%2CinsiderTransactions%2CinsiderHolders%2CupgradeDowngradeHistory
+2026-12-19T10:24:02.660Z		200	3311	79e44011a44e24e5db31d80d493f167b7a7da2c139ccf3210aa2503b2d8a8440	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMC.L?formatted=false&modules=assetProfile%2CmajorHoldersBreakdown
+2026-12-19T10:24:04.148Z		200	5305	0af38b91fac5349f520d337da15db6fd144285050a98fd973d6064450ab462ac	ja	https://query2.finance.yahoo.com/v10/finance/quoteSummary/AMC.L?formatted=false&modules=earningsTrend%2CrecommendationTrend%2CearningsHistory

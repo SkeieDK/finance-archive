@@ -1,7 +1,7 @@
 {
-  "contentHash": "a9264897c5ef4c8c",
+  "contentHash": "46c4ffa281576f9e",
   "payload": {
-    "count": 10,
+    "count": 11,
     "items": [
       {
         "claim": "AaB announced it was ending its cooperation with head coach Steffen Hoejer with immediate effect, said assistant Rasmus Wuertz would lead the team in the year's final match away to Vendsyssel FF on 5 December, and stated that work to find a permanent successor had been initiated.",
@@ -92,12 +92,21 @@
         "source": "Simon Ydesen, journalist, Nordjyske, newsletter column",
         "url": "https://nordjyske.dk/nyheder/sport/nyhedsbrev-jeg-tvivler-paa-at-en-ny-traener-loeser-aab-s-tendens-til-sportslig-slingrekurs/6269825",
         "verifiedAs": null
+      },
+      {
+        "claim": "Aalborg Boldspilklub offentliggjorde sin finanskalender for 2027 og oplyste, at arsrapporten for 2026 kommer 11. marts 2027, ordinaer generalforsamling afholdes 14. april 2027 og delarsrapporten for 1. halvar 2027 kommer 24. august 2027.",
+        "key": "ebab93b7b5145dc9",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Aalborg Boldspilklub A/S, borsmeddelelse nr. 2026/19, underskrevet af adm. direktor Michael Tuxen Boll",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3418031/0/da/finanskalender-2027.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-13T07:07:41Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "AAB.CO"

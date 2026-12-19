@@ -1,7 +1,7 @@
 {
-  "contentHash": "619966ec19d412e4",
+  "contentHash": "ffcb8bc9e6de9c70",
   "payload": {
-    "count": 8,
+    "count": 12,
     "items": [
       {
         "claim": "Carlsberg Group announced that Carlsberg Vietnam had inaugurated a rooftop solar installation at its Phu Bai Brewery in Hue City, presenting it as a step towards the group's stated 'Brewing Tomorrow' net-zero-by-2040 ambition and following the brewery's 2025 capacity expansion; the release carried no executive quotes and named Danish Ambassador to Vietnam Lina Gandloese Hansen and Hue City People's Committee Vice Chairman Tran Huu Thuy Giang as attendees at the 19 November inauguration.",
@@ -74,12 +74,48 @@
         "source": "Economic Times, refereret af TheReader.AI (AI-genereret sammendrag med redaktionelt tilsyn, ingen navngivne personer citeret)",
         "url": "https://thereader.ai/news/market/carlsberg-india-likely-to-launch-700-million-ipo-next-week-6b17583ee70d8fd83f41ade1",
         "verifiedAs": null
+      },
+      {
+        "claim": "Carlsberg Group og Diageo meddelte, at Carlsberg bliver Diageos eksklusive distributionspartner for Guinness i ni markeder (Frankrig, Danmark, Finland, Sverige, Graekenland, Norge, Schweiz, Polen og Baltikum) med en forste lobetid pa fem ar og option pa yderligere fem, og at de fleste aftaler traeder i kraft 1. januar 2027.",
+        "key": "61dc40cf21695574",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Carlsberg Group pressemeddelelse",
+        "url": "https://www.carlsberggroup.com/newsroom/diageo-and-carlsberg-group-announce-long-term-distribution-partnership-for-guinness-across-europe/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Soren Brinck, EVP Western Europe i Carlsberg Group, kaldte partnerskabet et naturligt naeste skridt i selskabernes relation og sagde: 'Guinness is a strong and growing premium brand, and a great complement to our existing distribution portfolio.'",
+        "key": "b1fc2b7882241dd8",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Soren Brinck, EVP Western Europe, Carlsberg Group, citeret i selskabets egen pressemeddelelse",
+        "url": "https://www.carlsberggroup.com/newsroom/diageo-and-carlsberg-group-announce-long-term-distribution-partnership-for-guinness-across-europe/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Dayalan Nayager, President EMEA i Diageo, sagde, at Diageo er glad for at bygge videre pa sin mangearige relation med Carlsberg, at han forventer at aftalen skaber vaerdi for begge virksomheder, og at han ser meddelelsen som et vigtigt skridt mod at udvide Guinness' position inden for premium ol i Europa.",
+        "key": "b825453c7e0cc94b",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Dayalan Nayager, President EMEA, Diageo, citeret i Carlsberg Groups pressemeddelelse",
+        "url": "https://www.carlsberggroup.com/newsroom/diageo-and-carlsberg-group-announce-long-term-distribution-partnership-for-guinness-across-europe/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Bloomberg skrev, med henvisning til unavngivne personer med kendskab til sagen, at Carlsberg har fastlagt en vaerdiansaettelse pa omkring 24.500 crore rupees for borsnoteringen af sin indiske forretning, at Carlsberg India kan lanceres allerede i naeste uge som et salg af eksisterende aktier fra South Asian Breweries svarende til op til 15 pct., og at droftelserne stadig pagar, sa storrelse, struktur og timing kan aendre sig; en repraesentant for Carlsberg A/S onskede ikke at kommentere.",
+        "key": "4770e371ee7605ad",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Rajesh Mascarenhas, Bloomberg, gengivet af Business Standard",
+        "url": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-08T07:08:34Z",
+  "recordedAt": "2026-12-13T07:07:41Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "CARL-B.CO"

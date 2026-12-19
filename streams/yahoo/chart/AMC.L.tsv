@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-12-19T10:24:02.796Z		200	4651	fdf9948b11e33e28b53782470a1f8cc328dd2bef375059f69ccae13eb3e84eae	ja	https://query1.finance.yahoo.com/v8/finance/chart/AMC.L?interval=1d&range=1y&events=div%7Csplit
+2026-12-19T10:24:03.891Z		200	1958	b840a1a1b19d70378e7f604e1c172cffde44153ebf8c8ce014682375f1d2c73b	ja	https://query2.finance.yahoo.com/v8/finance/chart/AMC.L?useYfid=true&interval=1wk&includePrePost=true&events=div%7Csplit%7Cearn&lang=en-US&period1=1729382400&period2=1797638400
+2026-12-19T10:24:04.027Z		200	1414	50d4eaed172731e2bc482fa23ab5ff62c4f8a37b2cbe1cc11680b52c82fad890	ja	https://query2.finance.yahoo.com/v8/finance/chart/AMC.L?useYfid=true&interval=1mo&includePrePost=true&events=split&lang=en-US&period1=1450483200&period2=1797675843

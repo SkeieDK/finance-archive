@@ -1,7 +1,7 @@
 {
-  "contentHash": "80d8759a7179f007",
+  "contentHash": "01165d568a9241ac",
   "payload": {
-    "count": 5,
+    "count": 7,
     "items": [
       {
         "claim": "Pandora announced that it had received a notification under section 30 of the Danish Capital Markets Act from Parvus Asset Management Jersey Limited stating that Parvus' holding of Pandora shares and voting rights had fallen to 9.93% from a previously disclosed 12.55%.",
@@ -47,12 +47,30 @@
         "source": "QuietBrief, by Mmarcus Reynolds, sourced to Vogue Scandinavia",
         "url": "https://quietbrief.com/shop-pandoras-jewellery-from-the-2026-british-fashion-awards",
         "verifiedAs": null
+      },
+      {
+        "claim": "British Fashion Council og Pandora meddelte, at de lancerer BFC Jewellery Fund for nye britiske smykkedesignere med Pandora som eksklusiv strategisk partner i 2027, at ansogninger abner i januar 2027, og at modtagerne offentliggores i juni.",
+        "key": "749b9313df3f9aa9",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "British Fashion Council og Pandora, gengivet af FashionUnited",
+        "url": "https://fashionunited.com/news/business/british-fashion-council-and-pandora-launch-bfc-jewellery-fund-who-can-apply-and-when/2026121176275",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Nicole Clayton, general manager for UK og Irland i Pandora, sagde, at Pandora er godt rustet til at stotte den naeste generation af designere ved at dele sin ekspertise.",
+        "key": "036fb06df391b43c",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "Nicole Clayton, general manager UK og Irland, Pandora, citeret af FashionUnited",
+        "url": "https://fashionunited.com/news/business/british-fashion-council-and-pandora-launch-bfc-jewellery-fund-who-can-apply-and-when/2026121176275",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-13T07:07:41Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "PNDORA.CO"

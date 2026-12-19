@@ -1,7 +1,7 @@
 {
-  "contentHash": "3a4bd20501703c09",
+  "contentHash": "8e3594068e402e71",
   "payload": {
-    "count": 7,
+    "count": 8,
     "items": [
       {
         "claim": "DSV A/S announced in company announcement no. 1184 the transactions carried out under the share buyback programme it initiated on 21 October 2026 (announcement no. 1174) and which runs until 1 February 2027, stating that the programme is executed under the EU Market Abuse Regulation safe-harbour rules, reporting purchases up to and including trading day 28 on 27 November 2026, and stating that DSV after these transactions holds under 1% of its issued share capital.",
@@ -65,12 +65,21 @@
         "source": "DSV A/S, selskabsmeddelelse nr. 1184 (formel meddelelse uden ledelsescitater; IR-kontakter Stig Frederiksen og Alexander Plenborg)",
         "url": "https://www.globenewswire.com/news-release/2026/12/01/3412648/0/en/dsv-1184-share-buyback-in-dsv-a-s.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "DSV oplyste i selskabsmeddelelse nr. 1185 status pa det aktietilbagekobsprogram, selskabet igangsatte 21. oktober 2026, og meddelte, at programmet lober indtil 1. februar 2027 inden for en ramme pa op til 1.500 mio. kr. og hojst 2.600.000 aktier, samt at selskabet efter handlerne til og med 4. december 2026 oplyser at eje 2.215.710 egne aktier.",
+        "key": "6e1efd10b92712ef",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-13T07:07:41Z",
+        "source": "DSV A/S, selskabsmeddelelse nr. 1185",
+        "url": "https://globenewswire.com/news-release/2026/12/08/3416958/0/en/dsv-1185-share-buyback-in-dsv-a-s.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-08T07:08:34Z",
+  "recordedAt": "2026-12-13T07:07:41Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DSV.CO"
