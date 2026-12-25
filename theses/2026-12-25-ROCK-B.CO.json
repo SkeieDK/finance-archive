@@ -1,0 +1,56 @@
+{
+  "contentHash": "2926c67d4312456d",
+  "payload": {
+    "claim": "Supersedes the BUY of 2026-10-01, whose condition \"FY2026 EBIT margin guidance cut below 13%\" was met on 25 November 2026 (cut to about 12% from 13-14%). The share price fell about 8% since that thesis (about DKK 190 to 174), but 2027 estimates fell further (UBS EBIT -17%, Goldman Sachs EPS -13%), so the shares are not cheaper on forward earnings. Energy looks mostly temporary; the open question is the return on about EUR 3bn of capex over 2025-2030, with new factories costing about 3x earlier levels against 1.6x higher operating profit per unit.\nDowngrade under any of these:\n- FY2027 EBIT margin guidance below 12% (annual report, 10 February 2027).\n- The midterm targets due in spring 2027 contain no concrete return target for the investment programme, or one below about 13%.\n- Volumes fall for two consecutive quarters in 2027 even though gas is cheaper.\n- The integrity gate escalates beyond Flag.\nUpgrade if FY2027 EBIT margin guidance is at least 13% and management commits to a clear return target on the programme.",
+    "conviction": "Medium",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.68,
+      "fiscalYear": 2027,
+      "metric": "ebit_margin_pct",
+      "op": ">=",
+      "reasoning": "FY2026 guidance is now about 12% after a Q3 at 11.2%. Precedent: the margin fell to 10.3% in the 2022 energy shock and recovered to 14.3% in 2023 and 17.5% in 2024. TTF gas has fallen from about EUR 92 on 24 November to about EUR 65 on 24 December, and price increases of about 3% take effect in January 2027. Against that, about 70% of H1 2027 electricity and gas is already hedged at higher prices, Q1 is expected to be squeezed, and energy explains only about a third of the Q3 shortfall; volume and one-offs explain the rest. UBS's cut 2027 EBIT estimate of EUR 488m corresponds to roughly 12-12.5%. I expect the margin to hold at or above the 2026 level, not to return quickly to 14%.",
+      "statedYearsAhead": 2,
+      "value": 12
+    },
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-6"
+    },
+    "references": {
+      "baseRate": null,
+      "holdsToday": false,
+      "market": null,
+      "seen": {
+        "annual": [
+          {
+            "value": 4.59,
+            "year": 2025
+          },
+          {
+            "value": 17.56,
+            "year": 2024
+          },
+          {
+            "value": 14.67,
+            "year": 2023
+          }
+        ],
+        "ttm": []
+      },
+      "statusQuo": {
+        "period": "FY2025",
+        "value": 4.59
+      }
+    },
+    "resolveBy": "2028-06-30",
+    "ticker": "ROCK-B.CO",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-06-30",
+  "recordedAt": "2026-12-25T10:08:17.762Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "ROCK-B.CO"
+}
