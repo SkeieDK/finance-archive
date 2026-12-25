@@ -1,0 +1,56 @@
+{
+  "contentHash": "785f5ca010e59f60",
+  "payload": {
+    "claim": "First recorded thesis. Quality and stability are not in doubt; the price is. Excluding the 2026 one-off provision the P/E is about 19, somewhat above Nordic peers on 2027 estimates (Tryg 17 against just under 16 for Sampo and Gjensidige in November 2026). With a dividend yield near 5% and growth of about 3%, the expected return is moderate, with little room for disappointment.\nDowngrade under any of these:\n- The 2027 target for the insurance service result (DKK 8.0-8.4bn) is lowered; next check is the annual result on 22 January 2027.\n- The underlying claims ratio worsens for two consecutive quarters in 2027.\n- Revenue growth falls below 2% in local currency in 2027 without a better combined ratio.\n- The valuation rises without higher estimates until dividend yield plus realistic growth is below about 7%.\n- The integrity gate escalates beyond Flag.\nUpgrade if commercial Denmark returns to growth with the group combined ratio at or below 81%, or if a new payout plan beyond 2027 raises distributions from recurring earnings.",
+    "conviction": "Medium",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.72,
+      "fiscalYear": 2027,
+      "metric": "net_margin_pct",
+      "op": ">=",
+      "reasoning": "FY2025 net margin was about 13.1% and FY2024 about 12.0%. FY2026 is depressed by the one-off DKK 1.2bn pre-tax provision after the Supreme Court ruling on workers' compensation. The underlying claims ratio has improved in each of the first three quarters of 2026, the Q3 combined ratio was 76.8%, and management reiterates an insurance service result of DKK 8.0-8.4bn for 2027. Against that, premium increases are tapering, commercial revenue is shrinking in local currency, and one year of heavy weather or large claims could push the margin below the level. I expect underwriting quality to hold, not to improve much further.",
+      "statedYearsAhead": 2,
+      "value": 12
+    },
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-6"
+    },
+    "references": {
+      "baseRate": null,
+      "holdsToday": true,
+      "market": null,
+      "seen": {
+        "annual": [
+          {
+            "value": 13.07,
+            "year": 2025
+          },
+          {
+            "value": 11.96,
+            "year": 2024
+          },
+          {
+            "value": 9.43,
+            "year": 2023
+          }
+        ],
+        "ttm": []
+      },
+      "statusQuo": {
+        "period": "FY2025",
+        "value": 13.07
+      }
+    },
+    "resolveBy": "2028-06-30",
+    "ticker": "TRYG.CO",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-06-30",
+  "recordedAt": "2026-12-25T10:12:52.214Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "TRYG.CO"
+}
