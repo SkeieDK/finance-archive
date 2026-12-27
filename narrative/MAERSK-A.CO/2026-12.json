@@ -1,7 +1,7 @@
 {
-  "contentHash": "312b3a1a9ff0ca88",
+  "contentHash": "9d1f1d9e83793993",
   "payload": {
-    "count": 6,
+    "count": 11,
     "items": [
       {
         "claim": "A.P. Møller - Mærsk oplyste at selskabet i uge 48 købte 1.250 A-aktier og 4.385 B-aktier i markedet samt 615 B-aktier fra Fonden, og at beholdningen af egne aktier derefter udgør ca. 2,33 pct. af aktiekapitalen.",
@@ -56,12 +56,57 @@
         "source": "A.P. Møller - Mærsk A/S, selskabsmeddelelse dateret København 7. december 2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416076/0/en/transactions-in-connection-with-share-buy-back-program.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller - Mærsk oplyste, at selskabet i ugen 7.-11. december 2026 købte 1.250 A-aktier og 5.000 B-aktier under aktietilbagekøbsprogrammet, heraf 615 B-aktier fra Familiefonden, og at selskabet herefter besidder 59.848 A-aktier og 295.767 B-aktier som egne aktier svarende til 2,42 pct. af aktiekapitalen.",
+        "key": "e207526b4cf78d5d",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "A.P. Møller - Mærsk A/S, meddelelse om transaktioner i henhold til aktietilbagekøbsprogram (uge 50 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420496/0/da/transaktioner-i-henhold-til-aktietilbagek%C3%B8bsprogram.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller-Mærsk oplyste i sin finanskalender for 2027, at årsrapporten for 2026 ventes offentliggjort 11. februar 2027, delårsrapporterne 5. maj, 12. august og 4. november 2027, og at generalforsamlingen forventes afholdt onsdag den 17. marts 2027 med frist for dagsordenspunkter den 2. februar 2027.",
+        "key": "d7ba8c16fa9c5dda",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "A.P. Møller-Mærsk A/S, Financial Calendar 2027 (kontakt: Martin Dunwoodie, Head of Investor Relations)",
+        "url": "https://investor.maersk.com/news-releases/news-release-details/financial-calendar-2027",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller-Mærsk oplyste, at selskabet i perioden 14.-18. december købte 1.250 A-aktier og 5.000 B-aktier under anden fase af tilbagekøbsprogrammet, der løber fra 13. august 2026 til 29. januar 2027, og at selskabet herefter ejer 61.098 A-aktier og 300.752 B-aktier svarende til ca. 2,46 pct. af aktiekapitalen.",
+        "key": "a0f67eb76ce880c7",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "A.P. Møller-Mærsk A/S, Transactions in connection with share buy-back program",
+        "url": "https://investor.maersk.com/news-releases/news-release-details/transactions-connection-share-buy-back-program-344",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Maersks chief product officer Johan Sigsgaard sagde om omlægningen af det Hapag-Lloyd-delte øst-vest-netværk, at \"conditions have become more demanding, so the network needs to adapt as well\", og dækningen beskriver slankere havneanløb og større tidsbuffere, der indfases efter kinesisk nytår 2027.",
+        "key": "ae3eb72cfa36c568",
+        "publishedAt": "2026-12-16",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "Johan Sigsgaard, chief product officer, Maersk, citeret i Daily Tribune",
+        "url": "https://tribune.net.ph/2026/12/16/maersk-expands-logistics-footprint",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller - Mærsk oplyste om transaktioner 14.-18. december 2026 under det aktietilbagekøbsprogram på op til 6,3 mia. kr., som blev annonceret 5. februar 2026 og hvis anden fase løber fra 13. august 2026 til 29. januar 2027, og angav at selskabet herefter ejer i alt 61.098 A-aktier og 300.752 B-aktier som egne aktier, svarende til ca. 2,46 pct. af aktiekapitalen.",
+        "key": "a086a08f6b89378b",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-27T07:09:27Z",
+        "source": "A.P. Møller - Mærsk A/S; kontakter angivet som Martin Dunwoodie, Head of Investor Relations, og Jesper Lov, Head of Media Relations",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3424921/0/da/transaktioner-i-henhold-til-aktietilbagek%C3%B8bsprogram.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-12T08:32:00Z",
+  "recordedAt": "2026-12-27T07:09:27Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "MAERSK-A.CO"

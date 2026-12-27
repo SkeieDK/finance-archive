@@ -1,7 +1,7 @@
 {
-  "contentHash": "6a4899e0d10bd02a",
+  "contentHash": "56c4581f01d31b3c",
   "payload": {
-    "count": 1,
+    "count": 6,
     "items": [
       {
         "claim": "Demant offentliggjorde sin finanskalender for 2027 og oplyste at aarsrapporten for 2026 kommer 9. februar 2027, generalforsamlingen holdes 11. marts 2027, og delaarsmeddelelser for Q1 og Q3 kommer 3. maj og 1. november 2027, med stille perioder forud for hver offentliggoerelse.",
@@ -11,12 +11,57 @@
         "source": "Demant A/S, selskabsmeddelelse nr. 2026-14 'Finanskalender for 2027'",
         "url": "https://via.ritzau.dk/announcement/15336315?publisherId=13560112&lang=da",
         "verifiedAs": null
+      },
+      {
+        "claim": "Demant meddelte sin finanskalender for 2027 og angav blandt andet aarsrapporten for 2026 den 9. februar, generalforsamling den 11. marts, kvartalsorientering for Q1 den 3. maj, halvaarsrapport den 10. august og kvartalsorientering for Q3 den 1. november, med tilhoerende stilleperioder foer hver offentliggoerelse.",
+        "key": "1e889f27dc00eced",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Demant A/S, selskabsmeddelelse nr. 2026-14 'Financial calendar 2027'",
+        "url": "https://www.inderes.fi/en/releases/demant-as-financial-calendar-2027",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant meddelte i selskabsmeddelelse nr. 2026-15, at organisk vaekst og indtjening i 4. kvartal 2026 ligger over forventningerne, primaert drevet af Hearing Aids og Oticon Reveal, og opjusterede forventningerne til 2026 til 8-9 pct. organisk vaekst (fra 7-8 pct.) og EBIT foer saerlige poster paa DKK 5.000-5.150 mio. (fra DKK 4.700-5.000 mio.).",
+        "key": "7154e5af4455fab0",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-19T07:09:00Z",
+        "source": "Demant A/S, selskabsmeddelelse nr. 2026-15",
+        "url": "https://www.inderes.fi/en/releases/demant-as-upgraded-financial-outlook-for-2026",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant oplyste i samme meddelelse, at selskabet venter at tilbagekoebe aktier for mindst DKK 3 mia. fra 4. kvartal 2026 til udgangen af 2027, og markerede meddelelsen som intern viden efter artikel 17 i markedsmisbrugsforordningen.",
+        "key": "f0fea35f2a1c886f",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-19T07:09:00Z",
+        "source": "Demant A/S, selskabsmeddelelse nr. 2026-15",
+        "url": "https://www.inderes.fi/en/releases/demant-as-upgraded-financial-outlook-for-2026",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Demant oplyste, at selskabet opjusterer forventningerne til 2026 til 8-9 pct. organisk vækst (tidligere 7-8 pct.) og EBIT før særlige poster på DKK 5.000-5.150 mio. (tidligere DKK 4.700-5.000 mio.), fordi både vækst og lønsomhed hidtil i Q4 har oversteget selskabets egne forventninger, drevet af momentum i Hearing Aids og \"vedvarende stærke resultater skabt af Oticon Reveal\"; selskabet fastholdt samtidig aktietilbagekøb på mindst DKK 3 mia. fra Q4 2026 til udgangen af 2027, og angav at opjusteringen udgør intern viden efter artikel 17.",
+        "key": "1d6716d09f847ed4",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-24T07:09:17Z",
+        "source": "Demant A/S, selskabsmeddelelse nr. 2026-15 (udsendt via Ritzau); ingen navngivne udtalelser i meddelelsen, kontaktpersoner Peter Pudselykke, Gustav Høegh og Maribel Alonso Francisco",
+        "url": "https://via.ritzau.dk/announcement/15354496?publisherId=13560112&lang=da",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Investing.com (genudgivet af Yahoo Finance, af Maria Ponnezhath) refererede, at Demant hæver forventningerne for hele 2026 med henvisning til stærkere end ventet organisk vækst og lønsomhed i Q4, og at selskabet krediterer Hearing Aids-divisionen og særligt Oticon Reveal samt venter en stærk afslutning på året.",
+        "key": "a556f68da3c63323",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-24T07:09:17Z",
+        "source": "Maria Ponnezhath, Investing.com, gengivet på Yahoo Finance; ingen navngivne Demant-ledere citeret",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/demant-raises-2026-outlook-strong-072501795.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-09T07:09:15Z",
+  "recordedAt": "2026-12-24T07:09:17Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DEMANT.CO"

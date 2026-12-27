@@ -1,7 +1,7 @@
 {
-  "contentHash": "f5b3b54696085c5e",
+  "contentHash": "71a34aa6e56d0448",
   "payload": {
-    "count": 8,
+    "count": 17,
     "items": [
       {
         "claim": "Genmab meddelte den 1. december en kapitalforhøjelse på 123.974 nye aktier à nominelt 1 kr. som følge af medarbejderes udnyttelse af warrants, og oplyste at forhøjelsen sker 'without any preemption rights for the existing shareholders'.",
@@ -74,12 +74,93 @@
         "source": "Andrew Carlsen, Head of Investor Relations, Genmab, paa Citis Annual Global Healthcare Conference",
         "url": "https://www.investing.com/news/transcripts/genmab-at-citi-healthcare-conference-three-drug-wins-reshape-outlook-93CH-5062112",
         "verifiedAs": null
+      },
+      {
+        "claim": "Genmab og AbbVie meddelte, at fase 3-studiet EPCORE DLBCL-4 naaede sit primaere endepunkt, idet epcoritamab kombineret med lenalidomid reducerede risikoen for sygdomsprogression eller doed med 60 pct. sammenlignet med R-GemOx i den amerikanske analyse (HR 0,40, p<0,0001) og med 56 pct. efter censureringsregler uden for USA (HR 0,44).",
+        "key": "b2f9ed9ff5463ab2",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Genmab A/S og AbbVie, fælles selskabsmeddelelse",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Judith Klimovsky, Executive Vice President og Chief Development Officer i Genmab, sagde at kombinationen virker sammen med en oral medicin, lenalidomid, 'without relying on traditional chemotherapy'.",
+        "key": "a01e587547ba11b2",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Judith Klimovsky, Executive Vice President og Chief Development Officer, Genmab",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Professor Christopher P. Fox fra Nottingham University Hospitals, studieinvestigator, kaldte resultaterne et 'meaningful step forward' i behandlingen af sygdommen og sagde at standard kemoimmunterapi normalt kun giver kortvarige responser i denne patientgruppe.",
+        "key": "f77e9a6a1dafeb4c",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Christopher P. Fox, MBChB, PhD, professor i haematologi, Nottingham University Hospitals",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Daejin Abidoye, Vice President og Therapeutic Area Head for onkologi hos AbbVie, sagde at mange patienter med DLBCL i anden linje ikke kan gennemfoere transplantation eller celleterapi, og at PFS-gevinsten holdt paa tvaers af praespecificerede undergrupper, herunder primaert refraktaer sygdom.",
+        "key": "d7166dcebb9a10af",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Daejin Abidoye, MD, Vice President, Therapeutic Area Head, Oncology, AbbVie",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Genmab oplyste at data for samlet overlevelse fortsat var umodne ved interimsopgoerelsen (HR 0,998, p=0,495), og at kombinationen er under udvikling og ikke godkendt af nogen myndighed.",
+        "key": "4d313e2ab9e19019",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Genmab A/S og AbbVie, fælles selskabsmeddelelse",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Genmab og AbbVie meddelte, at fase 3-studiet EPCORE DLBCL-4 naaede sit primaere endepunkt for progressionsfri overlevelse med epcoritamab plus lenalidomid mod R-GemOx hos patienter med relapsed/refraktaer DLBCL.",
+        "key": "7ccbae40abc9e850",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Genmab A/S og AbbVie, faelles pressemeddelelse",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Judith Klimovsky, Executive Vice President og Chief Development Officer i Genmab, sagde at EPCORE DLBCL-4 viser, at epcoritamab kan kombineres med et oralt laegemiddel som lenalidomid.",
+        "key": "41ee5dd12ab2cd83",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Dr. Judith Klimovsky, EVP og Chief Development Officer, Genmab",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Christopher P. Fox, professor i haematologi ved Nottingham University Hospitals, sagde at standard kemoimmunterapi til denne patientgruppe normalt kun giver kortvarige responser.",
+        "key": "04a69234a103c75e",
+        "publishedAt": "2026-12-12",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Prof. Christopher P. Fox, citeret i Genmab/AbbVie-meddelelsen",
+        "url": "https://ir.genmab.com/news-releases/news-release-details/epcoritamab-plus-lenalidomide-significantly-reduced-risk-disease/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Genmab meddelte i selskabsmeddelelse nr. 56 en kapitalforhoejelse paa 78.143 aktier som foelge af udnyttelse af medarbejderwarrants, med et provenu paa ca. DKK 181,5 mio. og uden fortegningsret for eksisterende aktionaerer.",
+        "key": "b544c0b2a3c754a1",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Genmab A/S, selskabsmeddelelse nr. 56",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3422099/0/en/capital-increase-in-genmab-as-a-result-of-employee-warrant-exercise.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-09T07:09:15Z",
+  "recordedAt": "2026-12-19T07:08:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "GMAB.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "ec068ad1579a8624",
+  "contentHash": "976ac6b4560972b4",
   "payload": {
-    "count": 10,
+    "count": 11,
     "items": [
       {
         "claim": "NKT A/S meddelte i selskabsmeddelelse nr. 21, at selskabet havde modtaget en storaktionaermeddelelse fra BlackRock, Inc. om at dets kontrollerede selskab BlackRock Investment Management (UK) Limited var faldet under 5 pct.-graensen for stemmerettigheder.",
@@ -92,12 +92,21 @@
         "source": "NKT A/S, investor news, med IR-chef Jacob Johansen og kommunikationschef Louise Westh Naldal som kontaktpersoner",
         "url": "https://investors.nkt.com/company-announcements/2026/release-of-financial-calendar-2027/",
         "verifiedAs": null
+      },
+      {
+        "claim": "NKT videreformidlede en storaktionaermeddelelse fra BlackRock, Inc., hvorefter BlackRock Investment Management (UK) Limited er faldet under 5 pct.-graensen til 4,93 pct. af stemmerettighederne, mens BlackRock-koncernens samlede position opgoeres til 8,99 pct.",
+        "key": "67d59296a6b95910",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-16T07:09:30Z",
+        "source": "NKT A/S, selskabsmeddelelse nr. 23 'Notification of major shareholding' (BlackRock, Inc.)",
+        "url": "https://www.inderes.fi/en/releases/nkt-notification-of-major-shareholding-8",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-11T07:08:37Z",
+  "recordedAt": "2026-12-16T07:09:30Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NKT.CO"

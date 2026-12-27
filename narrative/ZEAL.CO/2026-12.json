@@ -1,7 +1,7 @@
 {
-  "contentHash": "0aa74cc66df2d2d3",
+  "contentHash": "e2ea1ec8fe186d42",
   "payload": {
-    "count": 8,
+    "count": 13,
     "items": [
       {
         "claim": "BioSpace bragte samme pressemeddelelse om Zealand Pharmas deltagelse i Citi 2026 Global Healthcare Conference med Adam Steensberg som taler.",
@@ -74,12 +74,57 @@
         "source": "Zealand Pharma A/S, selskabsmeddelelse nr. 57/2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/10/3419612/0/en/zealand-pharma-increases-its-share-capital-as-a-result-of-the-exercise-of-employee-warrants.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma oplyste, at selskabet har modtaget indberetninger om transaktioner i Zealand Pharma-aktier eller tilknyttede værdipapirer foretaget af ledende medarbejdere og/eller deres nærtstående, med detaljerne henvist til vedhæftede bilag.",
+        "key": "f2cba8fc42e89b4e",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "Zealand Pharma A/S, selskabsmeddelelse nr. 58/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3421163/0/en/transactions-in-zealand-pharma-shares-and-or-related-securities-by-persons-discharging-managerial-responsibilities-and-or-their-closely-associated-persons.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma oplyste i selskabsmeddelelse nr. 59/2026, at selskabets samlede antal aktier og stemmerettigheder pr. 18. december 2026 udgjorde 71.611.949, efter den kapitalforhøjelse fra udnyttelse af medarbejderwarrants, som blev meddelt i nr. 57/2026 den 10. december.",
+        "key": "2a2f406cf75bd51d",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "Zealand Pharma A/S, selskabsmeddelelse nr. 59/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424549/0/en/total-number-of-shares-and-voting-rights-in-zealand-pharma-as-of-december-18-2026.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma meddelte, at det amerikanske FDA har accepteret selskabets genindsendte New Drug Application for dasiglucagon til forebyggelse og behandling af hypoglykæmi hos børn med medfødt hyperinsulinisme, med PDUFA-måldato ved udgangen af 2. kvartal 2027.",
+        "key": "b5834f5a79a0378f",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-27T07:09:27Z",
+        "source": "Zealand Pharma A/S, pressemeddelelse nr. 28/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Steven R. Smith, Chief Medical Officer i Zealand Pharma, udtalte: \"We are moving with urgency and working with the FDA to bring this medicine to patients as rapidly as possible.\"",
+        "key": "87bd01d2f122b062",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-27T07:09:27Z",
+        "source": "Steven R. Smith, Chief Medical Officer, Zealand Pharma",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Zealand Pharma oplyste i samme meddelelse, at dasiglucagon fortsat er under udvikling til medfødt hyperinsulinisme og ikke er godkendt til denne anvendelse af FDA eller anden sundhedsmyndighed, og at selskabet er i aktive partnerskabsdrøftelser om fremtidig global kommercialisering.",
+        "key": "3fd27bcd16f48c42",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-27T07:09:27Z",
+        "source": "Zealand Pharma A/S, pressemeddelelse nr. 28/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3425417/0/en/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-11T07:08:37Z",
+  "recordedAt": "2026-12-27T07:09:27Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ZEAL.CO"

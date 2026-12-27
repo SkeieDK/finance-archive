@@ -1,7 +1,7 @@
 {
-  "contentHash": "8e3cead445bd13c1",
+  "contentHash": "143938010add3dfa",
   "payload": {
-    "count": 4,
+    "count": 6,
     "items": [
       {
         "claim": "Trygg-Hansa, the Swedish arm of the Tryg group, said in a press release that a working smoke alarm gives a family early warning but does not teach children what to do, and that the point of talking to children about fire is to make the situation predictable rather than frightening.",
@@ -38,12 +38,30 @@
         "source": "Monica Gangstoe, head of home insurance (fagsjef for innboforsikring) at Tryg Forsikring, press release distributed via NTB Kommunikasjon",
         "url": "https://kommunikasjon.ntb.no/pressemelding/19160993/julegavene-kan-forsvinne-fra-dormatten-velg-pakkeautomat?lang=no",
         "verifiedAs": null
+      },
+      {
+        "claim": "Tryg sagde i sit Q4 2026 pre-silent-nyhedsbrev til kapitalmarkedsdeltagere forud for regnskabet den 22. januar 2027, at selskabet for helåret venter en vækst i forsikringsindtægter omkring 3 pct. i lokal valuta med andet halvår under 3 pct. mod 2,3 pct. i tredje kvartal, og at væksten er ved at flytte sig fra prisstigninger mod organisk vækst.",
+        "key": "c43275023f26c49b",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Tryg A/S, Q4 2026 pre-silent-nyhedsbrev",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423252/0/en/tryg-a-s-q4-2026-pre-silent-newsletter.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "I samme nyhedsbrev oplyste Tryg, at den underliggende skadesprocent er forbedret i hvert kvartal af 2026 indtil videre, at normaliserede vejrskader i fjerde kvartal udgør omkring 240 mio. kr., at diskonteringsrenten i fjerde kvartal er omkring 3,0 pct., og at selskabets udmelding for 2027 lyder på et forsikringsteknisk resultat på 8,0-8,4 mia. kr.",
+        "key": "413192f1464547cc",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Tryg A/S, Q4 2026 pre-silent-nyhedsbrev; præsentanter ved regnskabet opgives som Johan Kirstein Brammer, Allan Kragh Thaysen, Mikael Kärrsten og Gianandrea Roberti",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423252/0/en/tryg-a-s-q4-2026-pre-silent-newsletter.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-03T07:17:35Z",
+  "recordedAt": "2026-12-18T07:08:22Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "TRYG.CO"

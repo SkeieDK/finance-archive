@@ -1,7 +1,7 @@
 {
-  "contentHash": "1bbe2346c917bbf3",
+  "contentHash": "057c7458c848d4b0",
   "payload": {
-    "count": 11,
+    "count": 20,
     "items": [
       {
         "claim": "Renewable Energy Magazine skrev om Vestas' ordre paa 293 MW til Dunarea East i Constanta-amtet i Rumaenien og citerede Vestas' Regional President Jose Luis Jimeno samt Rezolv Energys Chief Operating Officer Martin Langham.",
@@ -101,12 +101,93 @@
         "source": "Vestas Wind Systems, selskabsmeddelelse nr. 64/2026 (gengivet af MarketScreener)",
         "url": "https://www.marketscreener.com/news/vestas-wind-a-s-transactions-in-connection-with-share-buy-back-programme-26-november-2-december-ce7851dddd8cf424",
         "verifiedAs": null
+      },
+      {
+        "claim": "Vestas oplyste i en meddelelse, at selskabet har faaet to ordrer paa i alt 180 MW i henholdsvis Japan og Sydkorea omfattende 39 vindmoeller og 20-aarige serviceaftaler, og at ordrerne taeller med i ordreindgangen for 4. kvartal 2026.",
+        "key": "30c7af952e27cab1",
+        "publishedAt": "2026-12-10",
+        "recordedAt": "2026-12-16T07:10:05Z",
+        "source": "Vestas i selskabsmeddelelse, gengivet af Danish Offshore Industry (doi.dk)",
+        "url": "https://www.doi.dk/vindkraft/artikel/vestas-vinder-japansk-og-sydkoreansk-ordre",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas oplyste i en pressemeddelelse, at selskabet har faaet en ordre paa 68 MW fra energiselskabet NRGi til Tuekaer-projektet nordoest for Aalborg med 15 vindmoeller kombineret med sol og batterilager, og at det er selskabets stoerste danske ordre siden 2013.",
+        "key": "5906330ed94eab02",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-16T07:10:05Z",
+        "source": "Vestas i pressemeddelelse, gengivet af Danish Offshore Industry (doi.dk)",
+        "url": "https://www.doi.dk/vindkraft/artikel/vestas-faar-sin-stoerste-danske-ordre-siden-2013",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Jens Kueck, Senior Vice President for Sales i Vestas Northern and Central Europe, udtalte om Tuekaer-ordren, hvordan integrerede projekter med vind, sol og lagring kan maksimere vaerdien, mens NRGi's adm. direktoer Jacob Vittrup sagde, at 'Danmark har brug for mere vedvarende energi'.",
+        "key": "828e1cfb45ad48c1",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-16T07:10:05Z",
+        "source": "Jens Kueck (Senior Vice President, Sales, Vestas Northern and Central Europe) og Jacob Vittrup (adm. direktoer, NRGi), citeret af Energy Global",
+        "url": "https://www.energyglobal.com/wind/14122026/vestas-wins-68-mw-order-for-landmark-hybrid-energy-project-in-denmark/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas meddelte en ordre på 68 MW til hybridprojektet Tuekær i Danmark, hvor Jens Kück, Senior Vice President for Sales i Vestas Northern and Central Europe, sagde, at kombinationen af vind, sol og batterilagring bag en fælles nettilslutning kan maksimere værdien af investeringer i vedvarende energi, og at det er bemærkelsesværdigt, fordi «activity in the Danish wind market remains limited».",
+        "key": "6808f6ebed6e8c91",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Vestas selskabsmeddelelse, gengivet af Renewable Energy Magazine; citater fra Jens Kück (Vestas) og NRGi's adm. direktør Jacob Vittrup",
+        "url": "https://www.renewableenergymagazine.com/wind/vestas-wins-68-mw-order-for-landmark-20261214",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas meddelte nye ordrer i Storbritannien og Tjekkiet med formuleringen «Vestas is proud to announce the following orders as part of our Q4 order intake», uden navngiven talsperson.",
+        "key": "96dea3c2053c6fed",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Vestas selskabsmeddelelse dateret Hamborg 17. december 2026, gengivet af windfair.net",
+        "url": "https://w3.windfair.net/wind-energy/news/50142-vestas-wind-turbines-united-kingdom-czech-republic-renewable-energy",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas meddelte to ordrer på i alt 65 MW i Tyskland fra WN Energie GmbH & Co. KG, som indgår i selskabets ordreindgang for fjerde kvartal 2026.",
+        "key": "8304b679d1b92f18",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Vestas meddelelse, gengivet af Dansk Olie- og Industriavis (doi.dk); ingen navngiven talsperson",
+        "url": "https://www.doi.dk/vindkraft/artikel/vestas-vinder-tyske-ordrer-paa-65-mw",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas meddelte at selskabet har fået en ordre på 37 MW til Soksa-vindprojektet i Sydkorea, inklusive en 20-årig AOM5000-serviceaftale, og beskrev den som en del af selskabets Q4-ordreindgang.",
+        "key": "65eb957e157e5de0",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "Vestas Asia Pacific, pressemeddelelse dateret Seoul (ingen navngiven talsperson), gengivet af windfair",
+        "url": "https://w3.windfair.net/wind-energy/news/50187-vestas-south-korea-soksa-wind-power-37-mw",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas meddelte nye tyske ordrer på i alt 67 MW som del af Q4-ordreindgangen, herunder juwi GmbH's projekt Wörth am Main med fem V162-6,2 MW-møller og en 20-årig serviceaftale.",
+        "key": "6c1ce0118cf4dbed",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "Vestas Northern and Central Europe, pressemeddelelse dateret Hamborg (ingen navngiven talsperson), gengivet af windfair",
+        "url": "https://w3.windfair.net/wind-energy/news/50184-vestas-germany-wind-energy-wind-turbines-67-mw",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Vestas offentliggjorde en meddelelse om transaktioner under selskabets aktietilbagekøbsprogram for perioden 17.-18. december 2026.",
+        "key": "3bd7b89f65f598bd",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "Vestas Wind Systems A/S (selskabsmeddelelse, kun overskrift gengivet)",
+        "url": "https://squawknews.com/news/1122237-transactions-in-connection-with-share-buy-back-programme-17-18-december-2026",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-06T07:09:33Z",
+  "recordedAt": "2026-12-26T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "VWS.CO"

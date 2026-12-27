@@ -1,7 +1,7 @@
 {
-  "contentHash": "3300544f5f39dd93",
+  "contentHash": "1576b0f2f61e2b8a",
   "payload": {
-    "count": 4,
+    "count": 7,
     "items": [
       {
         "claim": "ISS meddelte at selskabets beholdning af egne aktier er kommet over 5 pct. af aktiekapitalen, og at det pr. 30. november 2026 ejede 5,06 pct. af aktiekapitalen og stemmerettighederne som følge af det igangværende tilbagekøbsprogram.",
@@ -38,12 +38,39 @@
         "source": "ISS A/S, selskabsmeddelelse nr. 73/2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416160/0/en/transactions-in-connection-with-share-buyback-programme.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste, at selskabet har indgået et nyt femårigt partnerskab med en offentlig sundhedskunde i Østrig om integrerede facility services på nogle af Østrigs største hospitaler med opstart ventet i 2. kvartal 2027, og CEO for ISS Austria Erich Steinreiber sagde, at man er \"delighted to enter into this new partnership\" og vil levere \"clean, safe and welcoming environments\" til gavn for patientoplevelsen.",
+        "key": "1321df6b6f067f9d",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "ISS A/S; Erich Steinreiber, CEO, ISS Austria",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423236/0/en/iss-enters-into-new-partnership-with-public-healthcare-customer-in-austria.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste, at selskabet i perioden 7.-11. december 2026 købte 191.522 egne aktier under anden tranche af det tilbagekøbsprogram på op til DKK 3,1 mia., der blev annonceret 19. februar 2026 og løber til senest 22. februar 2027, og at ISS herefter besidder 8.494.170 egne aktier svarende til 5,31 pct. af aktiekapitalen.",
+        "key": "1ca46d0d6e750984",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 74/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420479/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ISS oplyste i selskabsmeddelelse nr. 75/2026, at der under aktietilbagekøbsprogrammet akkumuleret er købt 8.911.534 aktier, at selskabet efter ugens transaktioner (14.-18. december) ejer 8.659.909 egne aktier svarende til 5,41 pct. af aktiekapitalen, og at formålet er at nedsætte aktiekapitalen samt at dække forpligtelser under aktiebaserede incitamentsprogrammer.",
+        "key": "6f61e9e25166b7d1",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "ISS A/S, selskabsmeddelelse nr. 75/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3424900/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-12T08:28:00Z",
+  "recordedAt": "2026-12-22T07:07:50Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ISS.CO"

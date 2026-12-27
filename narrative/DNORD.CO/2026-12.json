@@ -1,7 +1,7 @@
 {
-  "contentHash": "a4674ddb0ce31c02",
+  "contentHash": "9a2f855dc8b61088",
   "payload": {
-    "count": 3,
+    "count": 9,
     "items": [
       {
         "claim": "NORDEN indberettede den 3. december transaktioner foretaget af ledende medarbejdere og nærtstående og oplyste, at A/S Motortramp løbende sælger aktier pro rata i forbindelse med selskabets aktietilbagekøbsprogram, så Motortramps ejerandel holdes lige under 32% af NORDENs aktier.",
@@ -29,12 +29,66 @@
         "source": "Dampskibsselskabet NORDEN A/S, indberetning af ledende medarbejderes og naertstaaendes transaktioner, underskrevet af CFO Anne Sofie Staunsbaek Veyhe",
         "url": "https://mfn.se/a/norden/notification-of-managers-and-closely-related-parties-transactions-with-dampskibsselskabet-norden-a-s-shares-in-connection-with-share-buy-back-program-72",
         "verifiedAs": null
+      },
+      {
+        "claim": "NORDEN oplyste i sin ugentlige rapport om aktietilbagekoebet for perioden 4.-10. december, at selskabet har tilbagekoebt 182.500 aktier siden 30. oktober 2026 under et program paa op til 15 mio. USD, der loeber til 4. februar 2027, og at egenbeholdningen herefter udgoer 3.037.945 aktier svarende til 10,13 pct.",
+        "key": "39cc4c9990271302",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Dampskibsselskabet NORDEN A/S, ugentlig rapport om aktietilbagekoeb (selskabsmeddelelse nr. 288/2026)",
+        "url": "https://www.investegate.co.uk/announcement/mfn/dampskibsselskabet-norden-a-s--0hdp/dampskibsselskabet-norden-a-s-weekly-report-/9921167",
+        "verifiedAs": null
+      },
+      {
+        "claim": "NORDEN oplyste i samme rapport, at storaktionaeren Motortramp A/S solgte 3.817 aktier i perioden 4.-10. december.",
+        "key": "bbb5d0d4d72ce830",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "Dampskibsselskabet NORDEN A/S, ugentlig rapport om aktietilbagekoeb",
+        "url": "https://www.investegate.co.uk/announcement/mfn/dampskibsselskabet-norden-a-s--0hdp/dampskibsselskabet-norden-a-s-weekly-report-/9921167",
+        "verifiedAs": null
+      },
+      {
+        "claim": "NORDEN udsendte i vinduet seks meddelelser om ledelsens og naertstaaendes transaktioner i forbindelse med aktietilbagekoebsprogrammet, dateret 7., 8., 9., 10. og 11. december (nr. 284-287 og 289), ud over den ugentlige rapport nr. 288.",
+        "key": "ff22eb723d0a45a1",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "MFN's offentliggoerelsesoversigt for D/S Norden",
+        "url": "https://mfn.se/all/a/norden",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Dampskibsselskabet NORDEN oplyste i en storaktionaermeddelelse, at Motortramp Holding A/S gennem datterselskabet A/S Motortramp indirekte besidder 8.751.999 aktier svarende til 29,17 pct. af selskabskapitalen og stemmerettighederne.",
+        "key": "e83a5a30e960c4bb",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Dampskibsselskabet NORDEN A/S, storaktionaermeddelelse",
+        "url": "https://www.investegate.co.uk/announcement/mfn/dampskibsselskabet-norden-a-s--0hdp/major-shareholder-notification/9927639",
+        "verifiedAs": null
+      },
+      {
+        "claim": "NORDEN rapporterede i selskabsmeddelelse nr. 296/2026, at selskabet i ugen 11.-17. december koebte 25.000 egne aktier for i alt DKK 8,09 mio. under aktietilbagekoebsprogrammet, der loeber til senest 4. februar 2027.",
+        "key": "d5c3e68dda2862b4",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Dampskibsselskabet NORDEN A/S, selskabsmeddelelse nr. 296/2026",
+        "url": "https://www.inderes.fi/en/releases/dampskibsselskabet-norden-as-weekly-report-on-share-buy-back-253",
+        "verifiedAs": null
+      },
+      {
+        "claim": "NORDEN oplyste, at A/S Motortramp løbende sælger aktier pro rata i forbindelse med selskabets aktietilbagekøbsprogram for at fastholde en ejerandel på omkring 32 pct. af NORDENs aktier, og at markedet orienteres herom med henvisning til vedlagte anmeldelser af ledende medarbejderes transaktioner og meddelelse nr. 252/2026.",
+        "key": "ba1ec8272107e42f",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-24T07:09:17Z",
+        "source": "Dampskibsselskabet NORDEN A/S, selskabsmeddelelse nr. 298/2026, underskrevet af CFO Anne Sofie Staunsbaek Veyhe",
+        "url": "https://www.inderes.fi/en/releases/notification-of-managers-and-closely-related-parties-transactions-with-dampskibsselskabet-norden-as-shares-in-connection-with-share-buy-back-program-1190",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-09T07:09:15Z",
+  "recordedAt": "2026-12-24T07:09:17Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DNORD.CO"

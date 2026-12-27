@@ -1,7 +1,7 @@
 {
-  "contentHash": "01165d568a9241ac",
+  "contentHash": "3f5bbd0c4eb284c6",
   "payload": {
-    "count": 7,
+    "count": 8,
     "items": [
       {
         "claim": "Pandora announced that it had received a notification under section 30 of the Danish Capital Markets Act from Parvus Asset Management Jersey Limited stating that Parvus' holding of Pandora shares and voting rights had fallen to 9.93% from a previously disclosed 12.55%.",
@@ -65,12 +65,21 @@
         "source": "Nicole Clayton, general manager UK og Irland, Pandora, citeret af FashionUnited",
         "url": "https://fashionunited.com/news/business/british-fashion-council-and-pandora-launch-bfc-jewellery-fund-who-can-apply-and-when/2026121176275",
         "verifiedAs": null
+      },
+      {
+        "claim": "Pandora meddelte, at selskabet under sit langsigtede incitamentsprogram fra 2025 har indført en 'Phantom LTI Plan' med virkning fra 1. september 2025 for udvalgte nøglemedarbejdere — eksklusive direktionen — i lande, hvor levering af aktier er upraktisk eller urimeligt kompliceret, således at deltagerne i stedet tildeles betingede phantom-aktieenheder, der afregnes kontant, følger samme resultatbetingelser som den tilsvarende LTIP-tildeling over tre år med vesting mellem 0 og 200 pct. af målet, første gang i 2028, og ikke giver ejerskab, udbytteret eller andre aktionærrettigheder.",
+        "key": "9ac9d213a56a9bcd",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Pandora A/S, selskabsmeddelelse, med Bilal Aziz, Andreas Østergaard og Johan Melchior som kontakter",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420864/0/en/introduction-of-phantom-long-term-incentive-plan-for-selected-key-employees.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-13T07:07:41Z",
+  "recordedAt": "2026-12-18T07:08:22Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "PNDORA.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "ffcb8bc9e6de9c70",
+  "contentHash": "c5828f60c528655d",
   "payload": {
-    "count": 12,
+    "count": 18,
     "items": [
       {
         "claim": "Carlsberg Group announced that Carlsberg Vietnam had inaugurated a rooftop solar installation at its Phu Bai Brewery in Hue City, presenting it as a step towards the group's stated 'Brewing Tomorrow' net-zero-by-2040 ambition and following the brewery's 2025 capacity expansion; the release carried no executive quotes and named Danish Ambassador to Vietnam Lina Gandloese Hansen and Hue City People's Committee Vice Chairman Tran Huu Thuy Giang as attendees at the 19 November inauguration.",
@@ -110,12 +110,66 @@
         "source": "Rajesh Mascarenhas, Bloomberg, gengivet af Business Standard",
         "url": "https://www.business-standard.com/markets/ipo/carlsberg-values-india-business-at-24-500-crore-ahead-of-planned-ipo-126120900505_1.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Carlsberg meddelte, at Carlsberg India Limited den 12. december indleverede sit Red Herring Prospectus til de indiske myndigheder og børser, og at op til 86.418.887 aktier — omkring 15 pct. af selskabet — udbydes til salg med tegningsperiode 17.-21. december 2026 og notering på BSE og NSE, mens Carlsberg Group efter børsnoteringen fortsat vil være majoritets- og kontrollerende aktionær.",
+        "key": "47d920629b39be32",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Carlsberg Group, selskabets eget newsroom",
+        "url": "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Adm. direktør Jacob Aarup-Andersen sagde, at Carlsberg er 'pleased to have reached this important milestone for our Indian business', og at børsnoteringen ventes at styrke Carlsberg Indias profil på de offentlige markeder og bidrage til koncernens igangværende ambitioner om at nedbringe gælden.",
+        "key": "544d004c5d23dafe",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Jacob Aarup-Andersen, adm. direktør, citeret i Carlsberg Groups meddelelse",
+        "url": "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Business Today skrev, at Carlsberg India-udbuddet var 62 pct. tegnet på første dag opgjort på BSE-data kl. 15.30 indisk tid, med 97 pct. blandt ikke-institutionelle investorer, 70 pct. blandt private og 22 pct. blandt kvalificerede institutionelle købere, og at ankerinvestorer som BlackRock, Goldman Sachs og Morgan Stanley forud for udbuddet havde tegnet for 1.102 crore rupees.",
+        "key": "154234194d284606",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Tanushree Singh, Business Today, med BSE-data som kilde til tegningstallene",
+        "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-india-ipo-receives-62-subscription-on-day-1-check-lot-size-price-band-and-other-key-details-574032-2026-12-17",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Carlsberg oplyser, at koncernen indgaar et strategisk partnerskab med Tilray Brands og saelger sin canadiske forretning til Tilray til en enterprise value paa CAD 121 mio., med forventet gennemfoerelse i 1. kvartal 2027 under forbehold for myndighedsgodkendelser.",
+        "key": "92ac7db946352e0f",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "Carlsberg Group, meddelelse i selskabets newsroom",
+        "url": "https://www.carlsberggroup.com/newsroom/carlsberg-group-forms-strategic-partnership-with-tilray-brands-inc-and-sells-canadian-business/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Nikos Kalaitzidakis, Executive Vice President i Carlsberg Group, siger i meddelelsen, at 'we believe that Tilray is the right long-term owner of our Canadian business', og at aftalen skaber 'a North American hub for Carlsberg's iconic global brand portfolio'.",
+        "key": "a01e2b3db482575a",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "Nikos Kalaitzidakis, Executive Vice President, Carlsberg Group, citeret i selskabets meddelelse",
+        "url": "https://www.carlsberggroup.com/newsroom/carlsberg-group-forms-strategic-partnership-with-tilray-brands-inc-and-sells-canadian-business/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "PL Capital skriver, at boersnoteringen af Carlsberg India blev tegnet 64,75 gange, at tegningsperioden lukkede 21. december, at tildelingen ventedes 22. december, og at noteringen paa NSE og BSE er planlagt til 24. december 2026.",
+        "key": "d830bebc7e73cfee",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "PL Capital (plindia.com), mediedaekning",
+        "url": "https://www.plindia.com/news/carlsberg-india-ipo-allotment-today-after-64-75x-subscription-how-to-check-status/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-13T07:07:41Z",
+  "recordedAt": "2026-12-23T07:08:27Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "CARL-B.CO"

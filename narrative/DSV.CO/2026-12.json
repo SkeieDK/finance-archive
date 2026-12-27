@@ -1,7 +1,7 @@
 {
-  "contentHash": "8e3594068e402e71",
+  "contentHash": "da514ff053a1dbd9",
   "payload": {
-    "count": 8,
+    "count": 11,
     "items": [
       {
         "claim": "DSV A/S announced in company announcement no. 1184 the transactions carried out under the share buyback programme it initiated on 21 October 2026 (announcement no. 1174) and which runs until 1 February 2027, stating that the programme is executed under the EU Market Abuse Regulation safe-harbour rules, reporting purchases up to and including trading day 28 on 27 November 2026, and stating that DSV after these transactions holds under 1% of its issued share capital.",
@@ -74,12 +74,39 @@
         "source": "DSV A/S, selskabsmeddelelse nr. 1185",
         "url": "https://globenewswire.com/news-release/2026/12/08/3416958/0/en/dsv-1185-share-buyback-in-dsv-a-s.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "DSV oplyste i selskabsmeddelelse nr. 1186, at selskabet fortsætter det aktietilbagekøbsprogram, der blev påbegyndt 21. oktober 2026 (meddelelse nr. 1174), at programmet løber til 1. februar 2027 med et loft på 1.500 mio. kr. og 2.600.000 aktier svarende til ca. 1,09 pct. af aktiekapitalen ved start, og at det gennemføres efter MAR-forordningen og Safe Harbour-reglerne; meddelelsen rapporterer handlerne til og med handelsdag 38 den 11. december 2026 og angiver ingen formål med tilbagekøbet ud over programmets vilkår.",
+        "key": "b3c37cc05faf7181",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "DSV A/S, selskabsmeddelelse nr. 1186, med Stig Frederiksen og Alexander Plenborg som IR-kontakter",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3421348/0/en/dsv-1186-share-buyback-in-dsv-a-s.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "DSV oplyser i selskabsmeddelelse nr. 1187, at Capital Group Companies Inc. har meddelt selskabet, at deres besiddelse er faldet under 5 pct., og at de pr. 15. december 2026 direkte eller indirekte raadede over 11.840.778 aktier og stemmerettigheder svarende til 4,92 pct. af DSV's aktiekapital og stemmerettigheder.",
+        "key": "67d62d6600af8ae2",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "DSV A/S, selskabsmeddelelse nr. 1187 (major shareholder announcement efter kapitalmarkedslovens paragraf 30)",
+        "url": "https://investor.dsv.com/news-releases/news-release-details/dsv-1187-major-shareholder-announcement",
+        "verifiedAs": null
+      },
+      {
+        "claim": "DSV oplyser i selskabsmeddelelse nr. 1188, at selskabet i perioden fra 21. oktober 2026 til 1. februar 2027 koeber egne aktier for op til DKK 1.500 mio. og hoejst 2.600.000 aktier, og at der efter dag 1-43 er koebt 729.563 aktier, hvorefter DSV besidder i alt 2.395.513 egne aktier svarende til 1,00 pct. af de 240.444.523 udstedte aktier.",
+        "key": "765253106e67d55f",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "DSV A/S, selskabsmeddelelse nr. 1188 (via GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/22/3425772/0/en/dsv-1188-share-buyback-in-dsv-a-s.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-13T07:07:41Z",
+  "recordedAt": "2026-12-23T07:08:27Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "DSV.CO"

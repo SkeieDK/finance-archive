@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-12-27T22:48:41.596Z		200	28245	892480b4faa9f7483efda229baf8976964e37f210bef4b03216c1e0e133b883a	ja	https://query1.finance.yahoo.com/v8/finance/chart/ROIV?interval=1d&range=1y&events=div%7Csplit
+2026-12-27T22:48:44.760Z		200	13932	e5dfb1b082f1f6d9fe2300e967358e98b29b38d09a5952b8b627d92efcb3c456	ja	https://query2.finance.yahoo.com/v8/finance/chart/ROIV?useYfid=true&interval=1wk&includePrePost=true&events=div%7Csplit%7Cearn&lang=en-US&period1=1730073600&period2=1798329600
+2026-12-27T22:48:44.933Z		200	9213	16c55b07ebb829d28db03c21eb7ecf084cc762d3fa30ef623ac3f878401a2025	ja	https://query2.finance.yahoo.com/v8/finance/chart/ROIV?useYfid=true&interval=1mo&includePrePost=true&events=split&lang=en-US&period1=1451174400&period2=1798411724

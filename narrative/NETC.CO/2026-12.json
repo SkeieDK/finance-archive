@@ -1,7 +1,7 @@
 {
-  "contentHash": "5b48beab62262b18",
+  "contentHash": "bf2fdd6604a5b2b7",
   "payload": {
-    "count": 4,
+    "count": 6,
     "items": [
       {
         "claim": "Netcompany Group A/S offentliggjorde selskabsmeddelelse nr. 78/2026 med den ugentlige rapportering af tilbagekoebstransaktioner for handelsdagene 23.-27. november samt akkumulerede koeb og den deraf foelgende egenbeholdning, og gentog at programmets formaal er at tilpasse kapitalstrukturen og opfylde forpligtelser knyttet til aktiebaserede incitamentsprogrammer.",
@@ -38,12 +38,30 @@
         "source": "Netcompany Group A/S, selskabsmeddelelse nr. 80/2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416101/0/en/transactions-in-connection-with-share-buyback-programme.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Netcompany oplyste i sin ugentlige opgoerelse over aktietilbagekoebsprogrammet, at der i perioden 7.-11. december 2026 blev koebt 35.000 aktier for ca. 13,4 mio. kr., og at programmet til dato omfatter 1.987.953 aktier for ca. 671,5 mio. kr.",
+        "key": "ec24c85fd13e8b3f",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-16T07:08:56Z",
+        "source": "Netcompany Group A/S, selskabsmeddelelse nr. 82/2026 'Transactions in connection with share buyback programme'",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420686/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Netcompany Group oplyste i selskabsmeddelelse nr. 83/2026, at selskabet i perioden 14.-18. december 2026 har købt 30.500 egne aktier under sit tilbagekøbsprogram, at det samlede køb under programmet udgør 2.018.453 aktier, og at programmet senest afsluttes den 29. januar 2027.",
+        "key": "9204c493ee35dd55",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "Netcompany Group A/S, selskabsmeddelelse nr. 83/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3424965/0/en/transactions-in-connection-with-share-buyback-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-11T07:08:37Z",
+  "recordedAt": "2026-12-26T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NETC.CO"

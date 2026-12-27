@@ -1,7 +1,7 @@
 {
-  "contentHash": "9e6d439c1e1cbb82",
+  "contentHash": "dd5b8464e9e2d71d",
   "payload": {
-    "count": 5,
+    "count": 9,
     "items": [
       {
         "claim": "GN Store Nord meddelte den 1. december, at selskabet igangsætter et nyt aktietilbagekøbsprogram på op til 1.000 mio. kr. efter lukningen af salget af høreapparatforretningen, og at 'the purpose of the share buyback program initiated today is to reduce GN's share capital'.",
@@ -47,12 +47,48 @@
         "source": "GN Store Nord A/S, selskabsmeddelelse om transaktioner under aktietilbagekoebsprogrammet",
         "url": "https://www.globenewswire.com/news-release/2026/12/08/3416982/0/en/transactions-in-relation-to-share-buyback-program.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "AD HOC NEWS skrev, at Ampliter og GN Store Nord den 4. december erstattede deres commitment-aftale fra 16. marts 2026 om Amplifon-aktier med en aftale om vederlagsaktier, og at den nye aftale traadte i kraft da Amplifon gennemfoerte koebet af Hearing International, tidligere GN Hearing, gennem et helejet datterselskab.",
+        "key": "f700fbb7ec59f581",
+        "publishedAt": "2026-12-08",
+        "recordedAt": "2026-12-14T07:08:34Z",
+        "source": "AD HOC NEWS, redaktionel artikel (ansvarshavende Rafael Mueller), med henvisning til en Webull-rapport",
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amplifon-stock-shareholders-replace-gn-hearing-pact/70657941",
+        "verifiedAs": null
+      },
+      {
+        "claim": "GN Store Nord rapporterede, at selskabet i ugen 8.-14. december koebte 470.000 egne aktier, saaledes at der under programmet er koebt i alt 1.022.683 aktier for DKK 132.213.216, og oplyste at formaalet med programmet er at nedsaette selskabskapitalen.",
+        "key": "44173d41bf9da9f4",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-19T07:09:00Z",
+        "source": "GN Store Nord A/S, selskabsmeddelelse om aktietilbagekoeb",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3421370/0/en/transactions-in-relation-to-share-buyback-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "GN oplyste i samme meddelelse, at tilbagekoebsprogrammet paa op til DKK 1.000 mio. blev indledt 1. december 2026 og senest afsluttes 9. marts 2027, og at selskabet efter handlerne besidder 6.322.862 egne aktier svarende til ca. 4,2 pct. af selskabskapitalen.",
+        "key": "defe2cbc3d40b872",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-19T07:09:00Z",
+        "source": "GN Store Nord A/S, selskabsmeddelelse om aktietilbagekoeb",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3421370/0/en/transactions-in-relation-to-share-buyback-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "GN Store Nord oplyste i sin ugentlige meddelelse om tilbagekøbsprogrammet, at selskabet i perioden 15.-21. december 2026 har købt aktier under det program på op til DKK 1.000 mio., der blev påbegyndt 1. december 2026 med hjemmel i generalforsamlingsbemyndigelsen af 11. marts 2026 og løber til senest 9. marts 2027 med det formål at nedsætte aktiekapitalen, at SEB er lead manager og træffer handelsbeslutninger uafhængigt af GN, og at selskabet herefter har 6.760.580 egne aktier svarende til 4,5 pct. af aktiekapitalen og stemmerettighederne.",
+        "key": "3c1d9fc10cba7ff4",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-24T07:09:17Z",
+        "source": "GN Store Nord A/S, selskabsmeddelelse udsendt via GlobeNewswire; ingen navngivne udtalelser, kontaktperson Rune Sandager, Investor Relations",
+        "url": "https://www.globenewswire.com/news-release/2026/12/22/3425762/0/en/transactions-in-relation-to-share-buyback-program.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-09T07:09:15Z",
+  "recordedAt": "2026-12-24T07:09:17Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "GN.CO"

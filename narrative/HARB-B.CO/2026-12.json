@@ -1,7 +1,7 @@
 {
-  "contentHash": "3c8b03510486c8f3",
+  "contentHash": "b8e1de010d9cbf69",
   "payload": {
-    "count": 2,
+    "count": 3,
     "items": [
       {
         "claim": "Harboes Bryggeri announced that an extraordinary general meeting was held on 1 December 2026 and that a date has been set for a new extraordinary general meeting, publishing the minutes as an attachment.",
@@ -20,12 +20,21 @@
         "source": "Harboes Bryggeri A/S investor site, events/financial calendar",
         "url": "https://investor.harboes.com/investor",
         "verifiedAs": null
+      },
+      {
+        "claim": "Harboes Bryggeri indkaldte til ekstraordinaer generalforsamling mandag den 11. januar 2027 kl. 15 hos DLA Piper Denmark, Oslo Plads 2 i Koebenhavn.",
+        "key": "7a927391deacb3da",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Harboes Bryggeri A/S, selskabsmeddelelse distribueret via Ritzau/GlobeNewswire",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15345261/harboes-bryggeri-as?publisherId=90446",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-05T07:09:32Z",
+  "recordedAt": "2026-12-15T08:20:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "HARB-B.CO"

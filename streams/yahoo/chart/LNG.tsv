@@ -1,0 +1,4 @@
+observedAt	lib	status	bytes	sha256	new	url
+2026-12-27T22:27:07.743Z		200	28025	08c4f838d0372ee1064d18080577a8bbda373cbe455d4af87489c1b213dc931d	ja	https://query1.finance.yahoo.com/v8/finance/chart/LNG?interval=1d&range=1y&events=div%7Csplit
+2026-12-27T22:27:10.954Z		200	13762	464b9970814e806ba024e2927985b2593aea83f7ffeb70a4b163d13d892b5650	ja	https://query2.finance.yahoo.com/v8/finance/chart/LNG?useYfid=true&interval=1wk&includePrePost=true&events=div%7Csplit%7Cearn&lang=en-US&period1=1730073600&period2=1798329600
+2026-12-27T22:27:11.124Z		200	15473	d21e941d2395d5e2c0d3646fdbbc9eb6eb5b442d9d5d2d82fcfe9426fbe37dfd	ja	https://query2.finance.yahoo.com/v8/finance/chart/LNG?useYfid=true&interval=1mo&includePrePost=true&events=split&lang=en-US&period1=1451174400&period2=1798410430

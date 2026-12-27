@@ -1,7 +1,7 @@
 {
-  "contentHash": "9d538c03accab857",
+  "contentHash": "32736021ddd4f5d8",
   "payload": {
-    "count": 15,
+    "count": 22,
     "items": [
       {
         "claim": "Novo Nordisk offentliggjorde i selskabsmeddelelse nr. 70/2026 sin ugentlige opdatering om aktietilbagekoebsprogrammet med koeb af B-aktier foretaget mellem 23. og 27. november samt akkumuleret status mod den erklaerede plan om at tilbagekoebe for op til 15 mia. kr. i de 12 maaneder fra 4. februar 2026, med programmet loebende til 1. februar 2027.",
@@ -137,12 +137,75 @@
         "source": "Tina Vilsboell, senior medical officer for Diabetes & Obesity i Novo Nordisk: vaegten fortaeller kun en del af den forbedring, der ses med Wegovy; samt Dr. Emilia Huvinen, speciallaege i obstetrik og gynaekologi, som siger at fundene giver klinikere mere evidens til samtalen om behandlingsmuligheder gennem overgangsalderen",
         "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=921922",
         "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk oplyste i sin ugentlige opgoerelse over aktietilbagekoebsprogrammet, at selskabet i perioden 7.-11. december 2026 naaede op paa i alt 33.383.000 B-aktier koebt under programmet for ca. 9,55 mia. kr., og at beholdningen af egne B-aktier udgoer 62.053.131 stk. svarende til ca. 1,4 pct. af aktiekapitalen; meddelelsen er underskrevet af adm. direktoer Maziar Mike Doustdar.",
+        "key": "d8ac565c78aba45c",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-16T07:09:30Z",
+        "source": "Novo Nordisk A/S, selskabsmeddelelse nr. 73/2026, underskrevet af adm. direktoer Maziar Mike Doustdar",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisks Chief Scientific Officer Martin Holst Lange sagde om fase 3-data for etavopivat ved segldcelleanaemi fremlagt paa ASH, at det er 'foerste gang i aartier, at et nyt laegemiddel har vist dette ved segldcelleanaemi'.",
+        "key": "1bbb77b205f17be8",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-16T07:09:30Z",
+        "source": "Martin Holst Lange, Chief Scientific Officer, Novo Nordisk, citeret af Reuters",
+        "url": "https://whtc.com/2026/12/15/novo-nordisks-etavopivat-shows-significant-improvements-in-sickle-cell-disease-treatment/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk meddelte, at FDA har godkendt Glemway (CagriSema) som den første kombinationsbehandling med GLP-1 og amylin-peptid til vægttab, og adm. direktør Mike Doustdar udtalte: «Wegovy opened the door to a new era in obesity care. Glemway opens a new pathway».",
+        "key": "343d42dbdd22b6ad",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Novo Nordisk, selskabsmeddelelse nr. 74/2026; citat fra President og CEO Mike Doustdar",
+        "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk oplyste, at fase 3-studiet HIBISCUS med den orale kandidat etavopivat mødte begge co-primære endepunkter ved 400 mg dagligt hos patienter med seglcelleanæmi, og at ansøgninger blev indsendt til FDA og EMA i november 2026 med afgørelser ventet i 2027.",
+        "key": "aa4d96777b9d6d35",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Novo Nordisk via selskabets udsendelse, refereret af ad-hoc-news.de; ingen navngiven talsperson citeret",
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-etavopivat-cuts-sickle-cell-crises-in-trial/70675320",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk bekræftede over for flere medier yderligere personalereduktioner, herunder 31 stillinger i Bloomington, Indiana, og nedskæringer i afdelingen for produkt- og porteføljestrategi i Danmark, og en talsperson oplyste, at pensioneringer, frivillige fratrædelser og ubesatte stillinger også indgår i reduktionen på ca. 13.000 medarbejdere.",
+        "key": "162db040b3873a01",
+        "publishedAt": "2026-12-19",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Novo Nordisks udtalelser til The Bloomingtonian, Reuters, Fierce Pharma og BioSpace, sammenfattet af TheStreet (Aparajita Chatterjee)",
+        "url": "https://thestreet.com/employment/ozempic-maker-novo-nordisk-announces-more-layoffs-after-13000-employee-departures",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk oplyste i selskabsmeddelelse nr. 75/2026, at selskabet i perioden 14.-22. december 2026 har tilbagekøbt 1.530.000 B-aktier, og at det samlede tilbagekøb under programmet dermed udgør 34.913.000 aktier; selskabet oplyste videre, at det forventer at tilbagekøbe B-aktier for op til 15 mia. kr. i de 12 måneder fra 4. februar 2026.",
+        "key": "38a0788152023a9c",
+        "publishedAt": "2026-12-23",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "Novo Nordisk A/S, selskabsmeddelelse nr. 75/2026, Bagsværd",
+        "url": "https://www.globenewswire.com/news-release/2026/12/23/3426610/0/en/novo-nordisk-a-s-share-repurchase-programme.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo Nordisk lancerede ifølge dækningen Wegovy-tabletten i Danmark den 21. december 2026, i første omgang kun på recept og med 1,5 mg som startdosis, med Sverige til at følge efter den 24. december.",
+        "key": "a05469cd6a1e4c3e",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-26T07:10:09Z",
+        "source": "aktiencheck (referat af Novo Nordisks lancering; ingen navngiven talsperson citeret)",
+        "url": "https://aktiencheck.de/en/artikel/novo-nordisk-aktie-wegovy-pille-startet-in-daenemark-zuendet-die-tablette-doch",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-11T07:08:37Z",
+  "recordedAt": "2026-12-26T07:10:09Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NOVO-B.CO"

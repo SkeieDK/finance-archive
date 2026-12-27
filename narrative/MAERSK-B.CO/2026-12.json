@@ -1,7 +1,7 @@
 {
-  "contentHash": "28325a9cd6a680f1",
+  "contentHash": "72ac77dc25fb0ba7",
   "payload": {
-    "count": 8,
+    "count": 15,
     "items": [
       {
         "claim": "A.P. Moller-Maersk reported week-48 transactions under its share buy-back programme, stating that it bought 4,385 B shares in the market between 23 and 27 November 2026 plus 615 B shares from the A.P. Moller Foundation, and 1,250 A shares.",
@@ -74,12 +74,75 @@
         "source": "A.P. Møller - Mærsk A/S, selskabsmeddelelse om transaktioner i tilbagekøbsprogrammet, uge 49 (GlobeNewswire)",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416076/0/en/transactions-in-connection-with-share-buy-back-program.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller - Mærsk rapporterede transaktioner i perioden 7.-11. december 2026 under anden fase af det aktietilbagekøbsprogram, der blev annonceret 5. februar 2026, og som løber til 29. januar 2027, med Familiefonden deltagende pro rata efter særskilt aftale.",
+        "key": "35ab56a31bf39ee2",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "A.P. Møller - Mærsk A/S, selskabsmeddelelse (gengivet af Inderes)",
+        "url": "https://www.inderes.dk/releases/transactions-in-connection-with-share-buy-back-program-525",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Maersk og Hapag-Lloyd meddelte, at de optimerer Gemini-samarbejdets øst-vest-netværk efter et andet halvår 2026 præget af hårdt vejr, havnetrængsel og flaskehalse i baglandet, og at det nye netværk indfases gradvist efter det kinesiske nytår 2027 med et mål om over 90 pct. rettidighed; Maersks Chief Product Officer Johan Sigsgaard udtalte, at 'Reliability has always been at the core of Gemini'.",
+        "key": "48efdfda1daf2de3",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "Johan Sigsgaard, Chief Product Officer, Maersk, i fælles pressemeddelelse med Hapag-Lloyd (Anders Boenaes, COO)",
+        "url": "https://www.maersk.com/news/articles/2026/12/15/gemini-cooperation-east-west-network-optimisation",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Møller - Mærsk offentliggjorde sin finanskalender for 2027 med årsrapport 2026 den 11. februar, kvartalsrapporter 5. maj, 12. august og 4. november samt forventet generalforsamling 17. marts 2027.",
+        "key": "901a964ce2bf2fcf",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "A.P. Møller - Mærsk A/S, selskabsmeddelelse",
+        "url": "https://investor.maersk.com/news-releases/news-release-details/financial-calendar-2027",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Moller - Marsk A/S meddelte sin finanskalender for kalenderaaret 2027: aarsrapport for 2026 den 11. februar, kvartalsrapport for 1. kvartal 5. maj, halvaarsmeddelelse 12. august, kvartalsrapport for 3. kvartal 4. november, og generalforsamling forventet onsdag 17. marts 2027 med frist for dagsordensforslag 2. februar 2027.",
+        "key": "924a6dd78d67fbfa",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "A.P. Moller - Marsk A/S, selskabsmeddelelse \"Finanskalender - kalenderaaret 2027\", 18. december 2026",
+        "url": "https://globenewswire.com/news-release/2026/12/18/3424224/0/da/finanskalender-kalender%C3%A5ret-2027.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "A.P. Moller - Marsk oplyste om transaktioner i forbindelse med sit aktietilbagekobsprogram og gentog, at anden fase \"will run from 13 August 2026 up to 29 January 2027\" inden for det program paa op til DKK 6,3 mia., som selskabet annoncerede 5. februar 2026, og at selskabet herefter ejer egne aktier svarende til 2,46 pct. af aktiekapitalen.",
+        "key": "7c6f36a97b03aee4",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "A.P. Moller - Marsk A/S, selskabsmeddelelse 21. december 2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3424921/0/en/transactions-in-connection-with-share-buy-back-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "En talsperson for Marsk udtalte, at containerskibet Charlotte Maersk laa for anker og ventede paa at anlobe havn ud for Khor Fakkan i De Forenede Arabiske Emirater, da det blev ramt af vragrester af ukendt oprindelse, at skaden var \"superficial\", at besatningen var uskadt, og at skibet fortsat var manovredygtigt.",
+        "key": "6d74df080addc972",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "Unavngiven talsperson for A.P. Moller - Marsk, citeret af MarineLink",
+        "url": "https://www.marinelink.com/news/maersk-container-ship-struck-debris-off-545287",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Marsk skrev i sin Middle East Operational Update 57, at selskabet \"closely monitoring the evolving situation in the Middle East\" og tager \"proactive measures to protect our people, safety, safeguard cargo integrity\", at forsikringsselskaber har reduceret eller trukket dakning tilbage for forsendelser ind i Rode Hav, Omanbugten og Den Persiske Golf, og at \"Maersk is also reducing operations in the region\".",
+        "key": "2d8e821711f8e26e",
+        "publishedAt": "2026-12-23",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "A.P. Moller - Marsk, kundeorientering paa maersk.com, 23. december 2026",
+        "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-10T07:09:09Z",
+  "recordedAt": "2026-12-25T07:08:51Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "MAERSK-B.CO"

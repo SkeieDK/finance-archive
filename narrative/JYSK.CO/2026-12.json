@@ -1,7 +1,7 @@
 {
-  "contentHash": "d0743d3d11449650",
+  "contentHash": "46a4ae4785538719",
   "payload": {
-    "count": 5,
+    "count": 8,
     "items": [
       {
         "claim": "Jyske Bank oplyste at banken i uge 48 fortsatte sit tilbagekøbsprogram, som løber fra 5. februar 2026 til og med senest 29. januar 2027 med en ramme på op til 3 mia. kr., og at beholdningen af egne aktier derefter svarer til 4,40 pct. af aktiekapitalen.",
@@ -47,12 +47,39 @@
         "source": "Jyske Bank, indberetning 14/2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/09/3417995/0/en/transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste, at der i perioden 7.-11. december 2026 blev købt 53.758 egne aktier under det tilbagekøbsprogram, der blev offentliggjort i selskabsmeddelelse nr. 11/2026 af 5. februar 2026, og at banken efter afvikling besidder 2.668.530 egne aktier svarende til 4,59 pct. af aktiekapitalen, eksklusive aktier holdt for kunder og i handelsbeholdningen.",
+        "key": "43692c8d08e3fce1",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "Jyske Bank A/S, ugentlig meddelelse om aktietilbagekøb (uge 50 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420430/0/da/aktietilbagek%C3%B8b-transaktioner-i-uge-50-2026.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "S&P Global Ratings meddelte, at bureauet har bekræftet Jyske Realkredits langsigtede kreditvurdering på \"A+\" med stabilt outlook.",
+        "key": "64dfcec2dd45eebb",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "S&P Global Ratings, gengivet af Cbonds",
+        "url": "https://cbonds.com/news/4219665/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Jyske Bank oplyste, at banken i uge 51 (14.-18. december) købte 56.392 egne aktier, og at der under programmet på op til 3 mia. kr. - lanceret med selskabsmeddelelse nr. 11/2026 den 5. februar 2026 og løbende til senest 29. januar 2027 - samlet er købt 2.724.922 aktier svarende til 4,68 pct. af aktiekapitalen.",
+        "key": "31faef1c04f6e7b2",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-22T07:07:50Z",
+        "source": "Jyske Bank A/S (kontakt: Birger Krøgh Nielsen, CFO)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3424872/0/da/aktietilbagek%C3%B8b-transaktioner-i-uge-51-2026.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-12T08:30:00Z",
+  "recordedAt": "2026-12-22T07:07:50Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "JYSK.CO"

@@ -1,7 +1,7 @@
 {
-  "contentHash": "714d325163b9303f",
+  "contentHash": "d8819ce1390f2f34",
   "payload": {
-    "count": 6,
+    "count": 10,
     "items": [
       {
         "claim": "Coloplast meddelte, at generalforsamlingen den 1. december 2026 godkendte årsrapporten for 2025/26 og et slutudbytte på 18,00 kr. pr. aktie, så det samlede udbytte for 2025/26 udgør 23,00 kr. pr. aktie inklusive det tidligere udbetalte interim-udbytte på 5,00 kr.",
@@ -56,12 +56,48 @@
         "source": "Coloplast A/S, selskabsmeddelelse nr. 14/2026 om beslutninger paa den ordinaere generalforsamling",
         "url": "https://www.marketscreener.com/news/coloplast-a-s-announcement-no-14-2026-a-decisions-at-the-annual-general-meeting-ce7851dfde80f62c",
         "verifiedAs": null
+      },
+      {
+        "claim": "Coloplast meddelte i selskabsmeddelelse nr. 16/2026, at Prosun Niyogi udnaevnes til Executive Vice President for Wound & Tissue Repair og nyt medlem af koncernledelsen med tiltraedelse i februar 2027, med reference til adm. direktoer Gavin Wood.",
+        "key": "1d949849a36d1cde",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Coloplast A/S, selskabsmeddelelse nr. 16/2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/da/coloplast-a-s-selskabsmeddelelse-nr-16-2026-coloplast-udn%C3%A6vner-prosun-niyogi-til-ny-leder-for-wound-tissue-repair-forretningen.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Adm. direktoer Gavin Wood sagde, at han byder Niyogi velkommen og forventer, at han kommer til at spille en central rolle i at vaekste Wound & Tissue Repair-forretningen, som er en af fem prioriteter i Impact4-strategien frem mod 2030.",
+        "key": "b9a4beb5a6d56b71",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Gavin Wood, adm. direktoer, Coloplast, citeret i selskabsmeddelelsen",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/da/coloplast-a-s-selskabsmeddelelse-nr-16-2026-coloplast-udn%C3%A6vner-prosun-niyogi-til-ny-leder-for-wound-tissue-repair-forretningen.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Prosun Niyogi sagde, at han ser et staerkt fundament at bygge videre paa og muligheder for at naa flere patienter og brugere.",
+        "key": "b97ab691f63877c9",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-19T07:08:00Z",
+        "source": "Prosun Niyogi, citeret i Coloplasts selskabsmeddelelse",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/da/coloplast-a-s-selskabsmeddelelse-nr-16-2026-coloplast-udn%C3%A6vner-prosun-niyogi-til-ny-leder-for-wound-tissue-repair-forretningen.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Coloplast meddelte, at Prosun Niyogi er udnævnt til Executive Vice President for Wound & Tissue Repair og nyt medlem af Executive Leadership Team med tiltrædelse i februar 2027, og at udnævnelsen skal understøtte ambitionen om at accelerere forretningen som en af fem prioriteter i Impact4-strategien frem mod 2030.",
+        "key": "6ed3a24561642512",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-24T07:09:17Z",
+        "source": "Coloplast A/S, selskabsmeddelelse nr. 16/2026; adm. direktør Gavin Wood udtaler i meddelelsen: \"We are pleased to welcome Prosun to Coloplast and our Executive Leadership Team\", og Prosun Niyogi: \"I am excited to join Coloplast and become part of a company with such a strong purpose\"",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/en/coloplast-a-s-announcement-no-16-2026-coloplast-appoints-prosun-niyogi-as-executive-vice-president-of-wound-tissue-repair.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-09T07:09:15Z",
+  "recordedAt": "2026-12-24T07:09:17Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "COLO-B.CO"

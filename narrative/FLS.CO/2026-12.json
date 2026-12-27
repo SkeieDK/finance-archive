@@ -1,7 +1,7 @@
 {
-  "contentHash": "3662a937e7b2694e",
+  "contentHash": "2b170b5bbeaf6d23",
   "payload": {
-    "count": 3,
+    "count": 4,
     "items": [
       {
         "claim": "FLSmidth oplyste at selskabet i perioden 23.-27. november købte egne aktier under det tilbagekøbsprogram, der blev igangsat 18. maj 2026 med en ramme på højst 1,0 mia. kr. og højst 2.300.000 aktier, svarende til ca. 4,0 pct. af aktiekapitalen.",
@@ -29,12 +29,21 @@
         "source": "FLSmidth & Co. A/S, selskabsmeddelelse nr. 61-2026; kontaktpersoner Andreas Holkjær Sandager og Mia Storlopare (IR), Martin Sjostrand (presse)",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416045/0/en/flsmidth-transactions-under-share-buy-back-programme.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "FLSmidth oplyste, at selskabets aktietilbagekøbsprogram \"has now been concluded\", at der under programmet, som startede 18. maj 2026 med en ramme på op til DKK 1,0 mia. og højst 2.300.000 aktier, er købt 1.915.876 aktier, og at selskabet herefter besidder 5.346.847 egne aktier svarende til 9,27 pct. af aktiekapitalen.",
+        "key": "f2d9e183150205e3",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-17T07:09:07Z",
+        "source": "FLSmidth & Co. A/S, selskabsmeddelelse nr. 63-2026",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3422062/0/en/flsmidth-conclusion-of-share-buy-back-programme.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-12T08:24:00Z",
+  "recordedAt": "2026-12-17T07:09:07Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "FLS.CO"

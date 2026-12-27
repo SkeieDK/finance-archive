@@ -1,7 +1,7 @@
 {
-  "contentHash": "cbbf740b94c9abfc",
+  "contentHash": "e823c4df1aa3064b",
   "payload": {
-    "count": 3,
+    "count": 8,
     "items": [
       {
         "claim": "Ambu announced that its annual general meeting adopted the 2025/26 annual report and remuneration report, approved a dividend of DKK 0.56 per share totalling DKK 151m, re-elected Jorgen Jensen as chair and Shacey Petrovic as vice chair, elected Jose Ignacio Abia Buenache as a new board member, and approved reducing the share capital by cancelling own class B shares.",
@@ -29,12 +29,57 @@
         "source": "MarketScreener, oversigt over Ambu A/S-nyheder og selskabsmeddelelser",
         "url": "https://www.marketscreener.com/quote/stock/AMBU-A-S-39742692/news/",
         "verifiedAs": null
+      },
+      {
+        "claim": "Ambu meddelte sine ugentlige transaktioner under aktietilbagekoebsprogrammet for perioden 30. november til 4. december 2026 og oplyste, at programmet paa op til 400 mio. kr. loeber fra 9. november 2026 til 30. april 2027, og at de tilbagekoebte aktier er tiltaenkt kapitalnedsaettelse.",
+        "key": "db22353906edb785",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Ambu A/S, selskabsmeddelelse distribueret via Ritzau/GlobeNewswire",
+        "url": "https://via.ritzau.dk/announcement/15333707?lang=en",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Samme meddelelse angav selskabets beholdning af egne aktier efter periodens handler som 9.455.687 stk., svarende til ca. 3,5 pct. af aktiekapitalen.",
+        "key": "cda64b22430d10a8",
+        "publishedAt": "2026-12-07",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Ambu A/S, selskabsmeddelelse gengivet af Inderes",
+        "url": "https://www.inderes.fi/en/releases/transactions-under-ambus-share-buyback-program-31",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ambu meddelte, at selskabet i perioden 7.-11. december 2026 har tilbagekøbt egne aktier under det aktietilbagekøbsprogram, der blev igangsat 5. november 2026 og løber frem til senest 30. april 2027 med henblik på kapitalnedsættelse.",
+        "key": "450145f05779cda8",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "Ambu A/S, selskabsmeddelelse (gengivet af Inderes)",
+        "url": "https://www.inderes.dk/releases/transactions-under-ambus-share-buyback-program-32",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ambu oplyste i selskabsmeddelelsen \"Changes in company's own shares\", at selskabet i perioden 14.-18. december tilbagekobte aktier under sit aktietilbagekobsprogram, at programmet lober fra 9. november 2026 til senest 30. april 2027 og omfatter op til DKK 400 mio., og at \"the repurchased shares are bought with the purpose of reducing the share capital\" i henhold til MAR artikel 5(2)(a).",
+        "key": "ff8a99c0962c7f78",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "Ambu A/S, selskabsmeddelelse (regulatorisk) 21. december 2026",
+        "url": "https://www.inderes.fi/en/releases/transactions-under-ambus-share-buyback-program-33",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ambu oplyste samme sted, at selskabet herefter \"now owns 9,851,687 treasury shares, corresponding to 3.7% of the share capital\".",
+        "key": "31865d37917e9346",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "Ambu A/S, selskabsmeddelelse (regulatorisk) 21. december 2026",
+        "url": "https://www.inderes.fi/en/releases/transactions-under-ambus-share-buyback-program-33",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-10T07:09:09Z",
+  "recordedAt": "2026-12-25T07:08:51Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "AMBU-B.CO"

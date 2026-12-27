@@ -1,7 +1,7 @@
 {
-  "contentHash": "333b33f6d89725f0",
+  "contentHash": "e978d9494a4c9fa1",
   "payload": {
-    "count": 6,
+    "count": 8,
     "items": [
       {
         "claim": "PARKEN Sport & Entertainment A/S offentliggjorde selskabsmeddelelse 16/2026, \"Delaarsrapport 1. januar - 30. september 2026\", og oplyste at selskabet fastholder de forventninger til 2026, det udmeldte 14. maj 2026, samtidig med at det rapporterede et lavere resultat foer skat end aaret foer og et negativt resultat af transferaktiviteter.",
@@ -56,12 +56,30 @@
         "source": "Oekonomisk Ugebrev - Oscar M. Stefansen (ingen citeret)",
         "url": "https://ugebrev.dk/flashnews/parken-fastholder-forventningerne-trods-lavere-resultat-foer-skat/",
         "verifiedAs": null
+      },
+      {
+        "claim": "Tipsbladet skrev, at fristen for interesserede købere til at byde ind på FC København udløb fredag den 18. december 2026, at PARKEN Sport & Entertainment dermed er gået videre til næste fase i et muligt helt eller delvist salg med rådgivning fra Tifosy Capital & Advisory, og at FC København ikke ville kommentere, fordi processen er i gang.",
+        "key": "37e0b1dddadd469d",
+        "publishedAt": "2026-12-19",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Tipsbladet, Farzam Abolhosseini (avisens egen afsløring, uden navngiven kilde)",
+        "url": "https://www.tipsbladet.dk/nyhed/superliga/afsloering-deadline-for-at-byde-ind-paa-fc-koebenhavn-er-udloebet",
+        "verifiedAs": null
+      },
+      {
+        "claim": "PLBOLD skrev med henvisning til Tipsbladet, at der ikke foreligger nogen meddelelse om, hvorvidt der er modtaget bud på FC København, men at «noget tyder dog på, at der er landet mindst ét bud», og at der ifølge Tipsbladet er afsat flere uger til at undersøge en eventuelt kommende ejer.",
+        "key": "9f38922b8f2d6503",
+        "publishedAt": "2026-12-20",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "PLBOLD med henvisning til Tipsbladet",
+        "url": "https://www.plbold.dk/nyhed/ny-melding-om-salg-af-fc-koebenhavn/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-01T07:21:18Z",
+  "recordedAt": "2026-12-21T07:40:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "PARKEN.CO"

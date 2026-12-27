@@ -1,7 +1,7 @@
 {
-  "contentHash": "d63bdd12aa434039",
+  "contentHash": "48c40eb21b19e4bf",
   "payload": {
-    "count": 5,
+    "count": 7,
     "items": [
       {
         "claim": "Royal Unibrew announced, in company announcement no. 61/2026, that it had carried out further transactions under the DKK 300m share buy-back programme launched on 17 August 2026 and running from 18 August to 18 December 2026, reporting the daily purchases made in the week of 23-27 November and the resulting treasury holding as a share of its share capital.",
@@ -47,12 +47,30 @@
         "source": "Royal Unibrew A/S, selskabsmeddelelse nr. 62/2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/07/3416227/0/en/share-buy-back-program.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "Royal Unibrew oplyste i selskabsmeddelelse nr. 63/2026, dateret 12. december, om handlerne 7.-11. december under det aktietilbagekøbsprogram, selskabet annoncerede 17. august 2026 (meddelelse nr. 44/2026), og gentog, at programmet ventes at løbe fra 18. august til 18. december 2026, at den samlede transaktionsværdi ikke vil overstige 300 mio. kr., og at det gennemføres efter MAR-forordningen og Safe Harbour-forordningen.",
+        "key": "d1722d8c6c4aec3f",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-18T07:08:22Z",
+        "source": "Royal UNIBREW A/S, selskabsmeddelelse nr. 63/2026, med Flemming Ole Nielsen, Head of Investor Relations, som kontakt",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420682/0/en/share-buy-back-program.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Royal Unibrew oplyser i selskabsmeddelelse nr. 64/2026, at aktietilbagekoebsprogrammet paa op til DKK 300 mio. 'has now been successfully completed', at der i perioden 18. august til 18. december 2026 er koebt 680.699 aktier til en gennemsnitskurs paa DKK 440,72 og en samlet vaerdi paa DKK 299.999.673, og at selskabet herefter ejer 2.463.287 egne aktier 'corresponding to just below 5% of the share capital'.",
+        "key": "82de158d5e471c33",
+        "publishedAt": "2026-12-21",
+        "recordedAt": "2026-12-23T07:08:27Z",
+        "source": "Royal Unibrew A/S, selskabsmeddelelse nr. 64/2026 (via GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3425197/0/en/share-buy-back-program-completed.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-08T07:08:34Z",
+  "recordedAt": "2026-12-23T07:08:27Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "RBREW.CO"

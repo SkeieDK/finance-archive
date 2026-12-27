@@ -1,7 +1,7 @@
 {
-  "contentHash": "9c6c674e4d9d38e0",
+  "contentHash": "f1490d495c9f7e36",
   "payload": {
-    "count": 6,
+    "count": 11,
     "items": [
       {
         "claim": "InstallatorGruppen reported that it bought 313,400 of its own shares across five trading days between 27 November and 3 December 2026 under its share buyback programme.",
@@ -56,12 +56,57 @@
         "source": "Beatrix Ostermann, Country CEO Østrig, InstallatørGruppen, citeret i selskabsmeddelelsen",
         "url": "https://www.globenewswire.com/news-release/2026/12/09/3417964/0/en/installat%C3%B8rgruppen-expands-into-austria-and-appoints-beatrix-ostermann-as-country-ceo.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "InstallatoerGruppen meddelte, at selskabets schweiziske forretning har opkoebt elinstallatoeren Wild Electric AG i Kriens i kanton Luzern, grundlagt i 1973 og med omkring 80 medarbejdere.",
+        "key": "43e0960061108ec0",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "InstallatoerGruppen A/S, selskabsmeddelelse/pressemeddelelse",
+        "url": "https://www.inderes.dk/en/releases/installatorgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Andreas Weiss, CEO for InstallatoerGruppen Switzerland, fremhaevede virksomhedens lange tradition og kundeorienterede service.",
+        "key": "0cd18594fa094202",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Andreas Weiss, CEO, InstallatoerGruppen Switzerland, citeret i meddelelsen",
+        "url": "https://www.inderes.dk/en/releases/installatorgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Antonio Valles, Managing Director i Wild Electric AG, sagde at kunderne vaerdsaetter selskabets hurtige beslutninger og personlige service, og at partnerskabet styrker dets markedsposition.",
+        "key": "2476f97ecc30d24c",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Antonio Valles, Managing Director, Wild Electric AG, citeret i meddelelsen",
+        "url": "https://www.inderes.dk/en/releases/installatorgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag",
+        "verifiedAs": null
+      },
+      {
+        "claim": "InstallatørGruppen meddelte i selskabsmeddelelse nr. 32, at selskabets aktietilbagekøbsprogram, igangsat 28. oktober 2026 med en ramme på DKK 25 mio., nu er afsluttet, og at ABG Sundal Collier har gennemført handlerne som finansiel rådgiver.",
+        "key": "38861120ee9f5714",
+        "publishedAt": "2026-12-14",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "InstallatørGruppen A/S, selskabsmeddelelse nr. 32",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3421028/0/en/regulatory-announcement-no-32-share-buyback.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "InstallatørGruppen offentliggjorde i selskabsmeddelelse nr. 33 sin finanskalender for 2027 med årsregnskabsmeddelelse 4. marts, årsrapport 18. marts, generalforsamling 22. april, kvartalsorientering for Q1 3. maj, halvårsrapport 27. august og kvartalsorientering for Q3 3. november 2027.",
+        "key": "4e83d158039b95b2",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "InstallatørGruppen A/S, selskabsmeddelelse nr. 33",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424521/0/en/regulatory-announcement-no-33-financial-calendar-2027.html",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-10T07:09:09Z",
+  "recordedAt": "2026-12-20T07:09:52Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "IG.CO"

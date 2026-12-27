@@ -1,7 +1,7 @@
 {
-  "contentHash": "fb983ac5497c6832",
+  "contentHash": "eecbf18c802a5cf0",
   "payload": {
-    "count": 3,
+    "count": 8,
     "items": [
       {
         "claim": "ROCKWOOL published its financial calendar for 2027, introducing it with the words 'The following are the main known dates in our financial calendar 2027', and stated that the 2026 annual report is due on 10 February 2027 and the annual general meeting on 7 April 2027.",
@@ -29,12 +29,57 @@
         "source": "ROCKWOOL A/S, release no. 25 - 2026",
         "url": "https://www.globenewswire.com/news-release/2026/12/02/3413720/0/en/financial-calendar-for-2027.html",
         "verifiedAs": null
+      },
+      {
+        "claim": "BNP Paribas saenkede sin anbefaling af Rockwool fra neutral til underperform, oplyste Ritzau Finans med henvisning til data fra Bloomberg News.",
+        "key": "8562ba161b3b5bba",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Ritzau Finans, gengivet paa Sydinvests finansnyt-side, med henvisning til Bloomberg News; analytiker Anna Schumacher, BNP Paribas",
+        "url": "https://www.sydinvest.dk/finansnyt/aktier-tendens-udsigt-til-roed-dag-med-rockwool-og-vestas-i-fokus",
+        "verifiedAs": null
+      },
+      {
+        "claim": "James Rose fra Barclays genoptog daekningen af Rockwool med anbefalingen equal weight, oplyste samme gennemgang.",
+        "key": "4d8170448cca0fc2",
+        "publishedAt": "2026-12-11",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Ritzau Finans, gengivet paa Sydinvests finansnyt-side, med henvisning til Bloomberg News; analytiker James Rose, Barclays",
+        "url": "https://www.sydinvest.dk/finansnyt/aktier-tendens-udsigt-til-roed-dag-med-rockwool-og-vestas-i-fokus",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ROCKWOOL indberettede i meddelelse nr. 26-2026 en transaktion i selskabets B-aktier foretaget 14. december 2026 af Kim Junge Andersen, medlem af koncernledelsen og koncernfinansdirektør, som en førstegangsindberetning efter artikel 19 i markedsmisbrugsforordningen.",
+        "key": "f261bc55fc28320c",
+        "publishedAt": "2026-12-16",
+        "recordedAt": "2026-12-20T07:09:52Z",
+        "source": "ROCKWOOL A/S, selskabsmeddelelse nr. 26-2026 (kontakt: koncernjurist Torben Schwaner Dehlholm)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/16/3422416/0/en/report-on-transactions-of-executives-and-related-parties-in-rockwool-a-s-shares.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Nick Wilson, Managing Director i ROCKWOOL UK & Ireland, kaldte den fulde planmassige godkendelse af en tredje britisk fabrik \"a significant next step\", men understregede samtidig, at \"no decision has been made yet on when to initiate construction\", og at selskabet fortsat samarbejder med lokalsamfundet og kommunen.",
+        "key": "685cc75931e40fe5",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "Nick Wilson, Managing Director, ROCKWOOL UK & Ireland, citeret i BDC Magazine",
+        "url": "https://bdcmagazine.com/2026/12/rockwool-secures-full-planning-consent-to-build-third-uk-manufacturing-facility/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Samme dakning oplyser, at den planlagte fabrik skal ligge paa Peddimore-grunden nord for Minworth i Birmingham paa 114 acres jord, som ROCKWOOL investerede i i 2024.",
+        "key": "c16b37000cd0f4a5",
+        "publishedAt": "2026-12-22",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "BDC Magazine, 22. december 2026",
+        "url": "https://bdcmagazine.com/2026/12/rockwool-secures-full-planning-consent-to-build-third-uk-manufacturing-facility/",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-05T07:09:32Z",
+  "recordedAt": "2026-12-25T07:08:51Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ROCK-B.CO"

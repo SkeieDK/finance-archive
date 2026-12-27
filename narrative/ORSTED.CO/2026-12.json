@@ -1,7 +1,7 @@
 {
-  "contentHash": "1ae389b58db929ba",
+  "contentHash": "86f4f39a6d142885",
   "payload": {
-    "count": 6,
+    "count": 13,
     "items": [
       {
         "claim": "Oersted offentliggjorde i selskabsmeddelelse nr. 11/2026 sin finanskalender for 2027 og oplyste, at selskabet planlaegger at udsende aarsrapporten for 2026 den 5. februar 2027, afholde ordinaer generalforsamling 7. april 2027 og udsende delaarsrapporter 5. maj, 12. august og 4. november 2027, med frist 23. februar 2027 for aktionaerers forslag til dagsordenen.",
@@ -56,12 +56,75 @@
         "source": "JPMorgan, gengivet af MarketWire via Proinvestor med Bloomberg News som kilde, refereret i Smartinvesterings markedsopdatering",
         "url": "https://smartinvestering.dk/analyser/nyt-om-markedet/markedet-i-dag-10-december-2026/",
         "verifiedAs": null
+      },
+      {
+        "claim": "Oersted meddelte, at Taiwans oekonomiministerium har tildelt selskabet 840 MW kapacitet til havvindprojektet Dadu 1 ud for Changhua, med forventet idriftsaettelse i 2031 betinget af udvikling og endelig investeringsbeslutning; koncernchef Rasmus Errboe sagde, at selskabet er tilfreds med at have sikret kapacitet til Dadu 1 og vil arbejde paa at goere projektet kommercielt robust foer en endelig investeringsbeslutning.",
+        "key": "8bc41ca0c3034fde",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-16T07:09:50Z",
+        "source": "Rasmus Errboe, Group President og CEO, Oersted, i selskabets meddelelse (ogsaa citeret: Per Mejnert Kristensen, CEO for Region APAC)",
+        "url": "https://orsted.com/en/media/news/2026/12/orsted-awarded-840-mw-capacity-for-dadu-1-offshore-1533768611",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Oersted meddelte sammen med PensionDanmark og Stadtwerke Luebeck, at levetiden for Nysted Havvindmoellepark paa 161 MW forlaenges med op til ti aar, efter at Energistyrelsen har forlaenget produktionstilladelsen, der ellers udloeb i 2028, til 8. juni 2038.",
+        "key": "12ff35b8b084b5bf",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-16T07:09:50Z",
+        "source": "Oersted A/S, selskabsmeddelelse; citeret er Godson Njoku (produktionsdirektoer, Oersted), Claus Stampe (investeringsdirektoer, PensionDanmark) og Simon Prousch (programdirektoer, Generation Continental Europe, Oersted)",
+        "url": "https://via.ritzau.dk/announcement/15351909?publisherId=13560592&lang=da",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ørsted meddelte, at selskabet er tildelt 840 MW kapacitet til havvindprojektet Dadu 1 i Taiwan, og koncernchef Rasmus Errboe udtalte: «Vi er tilfredse med at have fået tildelt kapacitet til Dadu 1», mens regionsdirektør for Asia Pacific Per Mejnert Kristensen sagde: «Dadu 1 har stort potentiale til at blive et konkurrencedygtigt projekt».",
+        "key": "5ec43849b4e1db36",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Ørsted A/S, selskabsmeddelelse; citater fra Group CEO Rasmus Errboe og regionsdirektør for Asia Pacific Per Mejnert Kristensen",
+        "url": "https://via.ritzau.dk/announcement/15337686?publisherId=13560592",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ørsted og PensionDanmark meddelte, at levetiden for Nysted Havvindmøllepark forlænges med op til ti år, og produktionsdirektør i Ørsted Godson Njoku udtalte: «Nu viser den, at havvindmølleparker kan blive ved med at skabe værdi i langt flere år end oprindeligt forventet», mens investeringsdirektør i PensionDanmark Claus Stampe kaldte det «et historisk skridt for en historisk investering».",
+        "key": "c0c7978341d3d986",
+        "publishedAt": "2026-12-15",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Ørsted A/S, selskabsmeddelelse; citater fra produktionsdirektør Godson Njoku (Ørsted), investeringsdirektør Claus Stampe (PensionDanmark) og programdirektør Simon Prousch (Ørsted)",
+        "url": "https://via.ritzau.dk/announcement/15351909?publisherId=13560592",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ørsted meddelte, at selskabet har vundet auktionen om en agreement for lease til havvindprojektet Morgan i Storbritannien, og UK Country Manager Richard Bodal Hansen udtalte: «Winning the Morgan auction gives us an opportunity to grow our offshore wind business in the UK, a core market for us».",
+        "key": "6b0c5f660c1af937",
+        "publishedAt": "2026-12-17",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Ørsted A/S, selskabsmeddelelse; citater fra Head of Region Europe Development Alana Kühne og UK Country Manager Richard Bodal Hansen",
+        "url": "https://via.ritzau.dk/announcement/15357873?publisherId=13560592",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ørsted meddelte, at havvindmølleparkerne Greater Changhua 2b og 4 er gået i kommerciel drift, og Chief Construction Officer Patrick Harnett udtalte, at selskabet «successfully delivered one of the largest offshore wind projects ever constructed in the Asia-Pacific region», mens Per Mejnert Kristensen, CEO for Region APAC, sagde, at fokus nu skifter fra konstruktion til at levere pålidelig vedvarende elektricitet.",
+        "key": "73e47aea2717330c",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Ørsted A/S, selskabsmeddelelse; citater fra Chief Construction Officer Patrick Harnett og CEO for Region APAC Per Mejnert Kristensen",
+        "url": "https://via.ritzau.dk/announcement/15358421?publisherId=13560592",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Ørsted meddelte, at selskabet frasælger sin andel af havvindprojektet Baltica 3, og Chief Development Officer Amanda Dasch udtalte: «Our divestment reflects a reprioritisation towards alternative investment opportunities» samt «We remain firmly committed to delivering first power in the first half of 2027».",
+        "key": "6d0dbdbba8c94ce0",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-21T07:40:00Z",
+        "source": "Ørsted A/S, selskabsmeddelelse; citater fra Chief Development Officer Amanda Dasch (Ørsted) og Piotr Dziubałtowski (PGE Group)",
+        "url": "https://via.ritzau.dk/announcement/15360331?publisherId=13560592",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-11T07:08:37Z",
+  "recordedAt": "2026-12-21T07:40:00Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "ORSTED.CO"

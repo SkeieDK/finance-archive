@@ -1,7 +1,7 @@
 {
-  "contentHash": "3edb1143176abcdc",
+  "contentHash": "ceca4e463e3f0fb8",
   "payload": {
-    "count": 3,
+    "count": 5,
     "items": [
       {
         "claim": "Nordea Asset Management oplyste, at den har lanceret Nordea 2 - BetaPlus Enhanced Global Sustainable Small Cap Equity Fund UCITS ETF som den fjerde fond i sit aktive ETF-udvalg, at fonden har MSCI World Small Cap Index som benchmark og er klassificeret som artikel 8 under SFDR, og at der planlægges yderligere fire aktive bæredygtige aktie-ETF'er for Japan, Europa, Nordamerika og eurozonen i begyndelsen af 2027.",
@@ -29,12 +29,30 @@
         "source": "S&P Global Ratings, gengivet i Cbonds",
         "url": "https://cbonds.com/news/4219565/",
         "verifiedAs": null
+      },
+      {
+        "claim": "Nordea Fund Management, filial af Nordea Funds Oy, meddelte ved filialbestyrer Tim Galberg-Lund, at prospektet for Investeringsforeningen Nordea Invest med virkning fra 9. december 2026 er opdateret med et nyt afsnit 6.8 om likviditetsstyringsvaerktoejer.",
+        "key": "91607fbf8f288368",
+        "publishedAt": "2026-12-09",
+        "recordedAt": "2026-12-15T08:20:00Z",
+        "source": "Nordea Fund Management, filial af Nordea Funds Oy, Finland, ved filialbestyrer Tim Galberg-Lund, meddelelse via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417982/0/en/offentligg%C3%B8relse-af-prospekt-for-investeringsforeningen-nordea-invest.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Nordeas analytikere sankede bankens EUR/USD-prognose for 1. halvaar 2027 med ordene \"we lower our H1 2027 target from 1.08 to 1.05\", begrundet med en hogeagtig Fed og rentespand, der har udviklet sig hurtigere end ventet, men fastholdt forventningen om en styrkelse af euroen mod 1,12 ved udgangen af 2027.",
+        "key": "36e2da85dcc43b85",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-25T07:08:51Z",
+        "source": "Nordea Research, gengivet af FXStreet Insights Team (ingen navngiven analytiker)",
+        "url": "https://www.fxstreet.com/news/euro-early-2027-weakness-to-give-way-to-recovery-nordea-202612182116",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-10T07:09:09Z",
+  "recordedAt": "2026-12-25T07:08:51Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NDA-DK.CO"
