@@ -1,0 +1,40 @@
+{
+  "contentHash": "f0e65aca068a69d5",
+  "payload": {
+    "claim": "First recorded thesis. The market position is strong (60-70% of ticket-system sales in Germany by the cartel office's latest finding), but the share price rose about a third in six weeks to EUR 75.75 while the 2027 EPS estimate (about EUR 3.66) is the same one used at the lower price, so P/E on 2027 went from about 16 to about 21. At this level the price needs a large part of the 2030 target (adjusted EBITDA above EUR 1bn, against EUR 584m in FY2025 and a consensus about 15% lower). The Capital Markets Day gave no separate Ticketing margin target and no volume target that I could find.\nDowngrade under any of these:\n- 2027 guidance without clear growth in adjusted EBITDA (annual results, March 2027).\n- The Ticketing margin does not rise in 2027 once programme costs fall away.\n- Retail ticket volume falls for two consecutive quarters.\n- Another CFO change, or the CEO (aged 75) leaves without a clear successor.\n- Regulatory action against fees or exclusive contracts in Germany.\n- The integrity gate escalates beyond Flag.\nUpgrade if Ticketing margin and volume rise together in 2027, or if a firm buyback is committed from net cash that is not client money.",
+    "conviction": "Medium",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.68,
+      "fiscalYear": 2027,
+      "metric": "ebit_margin_pct",
+      "op": ">=",
+      "reasoning": "The EBIT margin was about 14.7% in FY2025. FY2026 carries roughly EUR 5m a quarter of efficiency-programme costs in Ticketing, start-up costs at the Milan arena and a permanent loss of Stage revenue. Management expects the programme to be slightly positive net in 2027 and targets a group adjusted EBITDA margin of about 22% in 2030 against 19% in 2025. Against that, a strong Live Entertainment year dilutes the group margin, and Ticketing growth is mostly price, with volume up only 1.5% over nine months. I expect a modest improvement in 2027, not a straight line to the 2030 target.",
+      "statedYearsAhead": 2,
+      "value": 15
+    },
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-6"
+    },
+    "references": {
+      "baseRate": null,
+      "holdsToday": null,
+      "market": null,
+      "seen": {
+        "annual": [],
+        "ttm": []
+      },
+      "statusQuo": null
+    },
+    "resolveBy": "2028-06-30",
+    "ticker": "EVD.DE",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-06-30",
+  "recordedAt": "2026-12-25T10:29:50.083Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "EVD.DE"
+}

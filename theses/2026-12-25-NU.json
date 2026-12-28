@@ -1,0 +1,56 @@
+{
+  "contentHash": "d480daa778f6a080",
+  "payload": {
+    "claim": "First recorded thesis. The business earns a return on equity of about 32% and trades at about 12.5x consensus 2027 earnings; the main risk is Brazil (credit cycle, long rates, currency, politics) rather than the company. The loan book grows by about a third a year and has not been through an unemployment-driven credit cycle at this size. The outcome range is wide in both directions, so this is an asymmetric case, not a stable-quality one.\nDowngrade under any of these:\n- Early delinquency (15-90 days, on interest-earning balances) rises for two consecutive quarters outside the normal first-quarter seasonality.\n- Risk-adjusted net interest margin falls below 11% (12.1% in Q3 2026).\n- Return on equity falls below 25%.\n- US and global expansion costs exceed the stated cap of 100 basis points of the efficiency ratio in 2027.\n- Brazil introduces a new interest cap or a tax that hits the core credit business.\n- The integrity gate escalates beyond Flag.\nUpgrade if 2027 shows pre-tax profit growth above 20% with stable early delinquency, or if Mexico becomes a material profit contributor.",
+    "conviction": "Medium",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.66,
+      "fiscalYear": 2027,
+      "metric": "net_margin_pct",
+      "op": ">=",
+      "reasoning": "The recorded net margin was 23.8% in FY2024 and 27.0% in FY2025. Return on equity was 32% in Q3 2026 and the efficiency ratio has fallen to about 19%. Against that, pre-tax profit grew only about 21% in Q3 with the rest of the net income growth coming from lower tax, tax rises again in 2027, the central bank expects 0.7% GDP growth in 2027 with the policy rate at 13.75%, and Itau BBA is 19% below consensus for 2027. I expect the margin to give back part of the 2025 level but stay at or above 2024. The company has re-presented its revenue on a managerial basis, so the recorded definition must be checked before scoring.",
+      "statedYearsAhead": 2,
+      "value": 24
+    },
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-6"
+    },
+    "references": {
+      "baseRate": null,
+      "holdsToday": true,
+      "market": null,
+      "seen": {
+        "annual": [
+          {
+            "value": 27,
+            "year": 2025
+          },
+          {
+            "value": 23.85,
+            "year": 2024
+          },
+          {
+            "value": 18.3,
+            "year": 2023
+          }
+        ],
+        "ttm": []
+      },
+      "statusQuo": {
+        "period": "FY2025",
+        "value": 27
+      }
+    },
+    "resolveBy": "2028-06-30",
+    "ticker": "NU",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-06-30",
+  "recordedAt": "2026-12-25T13:05:06.063Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "NU"
+}
