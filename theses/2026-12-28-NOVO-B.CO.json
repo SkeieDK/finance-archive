@@ -1,0 +1,92 @@
+{
+  "contentHash": "2eb649f84521fafd",
+  "payload": {
+    "claim": "Toward a better view (BUY stays capped while black swan exposure is High with no asymmetric upside): the 3 February 2027 guidance shows 2027 adjusted sales and operating profit growth at CER of 0% or more despite the list-price reset. Adjusted gross margin holds at 80% or more through H1 2027. FY2026 FCF lands within DKK 60-70bn with a clear reconciliation to net income. Independent US prescription data show Novo holding share against Lilly. The margin of safety widens materially on growth at or below the middle course, and at the higher-beta rate as well, not only at 7.2%. Toward a worse view: 2027 guidance shows negative adjusted growth at CER, or adjusted gross margin falls below 78%. Further major impairments, especially on efruxifermin or the fill-finish assets. A US court or ITC outcome that weakens semaglutide exclusivity before 2031. A settlement or provision in MDL 3094/3163 of material size. A Seventh Circuit or Supreme Court ruling that reopens the 340B question behind the USD 4.2bn release. The Bloomington CGMP or adverse-event warning letters escalating to supply restrictions. The integrity gate moving beyond Flag.",
+    "conviction": "Medium",
+    "prediction": {
+      "anchorFiscalYear": 2025,
+      "basis": "annual",
+      "confidence": 0.6,
+      "fiscalYear": 2027,
+      "metric": "ebit_margin_pct",
+      "op": "<",
+      "reasoning": "The 35-50% US list-price cut lands on 1 January 2027 on a molecule that is the vast majority of revenue. US Wegovy and Ozempic were already falling in Q3 2026, China exclusivity goes in 2027, Lilly is gaining, and Novo's recurring write-downs (DKK 15.0bn in 9M 2026) are booked in reported operating profit. So I expect volume not to outrun price, and the FY2027 EBIT margin to fall below FY2025's 41.3%, the lowest of seven years. That means falling profit, where the price demands 3.3% a year growth. I start from the latest year, not the three-year median, because the business has changed. The prediction fails if transformation savings (Q3 adjusted gross margin 82.1%), volume from the Wegovy pill and Glemway, or the IFRS 18 move of FX effects into operating profit (p. 87) hold the margin up.",
+      "statedYearsAhead": 2,
+      "value": 41.3
+    },
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-5"
+    },
+    "references": {
+      "baseRate": {
+        "approximated": null,
+        "fromMedian3": {
+          "own": {
+            "n": 11,
+            "p": 0
+          },
+          "peers": {
+            "n": 100,
+            "p": 0.5
+          },
+          "start": 44.16
+        },
+        "horizonYears": 2,
+        "own": {
+          "n": 11,
+          "p": 0.55
+        },
+        "peers": {
+          "n": 100,
+          "p": 0.52
+        }
+      },
+      "holdsToday": false,
+      "market": {
+        "capped": null,
+        "discountRatePct": 7.2,
+        "horizonYears": 10,
+        "impliedGrowthBandPct": [
+          3.3,
+          9.2
+        ],
+        "impliedGrowthPct": 3.3,
+        "metric": "owner_earnings_growth_pct",
+        "terminalGrowthPct": 2.5
+      },
+      "seen": {
+        "annual": [
+          {
+            "source": "report",
+            "value": 41.3,
+            "year": 2025
+          },
+          {
+            "source": "report",
+            "value": 44.19,
+            "year": 2024
+          },
+          {
+            "source": "report",
+            "value": 44.16,
+            "year": 2023
+          }
+        ],
+        "ttm": []
+      },
+      "statusQuo": {
+        "period": "FY2025",
+        "value": 41.3
+      }
+    },
+    "resolveBy": "2028-04-30",
+    "ticker": "NOVO-B.CO",
+    "verdict": "WATCH"
+  },
+  "periodEnd": "2028-04-30",
+  "recordedAt": "2026-12-28T12:44:17.196Z",
+  "source": "thesis",
+  "sourceVersion": null,
+  "ticker": "NOVO-B.CO"
+}

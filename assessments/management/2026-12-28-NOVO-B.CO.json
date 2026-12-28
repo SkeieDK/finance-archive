@@ -1,0 +1,69 @@
+{
+  "contentHash": "f71c62de57f88351",
+  "payload": {
+    "baseline": {
+      "buybacks": {
+        "ownMedianPe": 25.6,
+        "weightedPe": 30.5
+      },
+      "currency": "DKK",
+      "fiscalYear": 2025,
+      "incremental_roic": {
+        "from": 2020,
+        "roiic_pct": 30,
+        "to": 2025
+      },
+      "insider_ownership_pct": 5.3,
+      "price": 278.8,
+      "priceCurrency": "DKK",
+      "roic_pct": 35.9,
+      "roic_spread_pp": 29.1
+    },
+    "dimensions": {
+      "alignment": "Adequate",
+      "board": "Adequate",
+      "candor_and_consistency": "Adequate",
+      "capital_allocation": "Adequate",
+      "composition_and_diversity": "Adequate",
+      "founders_and_owners": "Adequate",
+      "people": "Adequate",
+      "succession": "Adequate"
+    },
+    "fact_check": {
+      "findings": 6,
+      "revised": true
+    },
+    "key_concerns": [
+      "Capital allocation is getting worse. Incremental return fell to 30% on DKK 194.89B of added capital, buybacks ran heaviest at high P/Es (weighted 30.5 vs median 25.6), and acquired and licensed assets have produced repeated write-downs (ocedurenone, monlunabant, ziltivekimab, manufacturing right-sizing).",
+      "Minority shareholders have almost no influence: 77.3% of the votes sit with the Foundation, ISS rates shareholder rights at 9 of 10, and there has been a USD 11bn related-party purchase of Catalent sites from Novo Holdings.",
+      "Very high turnover in executive management and on the board in 2025–2026, a CFO handover with no confirmed start date for the successor, and a chair change built into a 2–3-year mandate.",
+      "There is little evidence of insiders investing their own money. The only open-market purchase found is Engels', and most listed sales give no stated reason (Schindler, Helfgott, Moore in November 2025, Knudsen selling his full LTI tranche, Lange in November 2026); a tax reason is stated only for the February 2026 sales by Moore, Larsen and Lange.",
+      "The LTIP has no TSR or return-on-capital measure, so it can reward growth that does not create value."
+    ],
+    "key_strengths": [
+      "A controlling Foundation with a permanent horizon that has shown it will act quickly. In 2025 it replaced the CEO and seven board members within months of the slowdown.",
+      "A CEO with about 34 years inside the company and a commercial record: International Operations more than doubled sales, to an estimated USD 17bn in 2024.",
+      "Pay responded to results. The 2025 bonus growth parts paid zero, and the CEO received 24.7% of maximum.",
+      "The rebuilt board is much more independent (5 of 8 shareholder-elected by the briefing's count) and has deep pharma and biotech expertise.",
+      "Returns on capital remain well above the cost of capital (ROIC 35.9%, +29.1 pp in 2025)."
+    ],
+    "overall": "Average",
+    "producedBy": {
+      "mode": "session",
+      "model": "claude-opus-5-5"
+    },
+    "sources": {
+      "cited": 58,
+      "fetched": 57
+    },
+    "summary": "Novo Nordisk is run by a new team: an insider CEO with a strong commercial record, an incoming CFO with no confirmed start date, and a board rebuilt by the controlling Foundation in 2025 that is now far more independent but chaired by a non-independent former CEO. The record is mixed. 2025 guidance was cut under both the previous CEO and, twice more in his first months, under Doustdar. Doustdar then guided 2026 low and raised it twice. Pay has responded to results, but insiders show little sign of buying with their own money, and most listed insider sales give no stated reason. Capital allocation is the weakest area: returns remain high but incremental returns fell to 30%, buybacks were concentrated at high valuations, and acquired and licensed assets have produced a string of write-downs. The Foundation's control gives a long horizon and quick corrections, at the cost of minority shareholders' influence.",
+    "ticker": "NOVO-B.CO",
+    "underestimated": "The real decision-maker is the Foundation, not the board or the CEO. A former 16-year CEO now chairs the board on a temporary mandate the owner gave him. The numbers show results falling and then recovering, but not that the controlling owner removed a CEO and most of the board in 2025. That speed protects against drift, but it also means strategy and leadership can be reset again at the owner's discretion, and minority shareholders get no vote that matters.",
+    "what_would_change_my_view": "Upward: 2026 results landing in the raised -2% to +2% range, the DKK 8bn of annual savings delivered by end-2026, La Corte starting promptly with disclosed pay, no further impairments on acquired or licensed assets, disclosure of whether the manufacturing impairment relates to the Catalent sites, and open-market purchases by the chair or CEO. Downward: another round of guidance cuts, further write-downs, more unexplained executive departures, or a chair succession that again concentrates owner and company roles."
+  },
+  "periodEnd": null,
+  "recordedAt": "2026-12-28T12:31:04.772Z",
+  "source": "management-assessment",
+  "sourceVersion": null,
+  "ticker": "NOVO-B.CO"
+}

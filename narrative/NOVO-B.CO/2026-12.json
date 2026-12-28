@@ -1,7 +1,7 @@
 {
-  "contentHash": "32736021ddd4f5d8",
+  "contentHash": "2afe45b1c092583b",
   "payload": {
-    "count": 22,
+    "count": 46,
     "items": [
       {
         "claim": "Novo Nordisk offentliggjorde i selskabsmeddelelse nr. 70/2026 sin ugentlige opdatering om aktietilbagekoebsprogrammet med koeb af B-aktier foretaget mellem 23. og 27. november samt akkumuleret status mod den erklaerede plan om at tilbagekoebe for op til 15 mia. kr. i de 12 maaneder fra 4. februar 2026, med programmet loebende til 1. februar 2027.",
@@ -200,12 +200,228 @@
         "source": "aktiencheck (referat af Novo Nordisks lancering; ingen navngiven talsperson citeret)",
         "url": "https://aktiencheck.de/en/artikel/novo-nordisk-aktie-wegovy-pille-startet-in-daenemark-zuendet-die-tablette-doch",
         "verifiedAs": null
+      },
+      {
+        "claim": "Q3 2026 (9M 2026, 1 January to 30 September 2026): Published 4 November 2026 (company announcement No 65/2026). Q3 2026 sales DKK 79,195m, +6% in DKK and +4% at CER (reported equals adjusted). 9M reported sales DKK 254,506m (+13% CER), including a one-off non-cash DKK 26.8bn reversal of a US 340B rebate provision booked in Q1; 9M adjusted sales DKK 227,746m (+2% CER). Q3 adjusted operating profit DKK 31,720m (+27% CER), helped by a soft base (about DKK 9bn transformation costs in Q3 2025) and partly offset by about DKK 3.5bn one-time costs; Q3 reported operating profit DKK 23,011m (-9% CER) after DKK 8.7bn non-cash impairments (ziltivekimab DKK 4.6bn, manufacturing-network right-sizing DKK 4.1bn). 9M adjusted operating profit DKK 97,967m (+8% CER). Adjusted gross margin 82.1% in Q3 (76.1% in Q3 2025) and 80.3% for 9M (80.8% in 9M 2025). Q3 net profit DKK 16,740m (-16%), diluted EPS DKK 3.79; adjusted diluted EPS DKK 5.79 (Q3) and DKK 18.60 (9M). 9M free cash flow DKK 83.8bn, capex DKK 37.2bn, net debt DKK 79.7bn at 30 September 2026. Obesity sales DKK 26,146m (+22% CER); Wegovy injectable DKK 20,407m (-2% CER globally, -13% US); Wegovy pill DKK 5,394m; Ozempic DKK 29,706m (-5% CER, -11% US). US Operations +1% CER, International Operations +8%. Against consensus (TechNews/MoneyDJ, 5 November 2026): adjusted revenue DKK 79.2bn vs DKK 73.22bn estimate, adjusted operating profit DKK 31.72bn vs DKK 28.39bn, Wegovy pill DKK 5.39bn vs DKK 4.62bn.",
+        "key": "47e372eb582f0081",
+        "publishedAt": null,
+        "recordedAt": "2026-12-28T12:06:38.325Z",
+        "source": "via.ritzau.dk",
+        "url": "https://via.ritzau.dk/files/90446/15268956/599137/en",
+        "verifiedAs": null
+      },
+      {
+        "claim": "9M 2026 (Q3 2026): Since the Annual Report 2025, three interim reports (Q1, H1, 9M 2026) show 9M reported figures inflated by the one-off DKK 26.8bn 340B reversal, DKK 15.0bn of major impairments, a raised 2026 outlook of -2% to +2% at CER, and a US list-price cut from 1 January 2027 that the annual figures do not reflect.",
+        "key": "c180484618c45f02",
+        "publishedAt": "2026-11-04",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "via.ritzau.dk",
+        "url": "https://via.ritzau.dk/files/90446/15268956/599137/en",
+        "verifiedAs": null
+      },
+      {
+        "claim": "D.N.J. (Judge Quraishi) dismissed a US securities class action (apparently Bart v. Novo Nordisk) alleging Novo misled investors about compounding-pharmacy risk to Wegovy/Ozempic; reported as dismissed 'for now', leave to amend unconfirmed",
+        "key": "3b7fea728fc11de1",
+        "publishedAt": "2026-12-23",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "news.bgov.com",
+        "url": "https://news.bgov.com/esg/novo-nordisk-bats-away-investors-weight-loss-copycat-claims",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Novo filed as complainant at the US ITC to block semaglutide imports from 32 mostly Chinese and Indian entities; ITC decision on opening an investigation expected around mid-January 2027",
+        "key": "0b03f1dc7f1fbfed",
+        "publishedAt": "2026-12-18",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "medicaldaily.com",
+        "url": "https://www.medicaldaily.com/novo-nordisk-semaglutide-import-ban-32-companies-482799",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Danish industry ethics body ENLI found Novo breached ethical rules on financial benefits through a Wegovy patient-support programme with Falck and fined it DKK 45,000; Novo disagrees",
+        "key": "e199ebae866eb959",
+        "publishedAt": "2026-09-25",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "frederiksborgamtsavis.sn.dk",
+        "url": "https://frederiksborgamtsavis.sn.dk/article/6650266/koebenhavn-kommune/erhverv/novo-nordisk-faar-kritik-og-boede-for-samarbejde-med-falck",
+        "verifiedAs": null
+      },
+      {
+        "claim": "D.N.J. (Judge Kirsch) narrowed a shareholder fraud suit over the CagriSema REDEFINE 1 readout; one claim survives that Martin Holst Lange misled investors on tolerability/dosing protocol; no merits ruling, Novo rejects the allegations",
+        "key": "54c85aa090c7f2fa",
+        "publishedAt": "2026-07-28",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "amp.claimsjournal.com",
+        "url": "https://amp.claimsjournal.com/news/national/2026/07/29/339144.htm",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Multiple putative US class actions alleging negligence after personal and health information was compromised in an IT security incident announced 11 June 2026; disclosed in the H1 2026 report, all pending",
+        "key": "8df804d371e51927",
+        "publishedAt": "2026-06-11",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "stocktitan.net",
+        "url": "https://www.stocktitan.net/sec-filings/NVO/6-k-novo-nordisk-a-s-current-report-foreign-issuer-9837655d9aee.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "French medicines agency ANSM fined Novo about USD 2 million for misleading advertising for Wegovy and Saxenda; appeal status unknown",
+        "key": "a56698b48aaea6a6",
+        "publishedAt": "2026-04-29",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "statnews.com",
+        "url": "https://www.statnews.com/pharmalot/2026/05/04/french-regulator-fines-novo-lilly-weight-loss-ad-campaigns/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FDA CDER Warning Letter to Novo Nordisk Inc. for postmarketing adverse-event reporting violations (FD&C Act 505(k), 21 CFR 314.80) covering semaglutide and liraglutide; corrective actions called inadequate, concern about systemic failures; no public close-out",
+        "key": "aa9d16c655e550b4",
+        "publishedAt": "2026-03-05",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "fda.gov",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/novo-nordisk-inc-717576-03052026",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FDA untitled letter finding an Ozempic TV ad overstated efficacy, implied unsupported superiority and minimised risk information; no penalty",
+        "key": "7ffddd5dcbfd312b",
+        "publishedAt": "2026-03-05",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "raps.org",
+        "url": "https://www.raps.org/news-and-articles/news-articles/2026/3/fda-cites-novo-nordisk-again-for-misleading-glp1-a",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FDA untitled letter finding a Wegovy pill TV ad misleadingly implied superiority over other GLP-1 drugs; no penalty",
+        "key": "059f8f3db5926e49",
+        "publishedAt": "2026-02-10",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "raps.org",
+        "url": "https://www.raps.org/news-and-articles/news-articles/2026/3/fda-cites-novo-nordisk-again-for-misleading-glp1-a",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Strive Specialties v. Novo Nordisk and Eli Lilly (W.D. Tex.) alleging agreements barring telehealth firms from working with compounding pharmacies; unresolved",
+        "key": "f57dd9d6f5c35ab4",
+        "publishedAt": "2026-01-14",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "sec.gov",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000018/caq12026.htm",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Direct-purchaser (JM Smith Corp., E.D.N.Y., January 2026) and end-payer (UFOA, March 2026) class actions alleging improper Orange Book listings and patent settlements, including reverse payments, delayed generic Victoza; unresolved",
+        "key": "475de3e9c23dbf44",
+        "publishedAt": "2026-01",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "sec.gov",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000018/caq12026.htm",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Hangzhou Jiuyuan Genetic Biopharmaceutical sued Novo in China alleging improperly obtained extended semaglutide exclusivity; unresolved",
+        "key": "fae6d07623c0b7d0",
+        "publishedAt": "2026-01",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "sec.gov",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000018/caq12026.htm",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Delaware Chancery approved a USD 32 million Emisphere settlement funded by Novo and insurers; Novo was not a defendant, claims targeted Emisphere's controlling shareholder over the 2020 sale to Novo",
+        "key": "8cd4cb1aba37e2d9",
+        "publishedAt": "2025-12-08",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "news.bgov.com",
+        "url": "https://news.bgov.com/litigation/novo-agrees-to-32-million-pact-ending-ozempic-related-deal-case",
+        "verifiedAs": null
+      },
+      {
+        "claim": "FDA CGMP Warning Letter 320-26-20 to Catalent Indiana (Novo-owned) for failure to investigate mammalian-hair contamination including in released batches and inadequate microbiological controls for sterile products; products deemed adulterated; no public close-out",
+        "key": "fb08631aefd07be6",
+        "publishedAt": "2025-11-20",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "fda.gov",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/catalent-indiana-llc-718189-11202025",
+        "verifiedAs": null
+      },
+      {
+        "claim": "Minnesota Attorney General settled the state's 2018 insulin deceptive-pricing lawsuit; Novo to provide insulin at USD 35 per month for five years and continue patient assistance; no cash payment or admission named",
+        "key": "830a9ce20d5505e1",
+        "publishedAt": "2025-01-27",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "yahoo.com",
+        "url": "https://www.yahoo.com/news/settlement-secures-35-per-month-184105149.html",
+        "verifiedAs": null
+      },
+      {
+        "claim": "E.D. Pa. MDL 3094 (GLP-1 RAs gastrointestinal injury product liability) in Rule 702 expert proceedings, scheduling order for closing arguments dated 8 October 2026; no trial date or settlement",
+        "key": "b5700eb861c212be",
+        "publishedAt": "2026-10-08",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "paed.uscourts.gov",
+        "url": "https://www.paed.uscourts.gov/mdl/mdl3094/orders",
+        "verifiedAs": null
+      },
+      {
+        "claim": "ABPI Board suspended Novo Nordisk's UK membership for two years over serious 2021 breaches of the ABPI Code of Practice; restored 17 March 2025 after PMCPA audits found sustained improvements",
+        "key": "be41f3e3bbbbd76d",
+        "publishedAt": "2023-03",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "abpi.org.uk",
+        "url": "https://www.abpi.org.uk/media/news/2025/march/novo-nordisk-abpi-membership-restored/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "PMCPA case AUTH/3847/11/23: after a voluntary admission, Novo Nordisk Limited found in breach (incl. Clause 2) for failing to disclose about GBP 7.8 million of transfers of value to healthcare organisations/professionals for 2020-2022; public reprimand published (industry transparency reporting, not financial statements)",
+        "key": "e90986f562717cc3",
+        "publishedAt": "2024-07-05",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "pmcpa.org.uk",
+        "url": "https://pmcpa.org.uk/cases/completed-cases/auth38471123-voluntary-admission-by-novo-nordisk/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "In re Novo Nordisk Securities Litigation (D.N.J.) over claims Novo told investors it was insulated from US PBM pricing pressure settled for USD 100 million cash, without an adjudicated finding",
+        "key": "c0a91ddb15a7df69",
+        "publishedAt": "2022-07-13",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "blbglaw.com",
+        "url": "https://www.blbglaw.com/cases/novo-nordisk",
+        "verifiedAs": null
+      },
+      {
+        "claim": "US DOJ and HHS-OIG: Novo Nordisk Inc. paid USD 58.65 million (FDCA disgorgement and False Claims Act) over non-compliance with the Victoza REMS thyroid-cancer risk messaging",
+        "key": "32c535b539289eef",
+        "publishedAt": "2017-09-05",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "oig.hhs.gov",
+        "url": "https://oig.hhs.gov/fraud/enforcement/novo-nordisk-agrees-to-pay-58-million-for-failure-to-comply-with-fda-mandated-risk-program/",
+        "verifiedAs": null
+      },
+      {
+        "claim": "US DOJ and state Medicaid programs: Novo paid USD 25 million to resolve False Claims Act allegations of off-label promotion of NovoSeven, plus a Corporate Integrity Agreement with HHS-OIG",
+        "key": "4c3892e3a13bdd3f",
+        "publishedAt": "2011-06-14",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "law.georgia.gov",
+        "url": "https://law.georgia.gov/node/1518",
+        "verifiedAs": null
+      },
+      {
+        "claim": "US DOJ deferred prosecution agreement (USD 9 million criminal penalty, wire fraud and FCPA books-and-records conspiracy) and parallel SEC settlement (about USD 9.03 million, without admit/deny) over USD 1.44 million Iraq Oil-for-Food kickbacks disguised in the books; no restatement",
+        "key": "d6f6578956e7a030",
+        "publishedAt": "2009-05-11",
+        "recordedAt": "2026-12-28T12:06:38.326Z",
+        "source": "sec.gov",
+        "url": "https://www.sec.gov/litigation/litreleases/lr-21033",
+        "verifiedAs": null
       }
     ],
     "month": "2026-12"
   },
   "periodEnd": "2026-12",
-  "recordedAt": "2026-12-26T07:10:09Z",
+  "recordedAt": "2026-12-28T12:06:38.327Z",
   "source": "narrative",
   "sourceVersion": null,
   "ticker": "NOVO-B.CO"
